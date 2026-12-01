@@ -1,0 +1,489 @@
+Section 24: Session Management Standards
+Purpose
+Session management governs how customer progress, authentication and transaction state are maintained throughout a retail experience.
+
+Customers often spend significant time:
+
+Searching products
+Comparing options
+Building baskets
+Selecting delivery slots
+Completing checkout
+Entering payment details
+Unexpected session loss can result in:
+
+Lost progress
+Abandoned baskets
+Failed purchases
+Customer frustration
+Reduced trust
+The objective is:
+
+Customers should understand session state, receive sufficient warning before session expiry and recover from interruptions with minimal loss of progress.
+
+Session management should preserve confidence and continuity.
+
+Related Design Guide Phases
+This section directly supports:
+
+Phase 13: Authentication
+Phase 15: Basket Behaviour
+Phase 16: Checkout Experiences
+Phase 18: Error Handling
+Phase 19: Retry Journeys
+Phase 20: Dynamic Announcements
+Related Customer Journeys
+This section applies to:
+
+Sign In
+Basket Management
+Product Discovery
+Checkout
+Payment
+Order Confirmation
+Account Management
+Order Tracking
+Requirement
+Session management MUST communicate:
+
+Session status
+Session expiry warnings
+Session extensions
+Session expiry outcomes
+Progress preservation status
+Recovery options
+Customers MUST understand:
+
+Whether they are signed in
+Whether progress is being preserved
+Whether the session is expiring
+What happens if it expires
+How to recover
+before session-related disruption occurs.
+
+Rationale
+Unexpected session expiry is one of the most frustrating retail failures.
+
+Customers frequently lose:
+
+Basket contents
+Delivery selections
+Checkout progress
+Authentication state
+The customer should never be surprised by session expiry.
+
+Customer Goal
+The customer should always understand:
+
+Current session status
+Remaining session time
+Available recovery options
+Whether information is being preserved
+without needing to infer system behaviour.
+
+Poor Implementation
+Session expires silently.
+
+Customer submits checkout.
+
+Returned to sign-in page.
+
+No explanation provided.
+
+Problems:
+
+Context lost
+Progress lost
+Confidence damaged
+Preferred Implementation
+Customer receives advance warning.
+
+Session can be extended.
+
+Progress is preserved where possible.
+
+Expected outcome:
+
+Customer remains informed
+Recovery is possible
+Progress protected
+Reference Implementation
+Session Warning
+<div
+    id="session-warning"
+    role="alert"
+>
+</div>
+JavaScript
+sessionWarning.textContent =
+    'Your session will expire in 5 minutes.';
+Expected Announcement
+Your session will expire in 5 minutes.
+
+Session Extension Example
+Customers should be able to extend their session.
+
+HTML
+<button>
+    Keep Me Signed In
+</button>
+Expected Announcement
+Keep Me Signed In. Button.
+
+JavaScript
+sessionStatus.textContent =
+    'Session extended.';
+Expected Announcement
+Session extended.
+
+Dynamic Behaviour Example
+Customer Action
+Continue shopping.
+
+System Behaviour
+Session extended automatically.
+
+HTML
+<div
+    id="session-status"
+    role="status"
+>
+</div>
+JavaScript
+sessionStatus.textContent =
+    'Session extended.';
+Expected Outcome
+Customer understands:
+
+Session remains active
+No action required
+Progress preserved
+Expected Announcement
+Session extended.
+
+Live Region Example
+Session warnings should be announced immediately.
+
+HTML
+<div
+    id="session-alert"
+    role="alert"
+>
+</div>
+JavaScript
+sessionAlert.textContent =
+    'Your session will expire in 2 minutes.';
+Expected Announcement
+Your session will expire in 2 minutes.
+
+Session Expiry Standards
+Customers should understand exactly what happened.
+
+Example
+sessionAlert.textContent =
+    'Your session has expired.';
+Expected Announcement
+Your session has expired.
+
+Recovery
+sessionAlert.textContent =
+    'Sign in again to continue.';
+Expected Announcement
+Sign in again to continue.
+
+Basket Persistence Standards
+Customers should understand whether basket contents are preserved.
+
+Example
+<p>
+    Your basket has been saved.
+</p>
+Expected announcement:
+
+Your basket has been saved.
+
+Recovery After Sign-In
+<p>
+    Basket restored successfully.
+</p>
+Expected announcement:
+
+Basket restored successfully.
+
+Checkout Progress Preservation Standards
+Checkout progress should be preserved whenever practical.
+
+Example
+<p>
+    Your checkout progress has been saved.
+</p>
+Expected announcement:
+
+Your checkout progress has been saved.
+
+Return Example
+<p>
+    Continue checkout where you left off.
+</p>
+Expected announcement:
+
+Continue checkout where you left off.
+
+Authentication Renewal Standards
+Authentication may need renewal during long sessions.
+
+Example
+<p>
+    Please verify your identity to continue.
+</p>
+Expected announcement:
+
+Please verify your identity to continue.
+
+Customers should understand:
+
+Why re-authentication is required
+What information remains preserved
+Payment Session Standards
+Payment sessions require special care.
+
+Example
+paymentStatus.textContent =
+    'Payment session expired.';
+Expected announcement:
+
+Payment session expired.
+
+Recovery
+paymentStatus.textContent =
+    'Review payment details before continuing.';
+Expected announcement:
+
+Review payment details before continuing.
+
+Customers should never be encouraged to resubmit payment when payment status is unknown.
+
+Delivery Slot Preservation Standards
+Delivery slots may expire during long checkout journeys.
+
+Example
+deliveryStatus.textContent =
+    'Selected delivery slot has expired.';
+Expected announcement:
+
+Selected delivery slot has expired.
+
+Recovery
+deliveryStatus.textContent =
+    'Choose another delivery slot.';
+Expected announcement:
+
+Choose another delivery slot.
+
+Session Timeout Warning Standards
+Customers SHOULD receive adequate warning.
+
+Recommended timing:
+
+Warning 10 minutes before expiry
+
+Reminder 5 minutes before expiry
+
+Final warning 2 minutes before expiry
+The exact timing may vary according to risk and business requirements.
+
+Mobile Session Management Standards
+Mobile customers frequently experience interruptions.
+
+Examples:
+
+Incoming calls
+App switching
+Connectivity changes
+Device locking
+Session preservation becomes particularly important.
+
+Customers should not lose progress unnecessarily.
+
+Recovery Example
+<button>
+    Restore Previous Session
+</button>
+Expected announcement:
+
+Restore Previous Session. Button.
+
+Concurrent Session Standards
+If another sign-in affects the session:
+
+Customers should be informed.
+
+Example
+sessionAlert.textContent =
+    'Your account was signed in on another device.';
+Expected announcement:
+
+Your account was signed in on another device.
+
+Screen Reader Experience
+Entry
+Expected announcement:
+
+Account Overview. Heading level 1.
+
+Navigation
+Customer continues shopping.
+
+Interaction
+Session warning appears.
+
+Expected announcement:
+
+Your session will expire in 5 minutes.
+
+Success
+Expected announcement:
+
+Session extended.
+
+Error
+Expected announcement:
+
+Your session has expired.
+
+Recovery
+Expected announcement:
+
+Sign in again to continue.
+
+Comparable Sighted Experience
+Sighted customers observe:
+
+Timeout banners
+Modal warnings
+Authentication prompts
+Basket preservation messages
+Screen reader customers should receive equivalent understanding through:
+
+Live region announcements
+Status messaging
+Recovery guidance
+Persistent structure
+The communication method differs.
+
+The customer outcome should not.
+
+Session Management Structure Standards
+Recommended sequence:
+
+Session Active
+
+↓
+
+Expiry Warning
+
+↓
+
+Extension Opportunity
+
+↓
+
+Expiry
+
+↓
+
+Recovery
+
+↓
+
+Restoration
+This sequence supports customer confidence.
+
+Acceptance Criteria
+Pass if:
+
+Session warnings communicated.
+Session expiry communicated.
+Recovery available.
+Progress preserved where practical.
+Basket restoration supported.
+Checkout restoration supported.
+Payment state handled safely.
+Fail if:
+
+Session expires silently.
+Progress lost unnecessarily.
+Recovery unavailable.
+Customers unsure what happened.
+Common Anti-Patterns
+Silent Session Timeout
+Basket Loss Without Warning
+Checkout Progress Loss
+Requiring Full Restart
+When progress could reasonably be restored.
+
+Unexplained Re-Authentication
+Unsafe Payment Retries
+Retrying payment when payment status is unknown.
+
+Testing Procedure
+Keyboard Test
+Verify:
+
+Warning controls reachable.
+Session extension possible.
+Recovery controls reachable.
+Screen Reader Test
+Verify:
+
+Warnings announced.
+Expiry announced.
+Recovery announced.
+Restoration announced.
+Mobile Screen Reader Test
+Verify:
+
+Session interruptions communicated.
+Restoration understandable.
+Progress preserved where possible.
+Retail Scenario Test
+Sign in.
+Build basket.
+Begin checkout.
+Trigger session warning.
+Extend session.
+Trigger forced expiry.
+Restore progress.
+Continue checkout.
+Pass if:
+
+Customer remains informed.
+Progress preserved whenever possible.
+Recovery achievable.
+WCAG 2.2 Mapping
+Supports:
+
+2.2.1 Timing Adjustable
+2.2.6 Timeouts
+3.2.2 On Input
+3.3.4 Error Prevention
+4.1.2 Name, Role, Value
+4.1.3 Status Messages
+BBC Screen Reader UX Mapping
+Supports:
+
+Session Management
+Recovery Design
+Dynamic Updates
+Customer Confidence
+Announced Content
+UX Improvements
+Relationship to Later Sections
+This section establishes the session management model used throughout:
+
+Section 25: WCAG 2.2 Mapping
+Section 26: Screen Reader Test Scripts
+Section 27: Accessibility Acceptance Criteria
+Section 28: Research and Optimisation Requirements
+Section 29: Dark Patterns and Inclusive Experience Review
+All session management implementations MUST comply with the requirements defined in this section.
