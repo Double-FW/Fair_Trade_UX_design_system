@@ -1,0 +1,485 @@
+Section 7: Focus Management Standards
+Purpose
+Focus management is one of the most critical aspects of an audio-first retail experience.
+
+For keyboard and screen reader users, focus represents:
+
+Current location
+Current task
+Current context
+Available actions
+Unexpected focus behaviour can be disorientating and may prevent customers from completing tasks independently.
+
+Poor focus management frequently causes:
+
+Lost context
+Navigation confusion
+Abandoned journeys
+Duplicate actions
+Failed transactions
+This section defines focus management standards for retail experiences.
+
+The objective is:
+
+Customers should always know where they are, why they are there and what they can do next.
+
+Related Design Guide Phases
+This section directly supports:
+
+Phase 4: Define Groups
+Phase 5: Define Reading Order
+Phase 10: Pagination and Result Expansion
+Phase 11: Loading Experiences
+Phase 12: Validation
+Phase 13: Authentication
+Phase 18: Error Handling
+Phase 19: Retry Journeys
+Phase 20: Dynamic Announcements
+Related Customer Journeys
+This section applies to:
+
+Search
+Product Discovery
+Product Listings
+Filters
+Basket Management
+Authentication
+Checkout
+Payment
+Order Confirmation
+Account Management
+Requirement
+Focus MUST:
+
+Be visible
+Be predictable
+Remain under customer control
+Follow logical task progression
+Support recovery
+Focus MUST NOT:
+
+Move unexpectedly
+Disappear
+Become trapped unintentionally
+Jump without explanation
+Customers should never need to guess where focus is located.
+
+Rationale
+Sighted users can often recover from focus problems because they can visually inspect the page.
+
+Screen reader and keyboard users rely heavily upon focus to understand:
+
+Current location
+Current task
+State changes
+Navigation progress
+When focus behaves unexpectedly, customers may lose their place in the journey entirely.
+
+Customer Goal
+The customer should always understand:
+
+Where focus currently is
+Why focus moved
+What actions are now available
+How to continue
+without needing to search the page.
+
+Poor Implementation
+Customer applies a product filter.
+
+Focus unexpectedly moves to the top of the page.
+
+window.scrollTo(0,0);
+document.body.focus();
+Problems:
+
+Context lost
+Task interrupted
+Customer disoriented
+Preferred Implementation
+Customer applies a product filter.
+
+Focus remains on the filter.
+
+Only results update.
+
+resultsStatus.textContent =
+    '18 products found';
+Benefits:
+
+Context retained
+Task uninterrupted
+Orientation preserved
+Reference Implementation
+Search Results Page
+<input
+    id="coop"
+    type="checkbox"
+>
+
+<label for="coop">
+    Co-op
+</label>
+
+<div
+    id="results-status"
+    role="status"
+>
+</div>
+Customer selects filter.
+
+Focus remains:
+
+<input
+    id="coop"
+>
+Results update through status messaging rather than focus movement.
+
+Validation Summary Focus
+After form submission, focus MAY move to the error summary.
+
+<div
+    id="error-summary"
+    tabindex="-1"
+>
+
+    <h2>
+        There is a problem
+    </h2>
+
+</div>
+JavaScript
+
+errorSummary.focus();
+This helps customers discover validation issues immediately.
+
+Modal Dialog Focus
+When dialogs open:
+
+Focus enters the dialog.
+
+<dialog
+    id="delivery-dialog"
+>
+
+    <h2>
+        Delivery Slot Details
+    </h2>
+
+</dialog>
+JavaScript
+
+dialog.showModal();
+When dialog closes:
+
+Focus returns to the element that opened it.
+
+openButton.focus();
+Dynamic Behaviour Example
+Customer Action
+Customer applies a filter.
+
+System Behaviour
+Results update.
+
+Focus remains on the selected filter.
+
+HTML
+<input
+    id="in-stock"
+    type="checkbox"
+>
+
+<label for="in-stock">
+    In Stock
+</label>
+
+<div
+    id="results-status"
+    role="status"
+>
+</div>
+JavaScript
+resultsStatus.textContent =
+    '11 products found';
+Expected Outcome
+Customer:
+
+Remains on current control
+Understands results changed
+Continues filtering if desired
+Expected Announcement
+11 products found.
+
+Live Region Example
+Updates should normally be communicated without moving focus.
+
+HTML
+
+<div
+    id="basket-status"
+    role="status"
+>
+</div>
+JavaScript
+
+basketStatus.textContent =
+    'Item added to basket.';
+Expected announcement:
+
+Item added to basket.
+
+Focus remains on:
+
+Add to Basket. Button.
+
+Focus Movement Rules
+Focus SHOULD Move
+Error Summary
+After validation failure.
+
+Dialog Open
+Move into dialog.
+
+Dialog Close
+Return to triggering control.
+
+New Page Load
+Move to page heading.
+
+Authentication Success
+Move to destination page heading.
+
+Order Confirmation
+Move to order confirmation heading.
+
+Focus SHOULD NOT Move
+Filter Changes
+Sorting Changes
+Basket Updates
+Search Suggestions
+Product Availability Updates
+Promotion Code Success
+Result Count Updates
+These changes should use announcements rather than focus movement.
+
+Screen Reader Experience
+Entry
+Expected announcement:
+
+Checkout. Heading level 1.
+
+Focus lands on page heading.
+
+Navigation
+Expected announcement:
+
+Customer Details. Heading level 2.
+
+Interaction
+Customer applies filter.
+
+Focus remains:
+
+In Stock. Checked.
+
+Success
+Expected announcement:
+
+Item added to basket.
+
+Focus remains:
+
+Add to Basket. Button.
+
+Error
+Expected announcement:
+
+There is a problem.
+
+Focus moves to error summary.
+
+Recovery
+Customer reviews error list and returns to fields.
+
+Comparable Sighted Experience
+Sighted customers naturally maintain awareness of:
+
+Current location
+Current task
+Current state
+through visual observation.
+
+Screen reader users require predictable focus behaviour to achieve equivalent understanding.
+
+Focus acts as a navigation anchor.
+
+Unexpected focus movement can be equivalent to relocating a customer within a store without explanation.
+
+Pagination Example
+Incorrect Behaviour
+Customer activates:
+
+Next Page
+
+Focus jumps to top navigation.
+
+Preferred Behaviour
+Customer activates:
+
+Next Page
+
+Announcement:
+
+Loading page 2.
+
+Completion:
+
+Showing products 25 to 48 of 187.
+
+Focus moves:
+
+<h1>
+    Search Results
+</h1>
+only if full-page navigation occurred.
+
+For partial updates:
+
+Focus should remain where customer initiated the action.
+
+Authentication Example
+Sign-In Failure
+Focus moves:
+
+<div
+    id="signin-errors"
+    tabindex="-1"
+>
+Expected announcement:
+
+Email address or password is incorrect.
+
+Sign-In Success
+Focus lands on:
+
+<h1>
+    Account Overview
+</h1>
+Expected announcement:
+
+Account Overview. Heading level 1.
+
+Mobile Focus Considerations
+Mobile screen reader users rely heavily on linear navigation.
+
+Focus changes should be minimal.
+
+Mobile implementations SHOULD:
+
+Preserve context
+Avoid focus theft
+Avoid automatic scrolling
+Maintain task continuity
+Particular care should be taken during checkout.
+
+Acceptance Criteria
+Pass if:
+
+Focus always visible.
+Focus remains predictable.
+Context maintained.
+Dialogs manage focus correctly.
+Error summaries manage focus correctly.
+Dynamic updates do not steal focus.
+Customers can continue tasks efficiently.
+Fail if:
+
+Focus disappears.
+Focus moves unexpectedly.
+Customers lose orientation.
+Dialog focus escapes.
+Error summaries not reachable.
+Common Anti-Patterns
+Focus Theft
+field.focus();
+without customer expectation.
+
+Automatic Page Jumps
+window.scrollTo(0,0);
+after filter changes.
+
+Lost Focus
+Removing focused elements from the DOM.
+
+Focus Traps
+Keyboard users unable to leave components.
+
+Silent Focus Movement
+Focus changing with no explanation.
+
+Testing Procedure
+Keyboard Test
+Verify:
+
+Focus always visible.
+Logical progression.
+No traps.
+No disappearing focus.
+Screen Reader Test
+Verify:
+
+Focus location clear.
+Dialogs trap focus appropriately.
+Error summaries reachable.
+Focus restoration works.
+Mobile Screen Reader Test
+Verify:
+
+Focus remains predictable.
+Task progression understandable.
+Scrolling does not disrupt navigation.
+Retail Scenario Test
+Search for a product.
+Apply filters.
+Add to basket.
+Open delivery slot dialog.
+Close dialog.
+Enter invalid checkout data.
+Recover from errors.
+Complete checkout.
+Pass if:
+
+Customer remains oriented.
+Focus supports task completion.
+No unexpected focus movement occurs.
+WCAG 2.2 Mapping
+Supports:
+
+1.3.2 Meaningful Sequence
+2.1.1 Keyboard
+2.4.3 Focus Order
+2.4.7 Focus Visible
+3.2.1 On Focus
+3.2.2 On Input
+4.1.2 Name, Role, Value
+BBC Screen Reader UX Mapping
+Supports:
+
+Content Order
+Focus Behaviour
+Dynamic Updates
+Error Handling
+Recovery Design
+UX Improvements
+Relationship to Later Sections
+This section establishes the focus management model used throughout:
+
+Section 8: Announcement and Live Region Standards
+Section 9: Search Standards
+Section 10: Filter Standards
+Section 12: Pagination Standards
+Section 15: Basket Standards
+Section 18: Checkout Flow Standards
+Section 20: Order Confirmation Standards
+All focus behaviour MUST comply with the requirements defined in this section.
