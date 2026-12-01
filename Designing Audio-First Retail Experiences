@@ -1,0 +1,211 @@
+Designing Audio-First Retail Experiences
+A Layered UX Design Method for Building Screen Reader Shopper Journeys Comparable to Sighted Experiences
+Based on BBC Screen Reader UX Methodology and Retail Design System Patterns
+Introduction
+Most accessibility guidance focuses on components.
+
+Retail experiences are not made of components.
+
+They are made of journeys.
+
+A shopper does not think:
+
+"I need a dropdown, then a button, then a checkbox."
+
+They think:
+
+"I want to find a product, compare options, add it to my basket and complete my purchase."
+
+Unfortunately, many accessibility reviews still evaluate screens as collections of components rather than as customer experiences.
+
+The BBC's Screen Reader UX methodology provides a better starting point because it shifts focus from component compliance to the design of a complete non-visual user experience. Designers are encouraged to explicitly document content order, semantic structure, announced content, state changes, focus behaviour, landmarks and dynamic messaging rather than leaving interpretation to implementation teams.
+
+This guide extends that approach into retail and e-commerce.
+
+Its purpose is to help UX designers progressively build a complete screen reader shopping experience in layers, in much the same way a visual designer progressively develops a visual experience.
+
+The objective is not merely WCAG compliance.
+
+The objective is:
+
+A screen reader customer should receive an experience of comparable quality, confidence, efficiency and control to that of a sighted customer.
+
+Core Philosophy
+Do Not Design Screens. Design Conversations.
+Visual interfaces communicate using:
+
+Layout
+Proximity
+Hierarchy
+Colour
+Typography
+Motion
+Icons
+Spatial relationships
+Screen reader experiences communicate using:
+
+Structure
+Sequence
+Grouping
+Announcements
+Navigation
+State changes
+Context
+A sighted customer can see what changed.
+
+A screen reader customer must be told what changed.
+
+At every point in the journey ask:
+
+What would a customer need to hear to have the same level of understanding as a customer who can see the screen?
+
+The Progressive Layer Model
+This methodology deliberately delays discussion of components, HTML, ARIA and code.
+
+Those are implementation details.
+
+The design process focuses on constructing a complete and equitable shopping experience layer by layer.
+
+Each phase builds upon the previous phase.
+
+Only after every layer has been documented should implementation patterns be considered.
+
+Phase 1: Define the Shopper Goal
+Ignore interfaces.
+
+Ignore accessibility requirements.
+
+Ignore components.
+
+Document:
+
+Why has the customer arrived?
+What are they hoping to achieve?
+What would success look like?
+What obstacles might prevent success?
+Examples:
+
+Sign into account
+Search products
+Browse categories
+Compare products
+Create a basket
+Select delivery options
+Purchase products
+Track an order
+Before designing accessibility, define customer intent.
+
+Phase 2: Define the Customer Narrative
+Convert the task into a story.
+
+Example:
+
+Searching for a Product
+Customer thinks about a need
+Customer searches
+System returns products
+Customer evaluates products
+Customer narrows options
+Customer selects a product
+Customer adds it to basket
+The story should work without mentioning screens or controls.
+
+At this stage document:
+
+Intent
+Context
+Decisions
+Outcomes
+Expectations
+Phase 3: Define Information Architecture
+Screen reader users benefit greatly from strong structure.
+
+Document:
+
+Pages
+Home
+Search
+Product Details
+Basket
+Checkout
+Sections
+Search
+Filters
+Results
+Basket Summary
+Payment
+Headings
+Search Results
+Product Filters
+Basket
+Delivery Options
+Payment Method
+A customer navigating exclusively through headings should still understand where they are.
+
+Phase 4: Define Groups
+Visual interfaces use cards and containers.
+
+Screen reader interfaces require meaningful grouping.
+
+Examples:
+
+Basket Product
+Contains:
+
+Product Name
+Price
+Quantity
+Remove Action
+Delivery Method
+Contains:
+
+Standard Delivery
+Next Day Delivery
+Click & Collect
+Sign-In Details
+Contains:
+
+Email
+Password
+Remember Me
+Groups communicate relationships.
+
+Without grouping, interfaces become disconnected controls with no context.
+
+Phase 5: Define Reading Order
+The BBC methodology places significant emphasis on announced content order.
+
+Document exactly what should be heard first.
+
+Example:
+
+Good:
+
+Basket
+Basket Summary
+Product Information
+Quantity
+Remove
+Poor:
+
+Remove
+Increase Quantity
+Product Name
+Meaning should always be introduced before interaction.
+
+Phase 6: Define the Non-Visual Script
+Now begin documenting what the user should hear.
+
+Define:
+
+Headings
+Introductory content
+Group names
+Control names
+Status information
+Summaries
+Think of this as writing a screenplay.
+
+The customer is the listener.
+
+The interface is the narrator.
