@@ -1,0 +1,653 @@
+Designing Audio-First Retail Experiences
+A Layered UX Design Method for Building Screen Reader Shopper Journeys Comparable to Sighted Experiences
+Based on BBC Screen Reader UX Methodology and Retail Design System Patterns
+Introduction
+Most accessibility guidance focuses on components.
+
+Retail experiences are not made of components.
+
+They are made of journeys.
+
+A shopper does not think:
+
+"I need a dropdown, then a button, then a checkbox."
+
+They think:
+
+"I want to find a product, compare options, add it to my basket and complete my purchase."
+
+Unfortunately, many accessibility reviews still evaluate screens as collections of components rather than as customer experiences.
+
+The BBC's Screen Reader UX methodology provides a better starting point because it shifts focus from component compliance to the design of a complete non-visual user experience. Designers are encouraged to explicitly document content order, semantic structure, announced content, state changes, focus behaviour, landmarks and dynamic messaging rather than leaving interpretation to implementation teams.
+
+This guide extends that approach into retail and e-commerce.
+
+Its purpose is to help UX designers progressively build a complete screen reader shopping experience in layers, in much the same way a visual designer progressively develops a visual experience.
+
+The objective is not merely WCAG compliance.
+
+The objective is:
+
+A screen reader customer should receive an experience of comparable quality, confidence, efficiency and control to that of a sighted customer.
+
+Core Philosophy
+Do Not Design Screens. Design Conversations.
+Visual interfaces communicate using:
+
+Layout
+Proximity
+Hierarchy
+Colour
+Typography
+Motion
+Icons
+Spatial relationships
+Screen reader experiences communicate using:
+
+Structure
+Sequence
+Grouping
+Announcements
+Navigation
+State changes
+Context
+A sighted customer can see what changed.
+
+A screen reader customer must be told what changed.
+
+At every point in the journey ask:
+
+What would a customer need to hear to have the same level of understanding as a customer who can see the screen?
+
+Building the Screen Reader Experience Layer by Layer
+The journey should be built in phases.
+
+Each phase adds more information until the entire customer journey becomes a fully scripted non-visual experience.
+
+Phase 1: Define the Shopper Goal
+Ignore interfaces.
+
+Ignore components.
+
+Ignore accessibility requirements.
+
+Document:
+
+What the customer is trying to achieve
+Why they are here
+What success looks like
+Examples:
+
+Sign in
+Search products
+Compare products
+Build a basket
+Select delivery options
+Complete checkout
+Track an order
+Until this is understood there is no customer journey to design.
+
+Phase 2: Define the Customer Narrative
+Describe the customer journey as a story.
+
+Example:
+
+Searching for a Product
+Customer searches
+System returns results
+Customer narrows results
+Customer compares products
+Customer selects a product
+Customer adds it to basket
+The narrative should be understandable without mentioning any UI components.
+
+At this stage you are documenting:
+
+Intent
+Decision points
+Outcomes
+Customer expectations
+Phase 3: Define Information Architecture
+Now introduce structure.
+
+Document:
+
+Sections
+Pages
+Regions
+Headings
+Content hierarchy
+Examples:
+
+Search Page
+Product Search
+Product Filters
+Search Results
+Pagination
+Checkout
+Customer Details
+Delivery
+Payment
+Review
+Confirmation
+A user navigating only by headings should understand where they are within the journey.
+
+Phase 4: Define Groups
+Group related information together.
+
+Just as visual users understand sections through containers and cards, screen reader users need meaningful grouping.
+
+Examples:
+
+Sign-In Details
+Contains:
+
+Email Address
+Password
+Remember Me
+Delivery Method
+Contains:
+
+Standard Delivery
+Next Day Delivery
+Click & Collect
+Basket Item
+Contains:
+
+Product Name
+Quantity
+Price
+Remove Action
+Grouping transforms isolated controls into understandable tasks.
+
+Phase 5: Define Reading Order
+Now decide:
+
+What should the customer hear first?
+
+Always communicate understanding before interaction.
+
+Good example:
+
+Basket heading
+Basket summary
+Product details
+Quantity controls
+Remove button
+Poor example:
+
+Remove button
+Increase quantity
+Product name
+Meaning should always precede action.
+
+Phase 6: Define Component Behaviour
+Only now should individual controls be described.
+
+For each component document:
+
+Purpose
+What is it?
+
+Label
+What is it called?
+
+State
+What condition is it currently in?
+
+Outcome
+What changes when it is used?
+
+Example:
+
+Checkbox
+Purpose:
+
+Keep user signed in.
+
+Label:
+
+Keep me signed in.
+
+State:
+
+Checked.
+
+Outcome:
+
+Sign-in preference updated.
+
+Phase 7: Define Search Experiences
+Search is one of the most important journeys in retail.
+
+Document:
+
+Search Entry
+What can be searched?
+
+Search Suggestions
+How are suggestions communicated?
+
+Search Results
+How are results introduced?
+
+No Results
+How is failure communicated?
+
+Example Narrative
+Customer enters:
+
+Semi-skimmed milk
+
+System communicates:
+
+Searching products.
+
+Then:
+
+Results loaded.
+
+Then:
+
+84 products found.
+
+The customer should never need to guess what happened.
+
+Phase 8: Define Product Discovery
+Document how customers explore products.
+
+Examples:
+
+Browsing categories
+Viewing promotional collections
+Exploring recommendations
+Finding previously purchased items
+Ensure discovery works without reliance on visual scanning.
+
+Customers should understand:
+
+What products exist
+Why they are being shown
+What is sponsored or promoted
+What options are available
+Phase 9: Define Filter Experiences
+Filtering fundamentally changes the result set.
+
+Customers should always understand:
+
+Available filters
+Active filters
+Filter impacts
+How filters can be cleared
+Questions customers should never have to guess:
+
+What filters are currently active?
+
+Why am I only seeing these products?
+
+Phase 10: Define Sorting Experiences
+Sorting changes meaning.
+
+Customers should always understand:
+
+Current state:
+
+Most relevant
+
+New state:
+
+Price low to high
+
+Outcome:
+
+Results reordered.
+
+Sorting should never silently modify content.
+
+Phase 11: Define Pagination and Result Expansion
+Document:
+
+Page position
+Total result counts
+Load more interactions
+Result ranges
+Examples:
+
+Showing products 25 to 48 of 187.
+
+Load 24 more products.
+
+Customers should understand where they are within the entire catalogue.
+
+Phase 12: Define Loading Experiences
+Loading is part of the customer experience.
+
+Visual spinners do not communicate anything to screen reader users.
+
+For every loading state document:
+
+Start
+What is happening?
+
+Progress
+If required.
+
+Completion
+What changed?
+
+Example:
+
+Searching products.
+
+Results loaded.
+
+84 products found.
+
+Phase 13: Define Basket Behaviour
+The basket is the customer's temporary memory.
+
+Document:
+
+Add to basket
+Remove from basket
+Quantity changes
+Save for later
+Promotions
+Stock changes
+Customers should always know:
+
+What is now in the basket
+How totals changed
+Whether actions succeeded
+Example:
+
+Item added to basket.
+
+Basket now contains 4 items.
+
+Total £32.14.
+
+Phase 14: Define Checkout Structure
+Separate checkout into multiple understandable tasks.
+
+Avoid giant forms.
+
+Examples:
+
+Step 1
+Customer Details
+
+Step 2
+Delivery
+
+Step 3
+Payment
+
+Step 4
+Review
+
+Step 5
+Confirmation
+
+Each step should feel manageable and understandable.
+
+Phase 15: Define Validation
+Validation is not a technical feature.
+
+Validation is a customer support mechanism.
+
+Every validation message should answer:
+
+What is wrong?
+Where is the problem?
+How do I fix it?
+Example:
+
+Poor:
+
+Invalid Input
+
+Better:
+
+Enter a valid postcode.
+
+Best:
+
+Enter a valid postcode, for example M1 1AA.
+
+Validation should teach rather than punish.
+
+Phase 16: Define Authentication
+Authentication is frequently one of the biggest barriers in digital commerce.
+
+Document:
+
+Sign In
+Registration
+Password Reset
+One-Time Codes
+Passkeys
+Session Expiry
+Each journey should include:
+
+Success path
+Failure path
+Recovery path
+Retry path
+Example:
+
+Success
+Customer enters credentials.
+
+Customer signed in.
+
+Failure
+Incorrect credentials.
+
+Recovery
+Reset password available.
+
+Retry
+Customer attempts sign-in again.
+
+Phase 17: Design for Accessible Authentication
+Prefer authentication methods that minimise cognitive effort.
+
+Examples:
+
+Recommended
+Password managers
+Passkeys
+Magic links
+One-time codes
+Biometric authentication
+Avoid
+Security questions
+Memory challenges
+Puzzle-based authentication
+Unnecessary CAPTCHA challenges
+Authentication should verify identity without introducing avoidable barriers.
+
+Phase 18: Define Error Handling
+Every error should answer four questions:
+
+What failed?
+Why?
+What should I do next?
+Can I try again?
+Example:
+
+Poor:
+
+Error
+
+Better:
+
+Payment unsuccessful.
+
+Your bank declined the transaction.
+
+Try another payment method.
+
+Phase 19: Define Retry Experiences
+Failures and retries are part of the primary customer journey.
+
+Document:
+
+Search retry
+Basket retry
+Payment retry
+Login retry
+Delivery slot retry
+Customers should always know:
+
+What is happening
+Whether retry succeeded
+What to do next
+Phase 20: Define Dynamic Announcements
+Document all dynamic updates.
+
+Examples:
+
+Basket totals
+Delivery slot changes
+Search results
+Promotions
+Payment states
+Authentication outcomes
+This phase becomes the complete screen reader script.
+
+Phase 21: Define Order Confirmation
+Completion is a customer experience, not a transaction screen.
+
+Document:
+
+Success
+Order Number
+Delivery Slot
+Confirmation Email
+Next Steps
+Customers should finish with confidence.
+
+Example:
+
+Thank you for your order.
+
+Order number 123456.
+
+Confirmation email sent.
+
+Delivery Tuesday 10am to 12pm.
+
+Phase 22: Review for Deceptive and Exclusionary Patterns
+Accessibility and inclusion require transparency.
+
+Avoid deliberately manipulative design patterns.
+
+Examples include:
+
+Hidden Charges
+Costs appearing unexpectedly during checkout.
+
+Artificial Scarcity
+Claims such as:
+
+Only 1 left
+
+without evidence.
+
+Artificial Urgency
+Countdown timers intended to pressure decisions.
+
+Forced Registration
+Preventing guest checkout without legitimate need.
+
+Preselected Marketing Consent
+Automatically subscribing customers.
+
+Misleading Promotions
+Making discounts difficult to understand.
+
+Hidden Basket Additions
+Automatically adding warranties or additional services.
+
+Screen reader users should never receive less transparency than sighted users.
+
+Phase 23: Define Research and Optimisation Requirements
+The experience is not complete when it launches.
+
+Document hypotheses that require validation through research.
+
+Search Behaviour
+Do users understand search updates?
+
+Filtering
+Do customers discover active filters?
+
+Basket Confidence
+Do customers know when items have been added?
+
+Authentication Success
+Where do failures occur?
+
+Checkout Completion
+Do validation messages support recovery?
+
+Dynamic Announcements
+Are announcements useful or excessive?
+
+Comparative Experience
+Most importantly:
+
+Can screen reader customers complete the same tasks with comparable confidence, understanding and efficiency as sighted customers?
+
+Recommended Research Metrics
+Success Metrics
+Search success rate
+Basket completion rate
+Checkout completion rate
+Authentication success rate
+Password reset success rate
+Order completion rate
+Behaviour Metrics
+Filter discovery rate
+Error recovery rate
+Retry success rate
+Delivery selection success rate
+Experience Metrics
+Confidence
+Trust
+Perceived effort
+Task completion time
+Satisfaction
+Final Deliverable
+The final output of this process is a complete Screen Reader Journey Specification.
+
+The specification should contain:
+
+Customer goals
+Narrative flow
+Information architecture
+Headings
+Groups
+Reading order
+Component behaviour
+Search journeys
+Discovery journeys
+Filter journeys
+Sort journeys
+Pagination journeys
+Loading journeys
+Basket journeys
+Validation journeys
+Authentication journeys
+Error journeys
+Retry journeys
+Dynamic announcements
+Checkout journeys
+Confirmation journeys
+Research assumptions
+Optimisation opportunities
+Only after this document is complete should implementation guidance be produced.
+
+The resulting artefact becomes the non-visual equivalent of a high-fidelity design and enables designers, researchers, engineers, QA specialists and accessibility practitioners to collaboratively deliver retail experiences that are intentionally designed for screen reader users rather than merely adapted for them.
