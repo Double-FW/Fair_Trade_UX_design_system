@@ -1,0 +1,531 @@
+Section 10: Filter Standards
+Purpose
+Filters allow customers to reduce large product catalogues into manageable sets of relevant results.
+
+Filtering is one of the most frequently used retail interactions.
+
+Customers commonly filter by:
+
+Brand
+Price
+Availability
+Dietary requirements
+Product category
+Size
+Colour
+Delivery options
+Customer ratings
+For sighted customers, filters are often supported by:
+
+Checkboxes
+Chips
+Pills
+Side panels
+Visual counts
+Active filter indicators
+Screen reader customers should receive equivalent information and control.
+
+The objective is:
+
+Customers should understand what filters are available, what filters are active, how filters affect results and how filters can be removed.
+
+Filtering should feel predictable and transparent.
+
+Related Design Guide Phases
+This section directly supports:
+
+Phase 9: Filter Experiences
+Phase 10: Sorting Experiences
+Phase 11: Loading Experiences
+Phase 18: Error Handling
+Phase 19: Retry Journeys
+Phase 20: Dynamic Announcements
+Related Customer Journeys
+This section applies to:
+
+Product Search
+Product Discovery
+Category Browsing
+Search Results
+Promotional Collections
+Product Comparison
+Basket Building
+Requirement
+Filtering experiences MUST:
+
+Clearly identify available filters
+Clearly identify active filters
+Clearly communicate result changes
+Support filter removal
+Support filter reset
+Preserve customer context
+Announce meaningful changes
+Customers MUST understand:
+
+Which filters are available
+Which filters are active
+Why results changed
+How to remove filters
+How to restore the original result set
+Filtering MUST NOT rely solely upon visual indicators.
+
+Rationale
+Filtering fundamentally changes the result set.
+
+Without clear communication, customers may not understand:
+
+Why products disappeared
+Why product counts changed
+Why results look different
+Which filters are currently active
+This creates confusion and increases abandonment.
+
+Customer Goal
+The customer should always understand:
+
+What filters exist
+What each filter does
+Which filters are active
+How to remove filters
+How filtering affects results
+without visually inspecting the page.
+
+Poor Implementation
+<input
+    type="checkbox"
+>
+
+<label>
+    In Stock
+</label>
+Problems:
+
+No context
+No grouping
+No active filter summary
+No result feedback
+Preferred Implementation
+<fieldset>
+
+    <legend>
+        Availability
+    </legend>
+
+    <input
+        id="in-stock"
+        type="checkbox"
+    >
+
+    <label for="in-stock">
+        In Stock
+    </label>
+
+</fieldset>
+Benefits:
+
+Clear grouping
+Explicit relationship
+Better navigation
+Clear purpose
+Reference Implementation
+Availability Filter
+<fieldset>
+
+    <legend>
+        Availability
+    </legend>
+
+    <input
+        id="in-stock"
+        type="checkbox"
+    >
+
+    <label for="in-stock">
+        In Stock
+    </label>
+
+    <input
+        id="out-of-stock"
+        type="checkbox"
+    >
+
+    <label for="out-of-stock">
+        Out of Stock
+    </label>
+
+</fieldset>
+Brand Filter
+<fieldset>
+
+    <legend>
+        Brand
+    </legend>
+
+    <input
+        id="coop"
+        type="checkbox"
+    >
+
+    <label for="coop">
+        Co-op
+    </label>
+
+    <input
+        id="tesco"
+        type="checkbox"
+    >
+
+    <label for="tesco">
+        Tesco
+    </label>
+
+</fieldset>
+Price Filter
+<fieldset>
+
+    <legend>
+        Price Range
+    </legend>
+
+    <input
+        id="under-five"
+        type="checkbox"
+    >
+
+    <label for="under-five">
+        Under £5
+    </label>
+
+</fieldset>
+Active Filter Summary
+Customers should be able to identify active filters quickly.
+
+<section>
+
+    <h2>
+        Active Filters
+    </h2>
+
+    <ul>
+
+        <li>
+            Brand: Co-op
+        </li>
+
+        <li>
+            Availability: In Stock
+        </li>
+
+    </ul>
+
+</section>
+Expected Screen Reader Experience
+Active Filters. Heading level 2.
+
+Brand: Co-op.
+
+Availability: In Stock.
+
+Dynamic Behaviour Example
+Customer Action
+Select:
+
+In Stock
+
+System Behaviour
+Results update.
+
+Customer remains on the filter.
+
+HTML
+<div
+    id="results-status"
+    role="status"
+>
+</div>
+JavaScript
+resultsStatus.textContent =
+    '11 products found.';
+Expected Outcome
+Customer understands:
+
+Filter applied
+Result count changed
+Filtering succeeded
+Expected Announcement
+11 products found.
+
+Live Region Example
+Announcements should communicate outcomes.
+
+HTML
+<div
+    id="filter-status"
+    role="status"
+>
+</div>
+JavaScript
+filterStatus.textContent =
+    'In Stock filter applied. 11 products found.';
+Expected Announcement
+In Stock filter applied. 11 products found.
+
+Filter Removal Example
+Customers MUST be able to remove active filters.
+
+HTML
+<button
+    type="button"
+>
+    Remove In Stock Filter
+</button>
+JavaScript
+filterStatus.textContent =
+    'In Stock filter removed. 84 products found.';
+Expected Announcement
+In Stock filter removed. 84 products found.
+
+Clear All Filters Example
+Customers SHOULD be able to remove all filters at once.
+
+HTML
+<button
+    type="button"
+>
+    Clear All Filters
+</button>
+JavaScript
+filterStatus.textContent =
+    'All filters removed. 84 products found.';
+Expected Announcement
+All filters removed. 84 products found.
+
+Filter Count Example
+Where practical, filter counts SHOULD be exposed.
+
+<label for="coop">
+    Co-op (18)
+</label>
+Expected announcement:
+
+Co-op. 18 products available.
+
+This helps customers make informed choices.
+
+Mobile Filter Example
+Filters are often presented in a modal or drawer.
+
+Open Filter Dialog
+<button>
+    Filters
+</button>
+Expected announcement:
+
+Filters. Button.
+
+Dialog Structure
+<dialog>
+
+    <h2>
+        Product Filters
+    </h2>
+
+</dialog>
+Focus SHOULD move into the dialog when opened.
+
+Focus SHOULD return to the triggering button when closed.
+
+Filter Loading Example
+Filtering frequently causes loading states.
+
+Start:
+
+filterStatus.textContent =
+    'Applying filter.';
+Completion:
+
+filterStatus.textContent =
+    '18 products found.';
+Preferred Combined Announcement
+filterStatus.textContent =
+    'Brand filter applied. 18 products found.';
+This is more concise and customer-focused.
+
+No Results Example
+Filters may reduce results to zero.
+
+HTML
+<section>
+
+    <h2>
+        No Matching Products
+    </h2>
+
+    <p>
+        Remove one or more filters to view additional products.
+    </p>
+
+</section>
+Expected Announcement
+No matching products.
+
+Remove one or more filters to view additional products.
+
+Screen Reader Experience
+Entry
+Expected announcement:
+
+Product Filters. Heading level 2.
+
+Navigation
+Expected announcement:
+
+Brand. Group.
+
+Co-op. Checkbox.
+
+Interaction
+Customer applies filter.
+
+Expected announcement:
+
+In Stock filter applied.
+
+Success
+Expected announcement:
+
+11 products found.
+
+Error
+Expected announcement:
+
+Filters could not be updated.
+
+Recovery
+Expected announcement:
+
+Try again or clear filters.
+
+Comparable Sighted Experience
+Sighted customers observe:
+
+Checked filters
+Result counts
+Active filter chips
+Empty state messaging
+Screen reader customers should receive equivalent understanding through:
+
+Announcements
+Status messages
+Active filter summaries
+Structured navigation
+The communication method differs.
+
+The customer outcome should not.
+
+Focus Standards
+After filtering:
+
+Focus SHOULD remain on the filter control.
+
+Do not move focus:
+
+To results
+To page top
+To navigation
+Announcements should communicate changes.
+
+Focus movement should not.
+
+Acceptance Criteria
+Pass if:
+
+Filters grouped semantically.
+Active filters discoverable.
+Result changes announced.
+Filter removal possible.
+Clear-all functionality available.
+No-results state communicated.
+Focus remains predictable.
+Fail if:
+
+Filters change results silently.
+Active filters hidden.
+Filter removal unavailable.
+Focus moves unexpectedly.
+Common Anti-Patterns
+Silent Filter Updates
+Results change without announcement.
+
+Visual-Only Active Filters
+Active filters indicated only through colour.
+
+Hidden Clear-All Function
+Customers cannot easily restore results.
+
+Focus Theft
+Focus moves after each filter interaction.
+
+No Result Counts
+Customers unable to determine filtering impact.
+
+Testing Procedure
+Keyboard Test
+Verify:
+
+Filters reachable.
+Filters operable.
+Filter removal possible.
+Screen Reader Test
+Verify:
+
+Filter groups announced.
+Active filters discoverable.
+Result updates announced.
+Clear-all filters reachable.
+Mobile Screen Reader Test
+Verify:
+
+Filter dialog usable.
+Focus behaviour predictable.
+Filter state understandable.
+Retail Scenario Test
+Search for milk.
+Apply availability filter.
+Apply brand filter.
+Remove brand filter.
+Clear all filters.
+Recover from no-results state.
+Pass if:
+
+Customer understands every state change.
+Results remain understandable.
+Recovery is available.
+WCAG 2.2 Mapping
+Supports:
+
+1.3.1 Info and Relationships
+2.4.3 Focus Order
+2.4.6 Headings and Labels
+3.2.2 On Input
+3.3.2 Labels or Instructions
+4.1.2 Name, Role, Value
+4.1.3 Status Messages
+BBC Screen Reader UX Mapping
+Supports:
+
+Filter Experiences
+Dynamic Updates
+Loading States
+Announced Content
+Recovery Design
+UX Improvements
+Relationship to Later Sections
+This section establishes the filtering model used throughout:
+
+Section 11: Sort Standards
+Section 12: Pagination Standards
+Section 13: Product Listing Standards
+Section 14: Product Detail Standards
+Section 15: Basket Standards
+Filtering implementations MUST comply with the requirements defined in this section.
