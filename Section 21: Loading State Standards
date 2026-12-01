@@ -1,0 +1,504 @@
+Section 21: Loading State Standards
+Purpose
+Loading states communicate that an action has started, is progressing or has completed.
+
+For sighted customers, loading is often communicated using:
+
+Spinners
+Progress bars
+Skeleton screens
+Animations
+Status banners
+Screen reader users frequently receive no information unless loading behaviour is implemented intentionally.
+
+Without appropriate loading communication, customers may believe:
+
+An action failed
+A control did not respond
+The system is frozen
+Additional activation is required
+This frequently leads to:
+
+Duplicate submissions
+Abandoned journeys
+Payment concerns
+Reduced customer confidence
+The objective is:
+
+Customers should always understand when processing has started, whether it is continuing and when it has completed.
+
+Related Design Guide Phases
+This section directly supports:
+
+Phase 11: Loading Experiences
+Phase 18: Error Handling
+Phase 19: Retry Journeys
+Phase 20: Dynamic Announcements
+Related Customer Journeys
+This section applies to:
+
+Search
+Filtering
+Sorting
+Pagination
+Authentication
+Basket Updates
+Delivery Selection
+Checkout
+Payment
+Order Confirmation
+Requirement
+Loading experiences MUST communicate:
+
+Action initiation
+Processing state
+Completion state
+Failure state
+Recovery options
+Customers MUST understand:
+
+Something is happening
+The action was received
+The process has completed
+Additional action is not required
+Loading indicators MUST NOT rely solely on visual presentation.
+
+Rationale
+Loading states are often invisible to screen reader users.
+
+Customers may repeatedly activate controls because they do not realise processing has already begun.
+
+Loading communication is especially important during:
+
+Search
+Authentication
+Delivery slot retrieval
+Payment processing
+Order confirmation
+Customer Goal
+The customer should always understand:
+
+When processing starts
+Whether they need to wait
+Whether they can continue
+Whether action is required
+without relying on visual indicators.
+
+Poor Implementation
+<div
+    class="spinner"
+></div>
+Problems:
+
+Visual only
+No announcement
+Customer uncertainty
+Increased duplicate actions
+Preferred Implementation
+<div
+    id="loading-status"
+    role="status"
+>
+</div>
+loadingStatus.textContent =
+    'Searching products.';
+Benefits:
+
+Action acknowledged
+Progress understood
+Confidence maintained
+Reference Implementation
+Standard Loading Status
+<div
+    id="loading-status"
+    role="status"
+>
+</div>
+Search Loading
+loadingStatus.textContent =
+    'Searching products.';
+Expected announcement:
+
+Searching products.
+
+Completion
+loadingStatus.textContent =
+    '84 products found.';
+Expected announcement:
+
+84 products found.
+
+Dynamic Behaviour Example
+Customer Action
+Customer activates:
+
+Search
+
+System Behaviour
+Results begin loading.
+
+HTML
+<div
+    id="search-status"
+    role="status"
+>
+</div>
+JavaScript
+searchStatus.textContent =
+    'Searching products.';
+Expected Outcome
+Customer understands:
+
+Action succeeded
+Search underway
+Results pending
+Expected Announcement
+Searching products.
+
+Live Region Example
+Loading states should be announced without moving focus.
+
+HTML
+<div
+    id="loading-status"
+    role="status"
+>
+</div>
+JavaScript
+loadingStatus.textContent =
+    'Loading additional products.';
+Expected Announcement
+Loading additional products.
+
+Completion
+loadingStatus.textContent =
+    '24 additional products loaded.';
+Expected announcement:
+
+24 additional products loaded.
+
+Search Loading Standards
+Customers should understand:
+
+Search started
+Search completed
+Search failed
+Start
+status.textContent =
+    'Searching products.';
+Success
+status.textContent =
+    '84 products found.';
+Failure
+status.textContent =
+    'Search unavailable.';
+Filter Loading Standards
+Preferred:
+
+status.textContent =
+    'Applying filter.';
+Completion:
+
+status.textContent =
+    '18 products found.';
+Better:
+
+status.textContent =
+    'Brand filter applied. 18 products found.';
+Customer outcomes are more important than internal technical states.
+
+Pagination Loading Standards
+Start:
+
+paginationStatus.textContent =
+    'Loading additional products.';
+Completion:
+
+paginationStatus.textContent =
+    '24 products loaded.';
+Expected announcement:
+
+24 products loaded.
+
+Basket Loading Standards
+Basket updates should acknowledge customer actions.
+
+Example
+basketStatus.textContent =
+    'Adding item to basket.';
+Completion:
+
+basketStatus.textContent =
+    'Item added to basket.';
+Expected announcement:
+
+Item added to basket.
+
+Delivery Loading Standards
+Delivery slot loading can take significant time.
+
+Example
+deliveryStatus.textContent =
+    'Loading delivery slots.';
+Completion:
+
+deliveryStatus.textContent =
+    '12 delivery slots available.';
+Expected announcement:
+
+12 delivery slots available.
+
+Authentication Loading Standards
+Customers should understand that sign-in is occurring.
+
+Example
+signinStatus.textContent =
+    'Signing in.';
+Completion:
+
+signinStatus.textContent =
+    'Signed in successfully.';
+Expected announcement:
+
+Signed in successfully.
+
+Payment Loading Standards
+Payment processing is particularly important.
+
+Example
+paymentStatus.textContent =
+    'Processing payment.';
+Expected announcement:
+
+Processing payment.
+
+Completion
+paymentStatus.textContent =
+    'Payment accepted.';
+Expected announcement:
+
+Payment accepted.
+
+Failure
+paymentStatus.textContent =
+    'Payment unsuccessful.';
+Expected announcement:
+
+Payment unsuccessful.
+
+Order Confirmation Loading Standards
+Where confirmation details load asynchronously:
+
+Example
+orderStatus.textContent =
+    'Preparing order confirmation.';
+Completion:
+
+orderStatus.textContent =
+    'Order confirmed.';
+Expected announcement:
+
+Order confirmed.
+
+Long-Running Operations
+Operations lasting more than a few seconds should provide reassurance.
+
+Example
+status.textContent =
+    'Still processing. Please wait.';
+Expected announcement:
+
+Still processing. Please wait.
+
+Extended Example
+status.textContent =
+    'Your order is still being processed.';
+This is preferable to repeated silent waiting.
+
+Progress Indicators
+Where progress can be measured, progress SHOULD be communicated.
+
+Example
+status.textContent =
+    'Uploading image. 50 percent complete.';
+Expected announcement:
+
+Uploading image. 50 percent complete.
+
+Duplicate Submission Prevention
+Customers should understand when actions have already been received.
+
+HTML
+<button
+    disabled
+>
+    Processing
+</button>
+Expected announcement:
+
+Processing.
+
+Preferred
+status.textContent =
+    'Payment submitted. Processing.';
+This provides greater confidence.
+
+Skeleton Screens
+Skeleton screens are visual aids only.
+
+They MUST NOT be relied upon as the sole loading indicator.
+
+Provide announcements in addition.
+
+Screen Reader Experience
+Entry
+Expected announcement:
+
+Search Products. Heading level 1.
+
+Navigation
+Customer activates search.
+
+Interaction
+Expected announcement:
+
+Searching products.
+
+Success
+Expected announcement:
+
+84 products found.
+
+Error
+Expected announcement:
+
+Search unavailable.
+
+Recovery
+Expected announcement:
+
+Please try again.
+
+Comparable Sighted Experience
+Sighted customers observe:
+
+Spinners
+Skeleton screens
+Progress bars
+Status banners
+Completion indicators
+Screen reader customers should receive equivalent understanding through:
+
+Live regions
+Status announcements
+Progress announcements
+Completion announcements
+The communication method differs.
+
+The customer outcome should not.
+
+Loading Structure Standards
+Recommended sequence:
+
+Action Initiated
+
+↓
+
+Processing
+
+↓
+
+Progress (Optional)
+
+↓
+
+Complete
+
+or
+
+Failed
+
+↓
+
+Recovery
+This sequence supports customer confidence.
+
+Acceptance Criteria
+Pass if:
+
+Processing announced.
+Completion announced.
+Failure announced.
+Recovery available.
+Duplicate submissions discouraged.
+Long-running operations acknowledged.
+Fail if:
+
+Loading is visual only.
+Processing silent.
+Completion silent.
+Customers retry unnecessarily.
+Common Anti-Patterns
+Spinner Only
+Skeleton Screen Only
+Silent Processing
+Silent Completion
+Silent Failure
+Duplicate Submission Risk
+Customer uncertain whether action was received.
+
+Testing Procedure
+Keyboard Test
+Verify:
+
+Processing state discoverable.
+Completion state discoverable.
+Screen Reader Test
+Verify:
+
+Loading announced.
+Completion announced.
+Failures announced.
+Progress announced where applicable.
+Mobile Screen Reader Test
+Verify:
+
+Processing states understandable.
+Long-running operations communicated.
+Retail Scenario Test
+Search for products.
+Apply filters.
+Load additional products.
+Sign in.
+Choose delivery slot.
+Submit payment.
+Receive order confirmation.
+Pass if:
+
+Every significant loading state is communicated.
+Customers understand system activity.
+Confidence maintained throughout.
+WCAG 2.2 Mapping
+Supports:
+
+1.3.1 Info and Relationships
+2.2.1 Timing Adjustable
+3.2.2 On Input
+4.1.2 Name, Role, Value
+4.1.3 Status Messages
+BBC Screen Reader UX Mapping
+Supports:
+
+Loading Experiences
+Dynamic Updates
+Announced Content
+Recovery Design
+Customer Confidence
+UX Improvements
+Relationship to Later Sections
+This section establishes the loading behaviour model used throughout:
+
+Section 22: Error Handling Standards
+Section 23: Retry Standards
+Section 24: Session Management Standards
+All loading experiences MUST comply with the requirements defined in this section.
