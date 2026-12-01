@@ -1,0 +1,45 @@
+HTML Form Elements used for online shopping
+
+1. Structural & Grouping Elements
+
+• <form>: The container wrapping each distinct submission step (login, search bar, checkout).
+• <fieldset>: Groups related controls together (e.g., all credit card fields or a group of dietary filters).
+• <legend>: Provides an accessible title for a <fieldset>.
+`**: Associates text descriptions with specific inputs for accessibility and larger click targets.
+
+2. Text & Numeric Input Elements (<input>)
+
+• <input type="email">: Email login and guest checkout contact fields.
+• <input type="password">: Masked password entry.
+• <input type="search">: Global product search bar.
+• <input type="text">: Names, loyalty card numbers, postcodes, street addresses, and promo/voucher codes.
+• <input type="tel">: Mobile phone numbers for delivery SMS updates (and sometimes card numbers/CVVs with inputmode="numeric").
+• <input type="number">: Item quantity counters inside + / - steppers.
+• <input type="hidden">: Passes background data (like CSRF security tokens, product SKUs, or session IDs) upon submission.
+
+3. Selection & Choice Elements
+
+• <input type="checkbox">:
+	• "Remember me" & Terms/Conditions agreements
+	• Multi-select product filters (e.g., Vegan, Brand)
+	• Toggle switches (e.g., "In stock only")
+	• Allowing item substitutions
+• <input type="radio">:
+	• Single-choice filters (e.g., 4 stars & up)
+	• Delivery vs. Click & Collect toggles
+	• Delivery time-slot grids
+	• Payment method selection (Card, PayPal, Apple Pay)
+• <select> & <option>:
+	• Product sorting (Price: Low to High)
+	• Clothing size/colour variants
+	• UK Postcode address lookup results
+	• Card expiry month/year dropdowns
+• <datalist>: Provides native autocomplete suggestions for <input type="search"> or address fields.
+
+4. Multi-line & Interactive Elements
+
+• <textarea>: Multi-line text boxes for shopper substitution notes (e.g., "green bananas please") or courier delivery instructions (e.g., "leave in porch").
+• <button type="submit">: Submits forms (Sign in, Apply voucher, Place order).
+• <button type="button">: Triggers JavaScript actions without submitting the form (Show/Hide password, + / - quantity steppers, Find Address).
+• <button type="reset">: Clears all active search filters at once.
+• <output>: Dynamically displays calculated results, such as updated trolley totals or delivery fee thresholds.
