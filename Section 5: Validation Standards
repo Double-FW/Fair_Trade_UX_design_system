@@ -1,0 +1,476 @@
+Section 5: Validation Standards
+Purpose
+Validation is one of the most critical aspects of an audio-first retail experience.
+
+Validation is not simply an error detection mechanism.
+
+Validation is a customer assistance mechanism.
+
+Effective validation helps customers:
+
+Complete tasks successfully
+Recover from mistakes
+Build confidence
+Continue purchases
+Avoid abandonment
+Poor validation causes:
+
+Frustration
+Confusion
+Loss of confidence
+Increased support requests
+Basket abandonment
+Failed transactions
+This section defines validation requirements for all retail experiences.
+
+Related Design Guide Phases
+This section directly supports:
+
+Phase 12: Define Validation
+Phase 13: Authentication
+Phase 15: Basket Behaviour
+Phase 16: Checkout Experiences
+Phase 18: Error Handling
+Phase 19: Retry Experiences
+Related Customer Journeys
+Validation applies to:
+
+Sign In
+Registration
+Password Reset
+Product Search
+Promotion Codes
+Delivery Address Entry
+Payment Entry
+Basket Updates
+Checkout
+Account Management
+Requirement
+Validation MUST:
+
+Identify problems clearly.
+Explain why a problem exists.
+Explain how to fix the problem.
+Support recovery.
+Be available to assistive technologies.
+Be discoverable without visual inspection.
+Validation MUST NOT rely solely upon:
+
+Colour
+Icons
+Position
+Animation
+to communicate errors.
+
+Rationale
+Customers make mistakes.
+
+Retail systems should assume:
+
+Typing errors
+Memory errors
+Formatting errors
+Incomplete information
+Interrupted journeys
+Validation should support recovery rather than punish mistakes.
+
+The objective is completion.
+
+Not error detection.
+
+Customer Goal
+The customer should always understand:
+
+What is wrong
+Where the problem exists
+Why it is a problem
+How it can be fixed
+Whether the issue has been resolved
+without searching through a page.
+
+Poor Implementation
+<input
+    class="error"
+>
+Problems:
+
+Error communicated through styling only
+No explanation
+Not available to assistive technologies
+Poor Implementation
+<p>
+    Error
+</p>
+Problems:
+
+No context
+No recovery guidance
+No field association
+Preferred Implementation
+<label for="postcode">
+    Postcode
+</label>
+
+<input
+    id="postcode"
+    type="text"
+    aria-describedby="postcode-error"
+>
+
+<p
+    id="postcode-error"
+>
+    Enter a valid postcode,
+    for example M1 1AA.
+</p>
+Benefits:
+
+Problem identified
+Recovery guidance provided
+Relationship exposed programmatically
+Reference Implementation
+Inline Validation
+<label for="email">
+    Email Address
+</label>
+
+<input
+    id="email"
+    type="email"
+    aria-describedby="email-error"
+>
+
+<p id="email-error">
+</p>
+JavaScript
+
+emailError.textContent =
+    'Enter a valid email address.';
+Validation Summary
+Validation summaries help customers understand all errors before reviewing individual fields.
+
+<div
+    id="error-summary"
+    tabindex="-1"
+>
+
+    <h2>
+        There is a problem
+    </h2>
+
+    <ul>
+
+        <li>
+            Enter a valid email address
+        </li>
+
+        <li>
+            Enter a valid postcode
+        </li>
+
+    </ul>
+
+</div>
+Payment Validation
+<label for="card-number">
+    Card Number
+</label>
+
+<input
+    id="card-number"
+    aria-describedby="
+        card-number-error
+    "
+>
+
+<p id="card-number-error">
+</p>
+JavaScript
+
+cardNumberError.textContent =
+    'Enter a valid card number.';
+Promotion Code Validation
+<label for="promotion">
+    Promotion Code
+</label>
+
+<input
+    id="promotion"
+    type="text"
+>
+JavaScript
+
+promotionError.textContent =
+    'Promotion code expired.';
+Dynamic Behaviour Example
+Customer Action
+Submit checkout form.
+
+System Behaviour
+Postcode validation fails.
+
+HTML
+<p
+    id="postcode-error"
+>
+</p>
+JavaScript
+postcodeError.textContent =
+    'Enter a valid postcode, for example M1 1AA.';
+Expected Outcome
+Customer understands:
+
+Which field is invalid
+Why validation failed
+How to recover
+Expected Announcement
+Enter a valid postcode, for example M1 1AA.
+
+Live Region Example
+Validation failures often require immediate awareness.
+
+HTML
+<div
+    id="validation-status"
+    role="alert"
+>
+</div>
+JavaScript
+validationStatus.textContent =
+    'Enter a valid postcode, for example M1 1AA.';
+Expected Announcement
+Enter a valid postcode, for example M1 1AA.
+
+Sign-In Validation Example
+Customer enters incorrect credentials.
+
+HTML
+
+<div
+    id="signin-error"
+    role="alert"
+>
+</div>
+JavaScript
+
+signinError.textContent =
+    'Email address or password is incorrect.';
+Expected announcement:
+
+Email address or password is incorrect.
+
+Payment Failure Validation Example
+HTML
+
+<div
+    id="payment-error"
+    role="alert"
+>
+</div>
+JavaScript
+
+paymentError.textContent =
+    'Payment unsuccessful. Check your card details and try again.';
+Expected announcement:
+
+Payment unsuccessful.
+
+Check your card details and try again.
+
+Recovery Example
+Validation should support correction.
+
+Not merely identify problems.
+
+Poor:
+
+Invalid Input
+Better:
+
+Enter a valid postcode.
+Best:
+
+Enter a valid postcode,
+for example M1 1AA.
+The best example explains how to succeed.
+
+Screen Reader Experience
+Entry
+Customer enters field.
+
+Expected announcement:
+
+Postcode. Edit text.
+
+Navigation
+Customer moves to another field.
+
+Expected announcement:
+
+Email Address. Edit text.
+
+Interaction
+Customer submits invalid form.
+
+Expected announcement:
+
+There is a problem.
+
+Success
+Expected announcement:
+
+Delivery details saved.
+
+Error
+Expected announcement:
+
+Enter a valid postcode.
+
+Recovery
+Expected announcement:
+
+Enter a valid postcode, for example M1 1AA.
+
+Comparable Sighted Experience
+Sighted customers benefit from:
+
+Error styling
+Visual grouping
+Error placement
+Visual confirmation
+Screen reader customers should receive equivalent information through:
+
+Announcements
+Error summaries
+Field associations
+Validation messages
+The communication method differs.
+
+The customer outcome should not.
+
+Validation Timing Standards
+Validation MAY occur:
+
+On Submission
+Preferred for:
+
+Checkout
+Payment
+Registration
+On Field Exit
+Useful for:
+
+Email validation
+Postcode validation
+During Entry
+Use carefully.
+
+Avoid overwhelming customers with constant validation feedback.
+
+Validation Message Standards
+Validation messages SHOULD:
+
+Use plain language
+Explain problems
+Explain recovery
+Preferred:
+
+Enter a valid card number.
+Avoid:
+
+Error 3242
+Avoid:
+
+Validation Failed
+Acceptance Criteria
+Pass if:
+
+Validation identifies errors clearly.
+Validation supports recovery.
+Validation available to screen readers.
+Error summary provided.
+Errors linked to controls.
+Validation messages understandable.
+Customer can recover independently.
+Fail if:
+
+Validation relies on colour only.
+Errors not announced.
+Recovery guidance absent.
+Validation messages ambiguous.
+Common Anti-Patterns
+Colour-Only Validation
+<input class="invalid">
+with no explanation.
+
+Generic Error Messages
+Error
+Technical Error Messages
+Validation Error 500
+Missing Recovery Guidance
+Invalid Postcode
+without explaining what is valid.
+
+Automatic Error Focus Changes
+Moving focus repeatedly while customers are typing.
+
+Testing Procedure
+Keyboard Test
+Verify:
+
+Validation discoverable.
+Recovery possible.
+Focus predictable.
+Screen Reader Test
+Verify:
+
+Validation announced.
+Error summary announced.
+Error associated with field.
+Recovery instructions available.
+Mobile Screen Reader Test
+Verify:
+
+Validation announced.
+Error messages reachable.
+Recovery manageable.
+Retail Scenario Test
+Enter invalid email.
+Enter invalid postcode.
+Enter invalid payment information.
+Submit checkout.
+Recover successfully.
+Pass if:
+
+Errors understood.
+Recovery supported.
+Customer remains oriented.
+WCAG 2.2 Mapping
+Supports:
+
+3.3.1 Error Identification
+3.3.2 Labels or Instructions
+3.3.3 Error Suggestion
+3.3.4 Error Prevention
+3.3.7 Redundant Entry
+3.3.8 Accessible Authentication
+4.1.2 Name, Role, Value
+BBC Screen Reader UX Mapping
+Supports:
+
+Announced Content
+Dynamic Updates
+Recovery Design
+Error Management
+State Changes
+UX Improvements
+Relationship to Later Sections
+This section establishes the validation model used throughout:
+
+Section 6: Authentication Standards
+Section 7: Focus Management Standards
+Section 8: Announcement and Live Region Standards
+Section 15: Basket Standards
+Section 18: Checkout Flow Standards
+Section 19: Payment Standards
+All subsequent validation patterns MUST comply with the requirements defined in this section.
