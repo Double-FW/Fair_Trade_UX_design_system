@@ -1,0 +1,547 @@
+Section 6: Authentication Standards
+Purpose
+Authentication enables customers to:
+
+Access their accounts
+Manage personal information
+View order history
+Store delivery addresses
+Store payment methods
+Track orders
+Access loyalty programmes
+Complete purchases securely
+Authentication is one of the highest-risk areas for accessibility failures.
+
+Poor authentication experiences can prevent customers from accessing services entirely.
+
+This section establishes implementation standards for accessible authentication in retail environments.
+
+The objective is:
+
+Secure authentication with the lowest reasonable cognitive burden.
+
+Authentication should verify identity.
+
+It should not create unnecessary barriers.
+
+Related Design Guide Phases
+This section directly supports:
+
+Phase 13: Authentication
+Phase 14: Accessible Authentication Design
+Phase 16: Checkout Experiences
+Phase 17: Order Confirmation
+Phase 18: Error Handling
+Phase 19: Retry Experiences
+Related Customer Journeys
+This section applies to:
+
+Sign In
+Registration
+Password Reset
+Multi-Factor Authentication
+One-Time Codes
+Passkeys
+Session Renewal
+Guest Checkout
+Account Recovery
+Requirement
+Authentication MUST:
+
+Support independent completion
+Support assistive technologies
+Support password managers
+Support error recovery
+Provide accessible validation
+Provide status feedback
+Avoid unnecessary cognitive tests
+Authentication MUST NOT rely solely on:
+
+Memory challenges
+Visual puzzles
+Timed cognitive tasks
+Security questions
+unless no practical alternative exists.
+
+Rationale
+Customers may experience:
+
+Memory impairments
+Cognitive disabilities
+Dyslexia
+Visual impairments
+Motor impairments
+Attention differences
+Authentication systems should minimise unnecessary effort while preserving security.
+
+Difficulty authenticating often prevents customers from completing any retail task.
+
+Customer Goal
+The customer should always understand:
+
+Why they are being asked to authenticate
+What information is required
+Whether authentication succeeded
+How to recover from failure
+What alternative authentication methods exist
+Poor Implementation
+<input
+    type="text"
+    placeholder="Username"
+>
+
+<input
+    type="password"
+    placeholder="Password"
+>
+
+<button>
+    Login
+</button>
+Problems:
+
+Placeholders used as labels
+No context
+No recovery links
+No password manager guidance
+No validation relationship
+Preferred Implementation
+<form>
+
+    <h1>
+        Sign In
+    </h1>
+
+    <p>
+        Sign in to access saved addresses,
+        payment methods and order history.
+    </p>
+
+    <label for="email">
+        Email Address
+    </label>
+
+    <input
+        id="email"
+        type="email"
+        autocomplete="email"
+    >
+
+    <label for="password">
+        Password
+    </label>
+
+    <input
+        id="password"
+        type="password"
+        autocomplete="current-password"
+    >
+
+    <button type="submit">
+        Sign In
+    </button>
+
+</form>
+Benefits:
+
+Clear purpose
+Explicit labels
+Password manager support
+Context provided
+Reference Implementation
+Standard Sign-In Form
+<form>
+
+    <h1>
+        Sign In
+    </h1>
+
+    <fieldset>
+
+        <legend>
+            Sign-In Details
+        </legend>
+
+        <label for="email">
+            Email Address
+        </label>
+
+        <input
+            id="email"
+            type="email"
+            autocomplete="email"
+        >
+
+        <label for="password">
+            Password
+        </label>
+
+        <input
+            id="password"
+            type="password"
+            autocomplete="current-password"
+        >
+
+    </fieldset>
+
+    <button type="submit">
+        Sign In
+    </button>
+
+    <a href="/reset-password">
+        Forgot Password?
+    </a>
+
+</form>
+Show Password Control
+Customers should be able to verify password entry.
+
+<label for="password">
+    Password
+</label>
+
+<input
+    id="password"
+    type="password"
+>
+
+<button
+    type="button"
+    aria-pressed="false"
+>
+    Show Password
+</button>
+Expected announcement:
+
+Show Password. Button.
+
+After activation:
+
+Show Password. Pressed.
+
+Passkey Authentication
+Passkeys SHOULD be offered where supported.
+
+<button type="button">
+    Sign In with Passkey
+</button>
+Expected announcement:
+
+Sign In with Passkey. Button.
+
+Passkeys reduce reliance on memory and support accessible authentication.
+
+One-Time Code Authentication
+<label for="verification-code">
+    Verification Code
+</label>
+
+<input
+    id="verification-code"
+    inputmode="numeric"
+    autocomplete="one-time-code"
+>
+Expected announcement:
+
+Verification Code. Edit text.
+
+Registration Example
+<form>
+
+    <h1>
+        Create Account
+    </h1>
+
+    <label for="email">
+        Email Address
+    </label>
+
+    <input
+        id="email"
+        type="email"
+    >
+
+    <label for="password">
+        Create Password
+    </label>
+
+    <input
+        id="password"
+        type="password"
+    >
+
+    <button type="submit">
+        Create Account
+    </button>
+
+</form>
+The purpose of the action should always be explicit.
+
+Password Reset Example
+<form>
+
+    <h1>
+        Reset Password
+    </h1>
+
+    <label for="email">
+        Email Address
+    </label>
+
+    <input
+        id="email"
+        type="email"
+    >
+
+    <button type="submit">
+        Send Password Reset Link
+    </button>
+
+</form>
+Expected confirmation:
+
+Password reset link sent.
+
+Dynamic Behaviour Example
+Customer Action
+Submit sign-in form.
+
+System Behaviour
+Authentication succeeds.
+
+HTML
+<div
+    id="signin-status"
+    role="status"
+>
+</div>
+JavaScript
+signinStatus.textContent =
+    'Signed in successfully.';
+Expected Outcome
+Customer understands:
+
+Authentication succeeded.
+Account access granted.
+Account features now available.
+Expected Announcement
+Signed in successfully.
+
+Live Region Example
+Authentication failures require immediate awareness.
+
+HTML
+<div
+    id="signin-error"
+    role="alert"
+>
+</div>
+JavaScript
+signinError.textContent =
+    'Email address or password is incorrect.';
+Expected Announcement
+Email address or password is incorrect.
+
+Session Expiry Example
+Customers should receive advance warning.
+
+HTML
+<div
+    id="session-warning"
+    role="alert"
+>
+</div>
+JavaScript
+sessionWarning.textContent =
+    'Your session will expire in 2 minutes.';
+Expected Announcement
+Your session will expire in 2 minutes.
+
+Authentication Recovery Example
+Sign-in failed.
+
+Recovery should be obvious.
+
+<a href="/reset-password">
+    Reset Password
+</a>
+<a href="/help">
+    Get Help Signing In
+</a>
+Customers should never encounter a dead end.
+
+Screen Reader Experience
+Entry
+Expected announcement:
+
+Sign In. Heading level 1.
+
+Navigation
+Expected announcement:
+
+Email Address. Edit text.
+
+Password. Protected edit text.
+
+Interaction
+Expected announcement:
+
+Sign In. Button.
+
+Success
+Expected announcement:
+
+Signed in successfully.
+
+Error
+Expected announcement:
+
+Email address or password is incorrect.
+
+Recovery
+Expected announcement:
+
+Reset Password. Link.
+
+Comparable Sighted Experience
+Sighted customers benefit from:
+
+Contextual instructions
+Visual status indicators
+Password visibility controls
+Error placement
+Recovery guidance
+Screen reader customers should receive equivalent information through:
+
+Labels
+Status announcements
+Validation messages
+Recovery links
+Authentication feedback
+Accessible Authentication Standards
+Authentication SHOULD:
+
+Support password managers
+Support passkeys
+Support one-time codes
+Support paste functionality
+Support autofill
+Authentication SHOULD NOT require:
+
+Security questions
+Character counting tasks
+Memorisation challenges
+Puzzle solving
+unless absolutely necessary.
+
+Multi-Factor Authentication Considerations
+If MFA is required:
+
+Customers should understand:
+
+Why verification is needed
+Where the code will be sent
+When it expires
+How to request another code
+Example:
+
+<p>
+    A six-digit verification code has
+    been sent to your email address.
+</p>
+Acceptance Criteria
+Pass if:
+
+Labels provided.
+Password managers supported.
+Error recovery available.
+Passkeys supported where practical.
+Validation accessible.
+Status updates announced.
+Customers can recover from failures.
+Fail if:
+
+Authentication relies on memory challenges.
+Recovery unavailable.
+Errors not announced.
+Password managers blocked.
+Session expiry silent.
+Common Anti-Patterns
+Security Questions
+What was your first teacher's name?
+Character Position Questions
+Enter the 3rd, 7th and 12th characters
+of your password.
+CAPTCHA Without Accessible Alternative
+Silent Authentication Failure
+Submitting credentials with no feedback.
+
+Forced Registration
+Preventing guest checkout without legitimate business need.
+
+Automatic Session Expiry
+Ending sessions without warning.
+
+Testing Procedure
+Keyboard Test
+Verify:
+
+Complete authentication possible.
+Password visibility control usable.
+Recovery links reachable.
+Screen Reader Test
+Verify:
+
+Labels announced.
+Password fields identified.
+Errors announced.
+Status updates announced.
+Mobile Screen Reader Test
+Verify:
+
+Correct virtual keyboards appear.
+One-time codes usable.
+Passkeys accessible.
+Recovery process understandable.
+Retail Scenario Test
+Sign in successfully.
+Enter incorrect password.
+Recover using reset password.
+Use one-time code.
+Complete account access.
+Pass if:
+
+Authentication understandable.
+Recovery available.
+Announcements appropriate.
+Customers remain oriented.
+WCAG 2.2 Mapping
+Supports:
+
+1.3.1 Info and Relationships
+2.4.6 Headings and Labels
+3.3.1 Error Identification
+3.3.2 Labels or Instructions
+3.3.3 Error Suggestion
+3.3.8 Accessible Authentication (Minimum)
+3.3.9 Accessible Authentication (Enhanced)
+4.1.2 Name, Role, Value
+BBC Screen Reader UX Mapping
+Supports:
+
+Content Order
+Announced Content
+Dynamic Updates
+Recovery Design
+Error Handling
+State Changes
+Focus Behaviour
+Relationship to Later Sections
+This section establishes the authentication model used throughout:
+
+Section 7: Focus Management Standards
+Section 8: Announcement and Live Region Standards
+Section 18: Checkout Flow Standards
+Section 19: Payment Standards
+Section 24: Session Management Standards
+All authentication journeys MUST comply with the requirements defined in this section.
