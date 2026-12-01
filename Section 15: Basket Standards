@@ -1,0 +1,551 @@
+Section 15: Basket Standards
+Purpose
+The basket represents the transition from product discovery to purchase intent.
+
+A customer's basket should provide:
+
+Confidence
+Control
+Transparency
+Recovery options
+Customers use the basket to:
+
+Review selected products
+Update quantities
+Remove unwanted products
+Compare costs
+Apply promotions
+Review delivery impacts
+Prepare for checkout
+For sighted customers, basket state changes are often communicated visually through:
+
+Quantity updates
+Price changes
+Promotional highlights
+Stock warnings
+Visual confirmations
+Screen reader customers should receive equivalent information and confidence.
+
+The objective is:
+
+Customers should always understand what is in their basket, how it has changed, what it costs and what actions are available.
+
+Related Design Guide Phases
+This section directly supports:
+
+Phase 13: Basket Behaviour
+Phase 15: Checkout Preparation
+Phase 18: Error Handling
+Phase 19: Retry Journeys
+Phase 20: Dynamic Announcements
+Related Customer Journeys
+This section applies to:
+
+Product Discovery
+Product Selection
+Basket Building
+Quantity Management
+Promotion Application
+Delivery Planning
+Checkout Preparation
+Requirement
+Every basket MUST communicate:
+
+Basket contents
+Product quantities
+Product prices
+Basket total
+Availability issues
+Promotion impacts
+Available actions
+Customers MUST understand:
+
+What has been added
+What has been removed
+What has changed
+What the basket currently costs
+What actions can be taken
+without relying upon visual inspection.
+
+Rationale
+The basket is frequently where purchase confidence is established or lost.
+
+Customers should never need to guess:
+
+Whether an item was added
+Whether a quantity changed
+Whether a promotion worked
+Whether delivery affects pricing
+Whether products remain available
+The basket must provide transparency.
+
+Customer Goal
+The customer should always understand:
+
+Basket contents
+Quantity of each item
+Current basket value
+Delivery implications
+Available next actions
+without needing sighted assistance.
+
+Poor Implementation
+<div class="basket">
+
+    <span>Milk</span>
+
+    <button>+</button>
+
+</div>
+Problems:
+
+Quantity unclear
+Price absent
+Action ambiguous
+Product information incomplete
+Preferred Implementation
+<article>
+
+    <h2>
+        Co-op Semi-Skimmed Milk
+    </h2>
+
+    <p>
+        Quantity: 2
+    </p>
+
+    <p>
+        £4.80
+    </p>
+
+    <button>
+        Increase Quantity
+    </button>
+
+    <button>
+        Remove Item
+    </button>
+
+</article>
+Benefits:
+
+Product identifiable
+Quantity explicit
+Pricing available
+Actions understandable
+Reference Implementation
+Basket Item
+<article>
+
+    <h2>
+        Co-op Semi-Skimmed Milk
+    </h2>
+
+    <p>
+        Quantity: 2
+    </p>
+
+    <p>
+        Unit Price: £2.40
+    </p>
+
+    <p>
+        Item Total: £4.80
+    </p>
+
+</article>
+Basket Summary
+<section>
+
+    <h2>
+        Basket Summary
+    </h2>
+
+    <p>
+        4 Items
+    </p>
+
+    <p>
+        Basket Total £18.40
+    </p>
+
+</section>
+Expected announcement:
+
+Basket Summary. Heading level 2.
+
+4 Items.
+
+Basket Total £18.40.
+
+Checkout Button
+<button>
+    Proceed to Checkout
+</button>
+Preferred over:
+
+<button>
+    Continue
+</button>
+The outcome should be explicit.
+
+Quantity Management Standards
+Customers should understand quantity changes immediately.
+
+Quantity Control
+<label for="quantity">
+    Quantity
+</label>
+
+<input
+    id="quantity"
+    type="number"
+    min="1"
+    value="2"
+>
+Expected announcement:
+
+Quantity. Spin button. 2.
+
+Quantity Buttons
+<button>
+    Increase Quantity
+</button>
+
+<button>
+    Decrease Quantity
+</button>
+Actions should always describe outcomes.
+
+Dynamic Behaviour Example
+Customer Action
+Increase quantity from:
+
+2
+
+to:
+
+3
+
+System Behaviour
+Quantity changes.
+
+Basket value changes.
+
+HTML
+<div
+    id="basket-status"
+    role="status"
+>
+</div>
+JavaScript
+basketStatus.textContent =
+    'Quantity updated to 3. Basket total £21.20.';
+Expected Outcome
+Customer understands:
+
+Quantity changed
+Basket total changed
+Basket updated successfully
+Expected Announcement
+Quantity updated to 3. Basket total £21.20.
+
+Live Region Example
+Basket changes should be announced without moving focus.
+
+HTML
+<div
+    id="basket-status"
+    role="status"
+>
+</div>
+JavaScript
+basketStatus.textContent =
+    'Co-op Semi-Skimmed Milk added to basket.';
+Expected Announcement
+Co-op Semi-Skimmed Milk added to basket.
+
+Removal Example
+basketStatus.textContent =
+    'Co-op Semi-Skimmed Milk removed from basket.';
+Expected announcement:
+
+Co-op Semi-Skimmed Milk removed from basket.
+
+Promotion Code Standards
+Customers should understand:
+
+Success
+Failure
+Discount value
+HTML
+<label for="promotion-code">
+    Promotion Code
+</label>
+
+<input
+    id="promotion-code"
+    type="text"
+>
+Successful Application
+basketStatus.textContent =
+    'Promotion applied. £10 discount added.';
+Expected announcement:
+
+Promotion applied. £10 discount added.
+
+Failed Application
+basketStatus.textContent =
+    'Promotion code expired.';
+Expected announcement:
+
+Promotion code expired.
+
+Availability Changes
+Stock levels may change while items remain in the basket.
+
+Customers should be informed.
+
+Example
+basketStatus.textContent =
+    'Co-op Semi-Skimmed Milk is now unavailable.';
+Expected announcement:
+
+Co-op Semi-Skimmed Milk is now unavailable.
+
+Recovery
+basketStatus.textContent =
+    'View similar products.';
+Expected announcement:
+
+View similar products.
+
+Delivery Impact Standards
+The basket should support delivery planning.
+
+Example
+<section>
+
+    <h2>
+        Delivery Summary
+    </h2>
+
+    <p>
+        Eligible for Next Day Delivery
+    </p>
+
+</section>
+Expected announcement:
+
+Eligible for Next Day Delivery.
+
+Delivery Cost Example
+<p>
+    Delivery Cost £4.99
+</p>
+Customers should understand delivery impacts before checkout.
+
+Saved For Later Example
+Customers may move products out of the active basket.
+
+HTML
+<button>
+    Save for Later
+</button>
+Announcement
+basketStatus.textContent =
+    'Co-op Semi-Skimmed Milk saved for later.';
+Expected announcement:
+
+Co-op Semi-Skimmed Milk saved for later.
+
+Empty Basket Standards
+Empty states must support recovery.
+
+HTML
+<section>
+
+    <h2>
+        Your Basket Is Empty
+    </h2>
+
+    <p>
+        Browse products to start shopping.
+    </p>
+
+</section>
+Expected Announcement
+Your Basket Is Empty.
+
+Browse products to start shopping.
+
+Basket Persistence Standards
+Customers should understand if baskets persist between sessions.
+
+Example
+<p>
+    Your basket has been saved.
+</p>
+Expected announcement:
+
+Your basket has been saved.
+
+Screen Reader Experience
+Entry
+Expected announcement:
+
+Basket. Heading level 1.
+
+Navigation
+Expected announcement:
+
+Basket Summary. Heading level 2.
+
+Interaction
+Customer increases quantity.
+
+Expected announcement:
+
+Quantity updated to 3.
+
+Success
+Expected announcement:
+
+Item added to basket.
+
+Error
+Expected announcement:
+
+Product unavailable.
+
+Recovery
+Expected announcement:
+
+View similar products.
+
+Comparable Sighted Experience
+Sighted customers observe:
+
+Basket updates
+Quantity changes
+Promotions
+Stock warnings
+Basket totals
+Screen reader customers should receive equivalent understanding through:
+
+Announcements
+Status messages
+Product structure
+Dynamic updates
+The communication method differs.
+
+The customer outcome should not.
+
+Basket Structure Standards
+Recommended order:
+
+Basket Heading
+
+Basket Summary
+
+Basket Items
+
+Promotions
+
+Delivery Summary
+
+Basket Total
+
+Checkout Action
+This order supports review before commitment.
+
+Acceptance Criteria
+Pass if:
+
+Basket contents available.
+Quantities understandable.
+Prices available.
+Totals communicated.
+Promotions announced.
+Stock changes communicated.
+Empty basket state supported.
+Checkout action explicit.
+Fail if:
+
+Basket changes occur silently.
+Prices unavailable.
+Totals unclear.
+Actions ambiguous.
+Common Anti-Patterns
+Silent Add-To-Basket
+Customer does not know action succeeded.
+
+Price Changes Without Explanation
+Quantity Changes Without Notification
+Hidden Promotion Effects
+Empty Basket Without Recovery Path
+Ambiguous Actions
+Update
+instead of:
+
+Update Basket
+Testing Procedure
+Keyboard Test
+Verify:
+
+Basket reachable.
+Quantity changes possible.
+Items removable.
+Screen Reader Test
+Verify:
+
+Item information announced.
+Quantity changes announced.
+Total updates announced.
+Promotions announced.
+Mobile Screen Reader Test
+Verify:
+
+Basket understandable.
+Quantity controls usable.
+Checkout discoverable.
+Retail Scenario Test
+Add product to basket.
+Add second product.
+Change quantity.
+Apply promotion.
+Remove product.
+Save product for later.
+Proceed to checkout.
+Pass if:
+
+Customer understands every basket state.
+Basket supports confident decision-making.
+Recovery available throughout.
+WCAG 2.2 Mapping
+Supports:
+
+1.3.1 Info and Relationships
+1.3.2 Meaningful Sequence
+2.4.6 Headings and Labels
+3.2.2 On Input
+3.3.2 Labels or Instructions
+4.1.2 Name, Role, Value
+4.1.3 Status Messages
+BBC Screen Reader UX Mapping
+Supports:
+
+Basket Behaviour
+Dynamic Updates
+Recovery Design
+Announced Content
+State Changes
+UX Improvements
+Relationship to Later Sections
+This section establishes the basket model used throughout:
+
+Section 16: Delivery Selection Standards
+Section 17: Order Summary Standards
+Section 18: Checkout Flow Standards
+Section 19: Payment Standards
+All basket implementations MUST comply with the requirements defined in this section.
