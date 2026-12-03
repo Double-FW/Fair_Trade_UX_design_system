@@ -34,23 +34,23 @@ A screen reader customer should receive an experience of comparable quality, con
 Do Not Design Screens. Design Conversations.
 Visual interfaces communicate using:
 
-Layout
-Proximity
-Hierarchy
-Colour
-Typography
-Motion
-Icons
-Spatial relationships
+- Layout
+- Proximity
+- Hierarchy
+- Colour
+- Typography
+- Motion
+- Icons
+- Spatial relationships
 Screen reader experiences communicate using:
 
-Structure
-Sequence
-Grouping
-Announcements
-Navigation
-State changes
-Context
+- Structure
+- Sequence
+- Grouping
+- Announcements
+- Navigation
+- State changes
+- Context
 A sighted customer can see what changed.
 
 A screen reader customer must be told what changed.
@@ -59,7 +59,7 @@ At every point in the journey ask:
 
 What would a customer need to hear to have the same level of understanding as a customer who can see the screen?
 
-The Progressive Layer Model
+### The Progressive Layer Model
 This methodology deliberately delays discussion of components, HTML, ARIA and code.
 
 Those are implementation details.
@@ -79,20 +79,20 @@ Ignore components.
 
 Document:
 
-Why has the customer arrived?
-What are they hoping to achieve?
-What would success look like?
-What obstacles might prevent success?
+- Why has the customer arrived?
+- What are they hoping to achieve?
+- What would success look like?
+- What obstacles might prevent success?
 Examples:
 
-Sign into account
-Search products
-Browse categories
-Compare products
-Create a basket
-Select delivery options
-Purchase products
-Track an order
+- Sign into account
+- Search products
+- Browse categories
+- Compare products
+- Create a basket
+- Select delivery options
+- Purchase products
+- Track an order
 Before designing accessibility, define customer intent.
 
 ## Phase 2: Define the Customer Narrative
