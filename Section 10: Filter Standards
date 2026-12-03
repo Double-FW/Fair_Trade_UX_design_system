@@ -315,28 +315,9 @@ Co-op. 18 products available.
 
 This helps customers make informed choices.
 
-Mobile Filter Example
-Filters are often presented in a modal or drawer.
+### Mobile filter modal
 
-Open Filter Dialog
-<button>
-    Filters
-</button>
-Expected announcement:
-
-Filters. Button.
-
-Dialog Structure
-<dialog>
-
-    <h2>
-        Product Filters
-    </h2>
-
-</dialog>
-Focus SHOULD move into the dialog when opened.
-
-Focus SHOULD return to the triggering button when closed.
+Use the complete named modal in [Focus Management Standards](Section%207%3A%20Focus%20Management%20Standards) when filters genuinely block the background task. Display the current applied filters on return. Update results only after Apply where the panel uses draft changes. Cancel and Escape preserve the applied state. If the host uses a non-modal drawer, keep background access available and document its own focus and close behaviour.
 
 Filter Loading Example
 Filtering frequently causes loading states.

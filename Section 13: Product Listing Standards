@@ -238,6 +238,9 @@ Expected Announcement
 Co-op Semi-Skimmed Milk is now out of stock.
 
 Product Pricing Standards
+
+When the same product appears more than once, distinguish actionable variants in the visible or accessible action name while keeping the visible phrase intact. Test a page containing at least two variants by keyboard, in a screen-reader control list, and with the supported speech input.
+
 Prices MUST be communicated clearly.
 
 Preferred:

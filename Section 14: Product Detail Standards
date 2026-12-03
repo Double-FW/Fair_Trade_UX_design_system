@@ -324,26 +324,15 @@ Expected announcement:
 
 Product now out of stock.
 
-Product Image Standards
-Images support understanding.
+### Product images
 
-However critical information MUST NOT depend solely on images.
+Provide text equivalents for meaningful details people need to compare or select a product. If an adjacent description already expresses all the useful information and the adjacent image repeats it, use empty alt on the non-interactive image. Keep the accessible name of an image-only link or button meaningful.
 
-Product Image
-<img
-    src="milk.jpg"
-    alt="Co-op Semi-Skimmed Milk 2 Litres"
->
-Alt text should identify the product.
+```html
+<img src="walking-shoe-sole.jpg" alt="Deep tread with widely spaced grooves">
+```
 
-Do not duplicate all product information in alt text.
-
-Decorative Images
-<img
-    src="background.jpg"
-    alt=""
->
-Decorative imagery should be ignored by assistive technologies.
+Use an example description that matches the actual image. Show crucial details, such as variant or special features, in structured product text as well. Test the product decision with images unavailable and with the supported screen-reader configuration.
 
 Pricing Standards
 Customers MUST understand:
