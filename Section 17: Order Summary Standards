@@ -292,6 +292,9 @@ Expected announcement:
 Visa ending 1234.
 
 Edit Links Standards
+
+Carry valid choices through edits. Revalidate any affected stock, quantity, variant, delivery eligibility, slot, discount and final total before commitment. Show changed values and what needs reconfirmation. If a price or slot changes during submission, return to an updated review before accepting a fresh commitment.
+
 Customers should be able to correct mistakes easily.
 
 HTML
@@ -386,17 +389,8 @@ Product availability may change before payment.
 
 Example
 summaryStatus.textContent =
-    'One item is no longer available.';
-Expected announcement:
-
-One item is no longer available.
-
-Recovery
-summaryStatus.textContent =
-    'Review basket before continuing.';
-Expected announcement:
-
-Review basket before continuing.
+    'One item is no longer available. Review your basket before continuing.';
+Expected feedback describes the item change and directs the customer to the visible Edit Basket action.
 
 Submit Order Action
 The financial consequence should be explicit.

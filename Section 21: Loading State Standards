@@ -263,7 +263,7 @@ Expected announcement:
 Signed in successfully.
 
 Payment Loading Standards
-Payment processing is particularly important.
+Use processing until an authoritative outcome is available. A timeout or lost response may mean status is unknown. Keep the attempt reference and expose status and support, and follow the outcomes in [Payment Standards](Section%2019%3A%20Payment%20Standards).
 
 Example
 paymentStatus.textContent =
@@ -287,7 +287,7 @@ Expected announcement:
 Payment unsuccessful.
 
 Order Confirmation Loading Standards
-Where confirmation details load asynchronously:
+Where confirmation details load asynchronously, show a completion message only when the order is recorded as confirmed:
 
 Example
 orderStatus.textContent =

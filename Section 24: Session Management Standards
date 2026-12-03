@@ -211,6 +211,9 @@ Expected announcement:
 Basket restored successfully.
 
 Checkout Progress Preservation Standards
+
+Distinguish the guest session, signed-in session and payment attempt. Tell customers which details were restored, what expired and where they can resume. On sign-in, make any guest and account basket merge clear and reviewable. Recheck stock, price, discounts and slots rather than presenting restored values as current. Retain only what is needed for the supported recovery flow. Reconnect to the existing payment attempt before enabling a new purchase action if its outcome is unresolved.
+
 Checkout progress should be preserved whenever practical.
 
 Example
@@ -245,7 +248,7 @@ Customers should understand:
 Why re-authentication is required
 What information remains preserved
 Payment Session Standards
-Payment sessions require special care.
+When a payment session expires, look up the existing attempt before restarting payment. Choose recovery based on the recorded outcome. The example below applies only if payment details need to be re-entered and a new attempt is confirmed safe.
 
 Example
 paymentStatus.textContent =

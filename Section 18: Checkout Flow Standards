@@ -110,29 +110,19 @@ Action explicit
 Outcome explicit
 Reduces cognitive effort
 Reference Implementation
-Typical Checkout Structure
-Basket
+### Example checkout states
 
-↓
+| State | Customer action and next step |
+|---|---|
+| Basket | Review items and start checkout. |
+| Customer details | Continue as a guest or sign in where supported, then enter or verify contact details. |
+| Delivery or collection | Choose the method and slot if applicable. |
+| Payment method | Choose or prepare the payment method. Continue to review. |
+| Review order | Check items, delivery and final total. The place-order action marks commitment. |
+| Processing or verification | Complete provider verification if required and check the recorded result. |
+| Outcome | Show the order or payment outcome actually recorded, with a safe recovery route. |
 
-Customer Details
-
-↓
-
-Delivery
-
-↓
-
-Payment
-
-↓
-
-Review Order
-
-↓
-
-Order Confirmation
-The flow should always communicate progress.
+Payment method selection does not itself mark a purchase as complete. Use [Payment Standards](Section%2019%3A%20Payment%20Standards) for the states after commitment and [Order Confirmation Standards](Section%2020%3A%20Order%20Confirmation%20Standards) for confirmed and pending outcomes.
 
 Checkout Page Example
 <main>
@@ -156,44 +146,22 @@ Checkout. Heading level 1.
 
 Customer Details. Heading level 2.
 
-Progress Indicator Standards
-Customers should understand progress through checkout.
+### Progress indicator
 
-HTML
-<nav
-    aria-label="Checkout Progress"
->
+Show only the applicable checkout steps. Mark the current item with `aria-current="step"` and use meaningful completed-state labels where needed. This example assumes the customer is choosing a payment method in a delivery checkout.
 
-    <ol>
-
-        <li>
-            Basket
-        </li>
-
-        <li>
-            Delivery
-        </li>
-
-        <li>
-            Payment
-        </li>
-
-        <li>
-            Review Order
-        </li>
-
-    </ol>
-
+```html
+<nav aria-label="Checkout progress">
+  <ol>
+    <li>Customer details (complete)</li>
+    <li>Delivery (complete)</li>
+    <li aria-current="step">Payment method</li>
+    <li>Review order</li>
+  </ol>
 </nav>
-Current Step Example
-<li
-    aria-current="step"
->
-    Payment
-</li>
-Expected announcement:
+```
 
-Payment. Current Step.
+Use Collection in place of Delivery when applicable. If a validated edit changes the active step, update the indicator and orient the customer to that step.
 
 Guest Checkout Standards
 Customers SHOULD be allowed to complete checkout without creating an account unless a legitimate business requirement prevents it.
@@ -227,7 +195,7 @@ HTML
 </div>
 JavaScript
 checkoutStatus.textContent =
-    'Delivery details saved. Payment step ready.';
+    'Delivery details saved. Choose a payment method next.';
 Expected Outcome
 Customer understands:
 
@@ -235,7 +203,7 @@ Progress saved
 Delivery step complete
 Payment available
 Expected Announcement
-Delivery details saved. Payment step ready.
+Delivery details saved. Choose a payment method next.
 
 Live Region Example
 Customers should receive updates as checkout progresses.
@@ -248,9 +216,9 @@ HTML
 </div>
 JavaScript
 checkoutStatus.textContent =
-    'Payment step completed. Review order ready.';
+    'Payment method selected. Review your order.';
 Expected Announcement
-Payment step completed. Review order ready.
+Payment method selected. Review your order.
 
 Validation Integration
 Validation should support progress.
@@ -302,7 +270,7 @@ Delivery Step Ready
 
 ↓
 
-Payment Step Ready
+Payment Method Step Ready
 
 ↓
 

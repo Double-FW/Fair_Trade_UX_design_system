@@ -280,49 +280,17 @@ paymentStatus.textContent =
 Expected Announcement
 Payment accepted.
 
-Payment Success Standards
-Customers should understand:
+### Payment and order outcomes
 
-Payment successful
-Order received
-Confirmation follows
-Example
-paymentStatus.textContent =
-    'Payment accepted. Preparing order confirmation.';
-Expected announcement:
+| Confirmed system state | Customer feedback and next action |
+|---|---|
+| Submitted or awaiting provider verification | Show processing or verification instructions. Keep the current attempt reference. |
+| Outcome pending or unknown, including a timeout or lost response | Explain that the outcome is being checked. Offer a status route and support. Do not start or invite a new payment while the original attempt is unresolved. |
+| Definitively declined or otherwise confirmed safe to retry | Explain the known outcome. Offer an eligible retry or another payment method. State that no charge occurred only when the payment provider confirms it. |
+| Authorised or captured, with order creation pending | Explain the known payment state and that the order is still being checked. Provide status and support. Do not label the order confirmed. |
+| Order recorded and confirmed | Show the order reference and describe payment and receipt status separately as confirmed by their respective systems. |
 
-Payment accepted. Preparing order confirmation.
-
-Payment Failure Standards
-Customers should be able to recover.
-
-HTML
-<div
-    id="payment-error"
-    role="alert"
->
-</div>
-JavaScript
-paymentError.textContent =
-    'Payment unsuccessful. Please check your payment details.';
-Expected Announcement
-Payment unsuccessful.
-
-Please check your payment details.
-
-Declined Payment Example
-paymentError.textContent =
-    'Payment declined by your bank.';
-Expected announcement:
-
-Payment declined by your bank.
-
-Recovery
-paymentError.textContent =
-    'Choose another payment method or try again.';
-Expected announcement:
-
-Choose another payment method or try again.
+Check the provider result and the retailer's order record after refresh, reconnection or provider return. Preserve the attempt reference through the relevant handoffs. See [Order Confirmation Standards](Section%2020%3A%20Order%20Confirmation%20Standards) and [Retry Standards](Section%2023%3A%20Retry%20Standards).
 
 Strong Customer Authentication
 Where additional verification is required:
@@ -354,7 +322,7 @@ Expected announcement:
 Verification Code. Edit text.
 
 Payment Retry Standards
-Retried payments should be communicated clearly.
+Offer an eligible retry only once the previous attempt has a confirmed outcome and a new attempt is safe. Communicate the new attempt clearly.
 
 Example
 paymentStatus.textContent =
@@ -383,7 +351,7 @@ Expected announcement:
 
 Processing Payment.
 
-This reduces accidental duplicate submissions.
+This reduces accidental repeat activation. Also prevent unintended duplicate order and payment creation in the integration and reconcile delayed or missing responses. In a test environment, exercise double activation, refresh, provider return and a lost response. Keep status and support reachable while the purchase action is unavailable.
 
 Payment Security Messaging
 Customers benefit from reassurance.
