@@ -87,6 +87,23 @@ Validate implementation with:
 - customer task and recovery scenarios; and
 - the applicable WCAG 2.2, EN 301 549, and legal requirements.
 
+## Related public Double FW guidance
+
+Use these resources when a Fair Trade section needs a broader method or reusable pattern. Keep the Fair Trade requirements, local decisions and evidence tied to the retail journey being assessed.
+
+| Fair Trade sections | Public guidance | When to use it |
+|---|---|---|
+| 3–8 and 21 | [Inclusive Multimodal UX](https://github.com/Double-FW/Inclusive-Multimodal-UX) | Keep meaning, state and control available across input and output modes. Coordinate speech, visual feedback and status updates. |
+| 4–6 and 17–24 | [Cognitive UX Design](https://github.com/Double-FW/Cognitive-UX-Design) | Reduce memory demands in forms and authentication. Design for review, interruption and recovery. |
+| 7 and 9–20 | [Cosmos UX Design](https://github.com/Double-FW/Cosmos-UX-Design) | Find reusable interaction guidance for focus, disclosure, filters, sorting and other web patterns. Apply the retail journey rules in Fair Trade. |
+| 25–27 and 34 | [QA Accessibility Testing](https://github.com/Double-FW/QA_Accessibility_Testing) | Turn applicable requirements into a verification plan, combining automated, manual and assistive-technology checks with traceable evidence. |
+| 28 and 35 | [Accessibility Demographics](https://github.com/Double-FW/Accessibility_Demographics) | Plan research coverage around functional access needs and record who and which contexts are under-represented. |
+| 28, 34 and 35 | [Data Ethics and Disability](https://github.com/Double-FW/Data_Ethics_and_Disability) | Plan what evidence can be collected, who can access it and how long it is retained. |
+| 29 | [Deceptive Patterns and Inclusive Experience Evaluation](https://github.com/Double-FW/Deceptive_Patterns_and-Inclusive_Experience_Evaluation) | Review choice, consent, pricing, pressure and barriers to cancellation. |
+| 20 and 32 | [Accessible Email Design](https://github.com/Double-FW/Accessible-Email-Design) | Design and verify transactional email for receipts, order updates, recovery and customer support. |
+| 30, 31, 33 and 34 | [European Accessibility Act delivery and evidence](https://github.com/Double-FW/European-Accessibility-Act-EAA-Compliance-Approach) | Track applicable obligations, verify the edition of each technical standard and tie decisions to evidence. |
+| 34, 36 and 37 | [Accessibility Programme Runbooks](https://github.com/Double-FW/Accessibility_Programme_Runbooks) | Assign ownership for programme decisions, follow-up and evidence, including work assisted by authorised agents. |
+
 ## Contributing
 
 Contributions should improve clarity, testability, and inclusive customer outcomes. Keep examples implementation-oriented and explain:
