@@ -118,11 +118,11 @@ Preferred Implementation
         £4.80
     </p>
 
-    <button>
+    <button type="button" aria-label="Increase Quantity: Co-op Semi-Skimmed Milk">
         Increase Quantity
     </button>
 
-    <button>
+    <button type="button" aria-label="Remove Item: Co-op Semi-Skimmed Milk">
         Remove Item
     </button>
 
@@ -190,29 +190,33 @@ Preferred over:
 The outcome should be explicit.
 
 Quantity Management Standards
+
+Use a unique field ID for every basket line. Include the line item or variant in the accessible name of repeated quantity and removal controls, while retaining their visible wording. After removing a line, move focus to the equivalent action on the next line, the previous line if there is no next line, or the empty-basket heading if none remain. Announce the outcome without repeating information already conveyed by focus.
+
 Customers should understand quantity changes immediately.
 
 Quantity Control
-<label for="quantity">
+<label for="quantity-milk">
     Quantity
 </label>
 
 <input
-    id="quantity"
+    id="quantity-milk"
+    aria-label="Quantity for Co-op Semi-Skimmed Milk"
     type="number"
     min="1"
     value="2"
 >
 Expected announcement:
 
-Quantity. Spin button. 2.
+Quantity for Co-op Semi-Skimmed Milk. Spin button. 2.
 
 Quantity Buttons
-<button>
+<button type="button" aria-label="Increase Quantity: Co-op Semi-Skimmed Milk">
     Increase Quantity
 </button>
 
-<button>
+<button type="button" aria-label="Decrease Quantity: Co-op Semi-Skimmed Milk">
     Decrease Quantity
 </button>
 Actions should always describe outcomes.

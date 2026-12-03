@@ -59,6 +59,9 @@ What range of products is displayed
 How to navigate further
 Pagination MUST NOT create uncertainty.
 
+
+Changing the page preserves the query, filters and sort. Match the current page marker to the displayed range and include the state in Back or product-return navigation where supported. For appended results, preserve the control or offer a predictable destination when it is removed. Apply the [shared results state](Section%209%3A%20Search%20Standards).
+
 Rationale
 Visual customers can observe:
 
@@ -134,7 +137,7 @@ Standard Pagination
     <ul>
 
         <li>
-            <button>
+            <button aria-current="page">
                 Page 1
             </button>
         </li>
@@ -154,15 +157,7 @@ Standard Pagination
     </ul>
 
 </nav>
-Current Page Example
-<button
-    aria-current="page"
->
-    Page 2
-</button>
-Expected announcement:
-
-Page 2. Current Page.
+The example shows page 1 as current for results 1 to 24. If page 2 becomes current, update the marker and the displayed range together.
 
 Result Range Example
 Preferred:

@@ -60,6 +60,9 @@ Whether sorting succeeded
 How sorting affected results
 Sorting MUST NOT occur silently.
 
+
+Reset pagination when the applied sort changes. Preserve query and compatible filters, and ignore responses for a previous sort selection. Apply the [shared results state](Section%209%3A%20Search%20Standards).
+
 Rationale
 Visual customers can often identify sorting changes by scanning product positions.
 

@@ -61,6 +61,13 @@ How to refine results
 What to do if no results exist
 Search MUST NOT rely solely on visual feedback.
 
+
+### Shared results state
+
+Treat query, applied filters, sort order, page or loaded range, and current results as one state. When the query, filter or sort changes, reset to the first page and keep other compatible selections. Pagination changes only the page or range. When the customer returns from a product, restore the prior results state and position where available.
+
+Apply only the response that matches the latest requested state. During a failed update, keep the last successfully applied results and identify whether the attempted change was applied. Report one coherent completion update for the applied state, including the count or range where useful. See [Filter Standards](Section%2010%3A%20Filter%20Standards), [Sort Standards](Section%2011%3A%20Sort%20Standards) and [Pagination Standards](Section%2012%3A%20Pagination%20Standards).
+
 Rationale
 Search is frequently a customer's first interaction with a retail service.
 
@@ -150,43 +157,19 @@ Search Status Region
 </div>
 This region communicates dynamic search updates.
 
-Search Suggestions Example
-Search suggestions can help customers discover products.
+### Search suggestions
 
-HTML
-<label for="search">
-    Search Products
-</label>
+For a short list of suggested searches, use ordinary named links or buttons the customer can reach and choose. Keep the original search form operable without selecting a suggestion. Update the visible list and its count together, and preserve focus in the search field while results arrive.
 
-<input
-    id="search"
-    type="search"
-    aria-describedby="suggestion-count"
->
-
-<p id="suggestion-count">
-    5 suggestions available
-</p>
-
-<ul>
-
-    <li>
-        Semi-Skimmed Milk
-    </li>
-
-    <li>
-        Whole Milk
-    </li>
-
+```html
+<p id="suggested-searches">Suggested searches</p>
+<ul aria-labelledby="suggested-searches">
+    <li><a href="/search?q=semi-skimmed+milk">Semi-skimmed milk</a></li>
+    <li><a href="/search?q=whole+milk">Whole milk</a></li>
 </ul>
-Expected Screen Reader Experience
-Search Products. Search box.
+```
 
-5 suggestions available.
-
-Semi-Skimmed Milk.
-
-Whole Milk.
+If the host presents interactive autocomplete inside the field, specify the combobox interaction, keyboard and touch selection, dismissal, empty results and submission of the original query. Verify out-of-order responses and the path that bypasses suggestions.
 
 Dynamic Behaviour Example
 Customer Action

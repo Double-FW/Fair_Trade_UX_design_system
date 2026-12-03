@@ -117,7 +117,7 @@ Preferred Implementation
 <article>
 
     <h3>
-        Co-op Semi-Skimmed Milk
+        <a href="/products/coop-semi-skimmed-milk">Co-op Semi-Skimmed Milk</a>
     </h3>
 
     <p>
@@ -128,7 +128,7 @@ Preferred Implementation
         In Stock
     </p>
 
-    <button>
+    <button type="button" aria-label="Add to Basket: Co-op Semi-Skimmed Milk">
         Add to Basket
     </button>
 
@@ -140,11 +140,14 @@ Price available
 Availability communicated
 Action explicit
 Reference Implementation
+
+Use a product detail link for the item name where there is a detail page. Keep the visible phrase in each accessible action name and add the product or variant as context. Use unique IDs if names reference card headings.
+
 Standard Product Listing
 <article>
 
     <h3>
-        Co-op Semi-Skimmed Milk 2 Litres
+        <a href="/products/coop-semi-skimmed-milk">Co-op Semi-Skimmed Milk 2 Litres</a>
     </h3>
 
     <p>
@@ -155,7 +158,7 @@ Standard Product Listing
         In Stock
     </p>
 
-    <button>
+    <button type="button" aria-label="Add to Basket: Co-op Semi-Skimmed Milk 2 Litres">
         Add to Basket
     </button>
 
