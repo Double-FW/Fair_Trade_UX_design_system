@@ -1,7 +1,7 @@
-Designing Audio-First Retail Experiences
+# Designing Audio-First Retail Experiences
 A Layered UX Design Method for Building Screen Reader Shopper Journeys Comparable to Sighted Experiences
 Based on BBC Screen Reader UX Methodology and Retail Design System Patterns
-Introduction
+## Introduction
 Most accessibility guidance focuses on components.
 
 Retail experiences are not made of components.
@@ -30,7 +30,7 @@ The objective is:
 
 A screen reader customer should receive an experience of comparable quality, confidence, efficiency and control to that of a sighted customer.
 
-Core Philosophy
+## Core Philosophy
 Do Not Design Screens. Design Conversations.
 Visual interfaces communicate using:
 
@@ -70,7 +70,7 @@ Each phase builds upon the previous phase.
 
 Only after every layer has been documented should implementation patterns be considered.
 
-Phase 1: Define the Shopper Goal
+## Phase 1: Define the Shopper Goal
 Ignore interfaces.
 
 Ignore accessibility requirements.
@@ -95,7 +95,7 @@ Purchase products
 Track an order
 Before designing accessibility, define customer intent.
 
-Phase 2: Define the Customer Narrative
+## Phase 2: Define the Customer Narrative
 Convert the task into a story.
 
 Example:
@@ -117,7 +117,7 @@ Context
 Decisions
 Outcomes
 Expectations
-Phase 3: Define Information Architecture
+## Phase 3: Define Information Architecture
 Screen reader users benefit greatly from strong structure.
 
 Document:
@@ -142,7 +142,7 @@ Delivery Options
 Payment Method
 A customer navigating exclusively through headings should still understand where they are.
 
-Phase 4: Define Groups
+## Phase 4: Define Groups
 Visual interfaces use cards and containers.
 
 Screen reader interfaces require meaningful grouping.
@@ -172,7 +172,7 @@ Groups communicate relationships.
 
 Without grouping, interfaces become disconnected controls with no context.
 
-Phase 5: Define Reading Order
+## Phase 5: Define Reading Order
 The BBC methodology places significant emphasis on announced content order.
 
 Document exactly what should be heard first.
@@ -193,7 +193,7 @@ Increase Quantity
 Product Name
 Meaning should always be introduced before interaction.
 
-Phase 6: Define the Non-Visual Script
+## Phase 6: Define the Non-Visual Script
 Now begin documenting what the user should hear.
 
 Define:
@@ -210,7 +210,7 @@ The customer is the listener.
 
 The interface is the narrator.
 
-Phase 7: Define Search Experiences
+## Phase 7: Define Search Experiences
 Search is one of the highest-value retail experiences.
 
 Many customers arrive with a specific objective and expect search to help them reach it as quickly as possible.
@@ -309,7 +309,7 @@ Try another search term or browse categories.
 
 The customer should always be able to continue.
 
-Phase 8: Define Product Discovery Experiences
+## Phase 8: Define Product Discovery Experiences
 Not all customers begin with search.
 
 Many customers browse.
@@ -372,7 +372,7 @@ Add to basket.
 
 Customers should never need to piece together individual fragments.
 
-Phase 9: Define Filter Experiences
+## Phase 9: Define Filter Experiences
 Filtering changes the shape of the catalogue.
 
 Customers should always understand:
@@ -426,7 +426,7 @@ Showing 184 products.
 
 Customers should understand why result counts changed.
 
-Phase 10: Define Sorting Experiences
+## Phase 10: Define Sorting Experiences
 Sorting changes the meaning of results.
 
 A screen reader customer should understand:
@@ -468,7 +468,7 @@ Sorted by price low to high.
 
 The change should never be silent.
 
-Phase 11: Define Pagination and Result Expansion
+## Phase 11: Define Pagination and Result Expansion
 Large product catalogues require additional navigation.
 
 Sighted customers can often see:
@@ -526,7 +526,7 @@ Completion
 
 Load More often provides a more understandable experience than complex page navigation.
 
-Phase 12: Define Loading Experiences
+## Phase 12: Define Loading Experiences
 Loading is frequently invisible to screen reader customers.
 
 Spinners do not communicate information.
@@ -604,7 +604,7 @@ Did my action work?
 
 Should I try again?
 
-Phase 13: Define Basket Behaviour
+## Phase 13: Define Basket Behaviour
 The basket is the customer's working memory.
 
 For many users it represents the centre of the purchasing journey.
@@ -686,7 +686,7 @@ What will I pay?
 
 What changed?
 
-Phase 14: Define Validation Experiences
+## Phase 14: Define Validation Experiences
 Validation is one of the most misunderstood parts of accessible design.
 
 Many teams view validation as a technical implementation concern.
@@ -792,7 +792,7 @@ Promotion code expired on 1 October 2026.
 
 Enter a different code.
 
-Phase 15: Define Authentication Journeys
+## Phase 15: Define Authentication Journeys
 Authentication is frequently one of the most significant barriers within retail experiences.
 
 Many organisations optimise authentication for security while unintentionally creating barriers for:
@@ -899,7 +899,7 @@ Session expired.
 
 Please sign in again.
 
-Phase 16: Accessible Authentication Strategy
+## Phase 16: Accessible Authentication Strategy
 The goal is authentication with the lowest reasonable cognitive burden.
 
 Recommended Methods
@@ -940,7 +940,7 @@ Often create disproportionate user burden.
 
 Authentication should feel secure, not hostile.
 
-Phase 17: Define Basket and Checkout Continuity
+## Phase 17: Define Basket and Checkout Continuity
 A customer should never feel that one stage of checkout is disconnected from another.
 
 Document continuity between:
@@ -970,7 +970,7 @@ These should remain available throughout checkout.
 
 A customer should never need to memorise information.
 
-Phase 18: Define Checkout Experiences
+## Phase 18: Define Checkout Experiences
 Checkout should be designed as a sequence of manageable tasks.
 
 Not a single large form.
@@ -1023,7 +1023,7 @@ Delivery information
 Contact information
 The journey ends with confidence and closure.
 
-Phase 19: Define Error Handling
+## Phase 19: Define Error Handling
 Errors are part of the primary customer journey.
 
 Document every significant failure condition.
@@ -1069,7 +1069,7 @@ Payment unsuccessful.
 
 Every error should contain a recovery path.
 
-Phase 20: Define Retry Journeys
+## Phase 20: Define Retry Journeys
 Recovery is part of inclusive design.
 
 Customers should never be left at a dead end.
@@ -1116,7 +1116,7 @@ Success:
 
 Payment accepted.
 
-Phase 21: Define Dynamic Announcements
+## Phase 21: Define Dynamic Announcements
 Dynamic events are a major source of information for sighted customers.
 
 These events must be documented as part of the experience.
@@ -1137,7 +1137,7 @@ Announcement
 Follow-Up State
 This becomes the audio script for the journey.
 
-Phase 22: Define Order Confirmation
+## Phase 22: Define Order Confirmation
 Order confirmation is often one of the most important moments in retail.
 
 The customer needs certainty.
@@ -1160,7 +1160,7 @@ Delivery scheduled for Tuesday between 10am and 12pm.
 
 Track your order at any time from your account.
 
-Phase 23: Review for Dark and Deceptive Patterns
+## Phase 23: Review for Dark and Deceptive Patterns
 Inclusive design requires transparency.
 
 Customers should understand:
@@ -1205,7 +1205,7 @@ Would a customer fully understand this decision if they could only hear the expe
 
 If not, redesign it.
 
-Phase 24: Research and Optimisation Framework
+## Phase 24: Research and Optimisation Framework
 The first release is not the final design.
 
 A complete guide should identify the areas requiring ongoing validation.
@@ -1292,7 +1292,7 @@ Most important:
 
 Can screen reader customers achieve comparable outcomes, with comparable confidence, to sighted customers?
 
-Final Deliverable
+## Final Deliverable
 The final output of this methodology is a Screen Reader Journey Specification.
 
 The specification should contain:
