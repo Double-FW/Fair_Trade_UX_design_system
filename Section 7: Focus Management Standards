@@ -64,6 +64,18 @@ Become trapped unintentionally
 Jump without explanation
 Customers should never need to guess where focus is located.
 
+
+### Choose feedback by transition
+
+| Transition | Focus | Feedback |
+|---|---|---|
+| Navigation to another page or checkout step | Use normal page navigation or place focus at the new main heading when using client-side routing. | Set the page title and heading to identify the destination. |
+| In-place update that leaves the active control usable | Keep focus on that control. | Use one persistent status for a meaningful result, such as a changed count or total. |
+| Failed submission with errors to correct | Move to a linked error summary where appropriate. | Give each field a visible, programmatically associated error. Avoid an additional live announcement of the same summary. |
+| Active control disappears | Move focus to the next logical control or a meaningful heading. | Convey the outcome and the available next action. |
+
+Apply the [announcement rules](Section%208%3A%20Announcement%20and%20Live%20Region%20Standards) and [validation examples](Section%205%3A%20Validation%20Standards).
+
 Rationale
 Sighted users can often recover from focus problems because they can visually inspect the page.
 
