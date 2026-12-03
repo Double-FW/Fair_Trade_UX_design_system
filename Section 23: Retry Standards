@@ -113,7 +113,7 @@ Contextual Retry
 <button>
     Retry Payment
 </button>
-Preferred when multiple actions may be available.
+Use this example only when the earlier payment attempt is confirmed safe to retry.
 
 Expected announcement:
 
@@ -249,36 +249,11 @@ Reloading delivery slots.
 
 Success
 12 delivery slots available.
-Payment Retry Standards
-Payment retries require special safeguards.
+### Payment retry and uncertainty
 
-Example
-Payment could not be completed.
-Recovery:
+Show Retry Payment or another payment action only after the previous attempt is confirmed safe to retry. Explain the previous outcome and the consequence of the new action. Preserve valid order details and review any changed amount before resubmitting.
 
-<button>
-    Retry Payment
-</button>
-Before retrying, customers should understand:
-
-No money has been taken.
-or
-
-Payment status unknown.
-as appropriate.
-
-Payment Uncertainty Standards
-Customers must never be encouraged to retry blindly.
-
-Example
-Payment status is being verified.
-Expected announcement:
-
-Payment status is being verified.
-
-Avoid
-Try paying again.
-before payment outcome is known.
+While the original outcome is pending or unknown, offer Check Payment Status and an accessible support route with the attempt or order reference. A status check must not create a new payment. Use the outcomes in [Payment Standards](Section%2019%3A%20Payment%20Standards).
 
 Automatic Retry Standards
 Automatic retry MAY be appropriate for:

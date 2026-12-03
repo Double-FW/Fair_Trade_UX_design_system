@@ -276,50 +276,14 @@ Hyde Town Centre Store.
 
 Available after 2pm tomorrow.
 
-Dynamic Behaviour Example
-Customer Action
-Payment accepted.
+### Confirmed order and pending order
 
-Confirmation page loads.
+Show an order-confirmation page only after the order is recorded as confirmed. On navigation, use the page title, main heading and appropriate focus to identify the result. If a pending page changes in place, use one persistent status to announce the new result and keep the order reference and next steps visible.
 
-System Behaviour
-Customer receives confirmation announcement.
-
-HTML
-<div
-    id="confirmation-status"
-    role="status"
->
-</div>
-JavaScript
-confirmationStatus.textContent =
-    'Order confirmed.';
-Expected Outcome
-Customer understands:
-
-Purchase succeeded
-Order recorded
-Confirmation available
-Expected Announcement
-Order confirmed.
-
-Live Region Example
-Confirmation details may load asynchronously.
-
-HTML
-<div
-    id="confirmation-status"
-    role="status"
->
-</div>
-JavaScript
-confirmationStatus.textContent =
-    'Order number 12345678 generated.';
-Expected Announcement
-Order number 12345678 generated.
+When payment is known but order creation is pending, explain both facts and provide status checking and support. Confirm receipt delivery only when its own status is known. See [Payment and order outcomes](Section%2019%3A%20Payment%20Standards) and [announcement guidance](Section%208%3A%20Announcement%20and%20Live%20Region%20Standards).
 
 Confirmation Email Standards
-Customers should understand that confirmation has been sent.
+Distinguish an order being confirmed, an email being queued and a receipt actually being sent. Provide usable order details and recovery routes on the service even when an email is delayed.
 
 Example
 <p>
@@ -331,6 +295,9 @@ Expected announcement:
 Confirmation email sent to customer@example.com.
 
 Order Tracking Standards
+
+Give guests a way to find order status and tracking after closing confirmation, for example from an accessible receipt and a guest lookup route with proportionate verification. Offer support if lookup or verification fails. Use [Customer Communications and Complaints Standards](Section%2032%3A%20Customer%20Communications%20and%20Complaints%20Standards) for cancellation, returns, refunds and complaints.
+
 Customers should be able to continue the journey.
 
 HTML
@@ -418,7 +385,7 @@ Confirmation details unavailable.
 Recovery
 Expected announcement:
 
-View order history or contact customer support.
+Use guest order lookup, view order history if signed in, or contact customer support.
 
 Comparable Sighted Experience
 Sighted customers observe:

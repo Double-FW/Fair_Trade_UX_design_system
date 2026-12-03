@@ -168,7 +168,7 @@ Customer Action
 Submit payment.
 
 System Behaviour
-Payment fails.
+The payment provider confirms a decline and the service determines a new attempt is safe.
 
 HTML
 <div
@@ -301,17 +301,9 @@ Recovery:
 Reset Password
 Link provided.
 
-Payment Error Standards
-Customers require reassurance.
+### Payment errors
 
-Preferred:
-
-Payment unsuccessful.
-
-No money has been taken.
-
-Please try again.
-This reduces uncertainty.
+Use the confirmed state from [Payment Standards](Section%2019%3A%20Payment%20Standards). Give a recovery action when safe. When status is pending or unknown, explain that the service is checking the original attempt, provide a status or support route and keep its reference available. Offer no new attempt while the original outcome is unresolved. Only say that no money has been taken when the provider confirms that fact.
 
 Delivery Error Standards
 Example:
