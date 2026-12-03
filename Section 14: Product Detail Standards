@@ -199,6 +199,9 @@ Product Specifications
 This structure exposes product characteristics programmatically.
 
 Variant Selection Standards
+
+Carry the selected product and variant, quantity and displayed price into the basket request. If the variant changes, update its availability and price before the customer can add it. Confirm the actual line item accepted by the basket.
+
 Customers should understand available product options.
 
 Size Selector

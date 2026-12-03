@@ -69,6 +69,9 @@ How to remove filters
 How to restore the original result set
 Filtering MUST NOT rely solely upon visual indicators.
 
+
+Keep selected filters separate from the last successfully applied filter state until the results update succeeds. If the update fails, identify what is still applied and offer a way to retry or revise the selection. Apply the [shared results state](Section%209%3A%20Search%20Standards).
+
 Rationale
 Filtering fundamentally changes the result set.
 
