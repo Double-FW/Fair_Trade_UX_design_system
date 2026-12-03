@@ -28,6 +28,8 @@ When retrieving excerpts for an agent or MCP server, retain the section number, 
 
 ## Decisions and evidence
 
+Use the [POUR+S interaction acceptance matrix](POURS-interaction-acceptance.md) to select the applicable interaction families and required states. Cite their IDs in the test record. Assess technical outcomes against the applicable baseline and collect Satisfactory outcome evidence separately. Record any unavailable host, assistive technology or participant checks with the reason.
+
 Proceed with a reversible assumption when it supports a useful draft. Record the assumption, what depends on it and who can confirm it. Ask the relevant owner to confirm decisions about supported platforms and assistive technology, customer promises, third-party journeys, data use, the applicable standards baseline, or any release decision or public claim. Pause the dependent action when confirmation is required.
 
 Use an approved test environment, synthetic customer data and payment-provider test credentials for checkout examples or verification. Keep live customer and payment details out of examples and evidence records. Route participant recruitment and data handling through the agreed research process. Use an access-controlled evidence reference where necessary.
