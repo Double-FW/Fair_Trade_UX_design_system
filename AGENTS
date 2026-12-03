@@ -1,0 +1,151 @@
+Repository purpose
+This repository contains the Fair Trade UX Design System, a Markdown-based implementation guide for building inclusive, audio-first e-commerce experiences.
+
+It is intended for:
+
+Designers and UX specialists
+Front-end engineers
+Accessibility specialists
+QA and test teams
+Researchers
+AI agents and MCP servers
+The primary goal is to give screen reader users information, context, confidence, and control comparable to a sighted customer.
+
+Repository structure
+The repository is primarily prose and examples, organised as:
+
+README.md — repository overview and section index
+Section 1: Introduction through Section 37: Accessibility Governance Operating Model
+Designing Audio-First Retail Experiences
+ML Form Elements used for online shopping
+LICENSE
+Section groups
+Sections 1–24: implementation foundations and retail journey standards
+Sections 25–31: accessibility, regulatory, and standards mappings
+Sections 32–37: communications, claims, evidence, supplier governance, research, and operating models
+Content conventions
+Preserve the numbered Section N: Title naming convention.
+Preserve cross-references to other sections exactly.
+Use clear, implementation-oriented language.
+Keep standards actionable and testable.
+Separate the customer action, system behaviour, assistive technology feedback, and acceptance criteria.
+Use inclusive examples covering keyboard, screen reader, mobile assistive technology, and recovery scenarios.
+Use real customer-outcome language rather than implementation-only descriptions.
+Required pattern for standards
+When adding or extending a section, include where appropriate:
+
+Purpose
+Related design-guide phases
+Related customer journeys
+Requirement
+Rationale
+Customer goal
+Poor implementation
+Preferred implementation
+Reference implementation
+Acceptance criteria
+Common anti-patterns
+Testing procedure
+Standards mappings
+Relationship to later sections
+Use MUST for mandatory requirements, SHOULD for recommendations, and MAY for optional behaviour.
+
+Implementation principles
+Apply these principles consistently:
+
+Prefer native HTML controls over custom widgets.
+Use semantic structure before interaction.
+Provide explicit, persistent labels.
+Preserve customer context through dynamic updates.
+Announce meaningful outcomes, not internal implementation activity.
+Maintain predictable focus.
+Communicate state changes programmatically.
+Ensure every error supports recovery.
+Avoid visual-only information.
+Prefer progressive enhancement.
+Do not replace native semantics with ARIA unless necessary.
+Ask whether an experience provides comparable understanding, confidence, and control.
+Code examples
+Use semantic HTML first.
+Keep JavaScript vanilla and framework-independent unless a section explicitly requires framework-specific guidance.
+Demonstrate the customer result and expected assistive technology announcement.
+Avoid ARIA-heavy alternatives to native controls.
+Include screen reader, keyboard, and customer-recovery outcomes for interactive examples.
+Do not present visual styling as a substitute for semantics.
+Verification expectations
+Changes should be checked across:
+
+Keyboard-only interaction
+Screen reader interaction
+Mobile assistive technology
+Semantic HTML structure
+Automated accessibility checks
+Customer task completion
+Recovery from errors
+WCAG 2.2
+EN 301 549 where applicable
+European Accessibility Act mappings where applicable
+Evidence and traceability requirements
+Automated testing is supporting evidence only. It does not replace journey, keyboard, screen reader, or user-research testing.
+
+Accessibility and evidence standards
+Every conformance claim should be traceable to an implementation requirement.
+Include or update relevant WCAG, EN 301 549, and EAA mappings when guidance changes.
+Record known limitations and defect status rather than implying universal conformance.
+Testing evidence should identify the journey, tool or screen reader, platform, outcome, issue severity, and remediation status.
+Do not accept supplier declarations or compliance assertions without evidence.
+Editing guidance
+Keep changes narrowly scoped to the relevant section.
+Update README.md when adding, removing, or renaming a section or major reference.
+Preserve links that use URL-encoded spaces and colons.
+Avoid changing terminology across the repository unless applied consistently.
+Use current section references; do not invent or omit cross-links.
+Maintain a neutral, standards-focused tone.
+Quality checklist
+Before completing a change:
+
+Is the customer outcome stated clearly?
+Is the implementation semantics-first?
+Is the behavior keyboard operable?
+Is the state communicated?
+Is focus predictable?
+Are dynamic updates announced meaningfully?
+Does the guidance support recovery?
+Are acceptance criteria testable?
+Are failure conditions documented?
+Are relevant compliance mappings updated?
+Does the change remain implementation-oriented?
+Does the README still reflect the repository structure?
+Validation
+There is no build system or compiled application in the repository.
+
+Validation is primarily editorial and technical:
+
+Check Markdown rendering.
+Verify internal links and section titles.
+Check HTML examples for valid structure and labels.
+Verify JavaScript examples for browser compatibility.
+Review accessibility outcomes with keyboard and assistive technology testing.
+Confirm cross-references and acceptance criteria remain consistent.
+Contribution scope
+Good contributions improve:
+
+Clarity
+Testability
+Traceability
+Inclusive customer outcomes
+Semantic HTML patterns
+Recovery behaviour
+Assistive technology feedback
+Research and evidence
+Governance and assurance
+Avoid contributions that:
+
+Add visual-only guidance
+Encourage placeholder labels
+Use clickable div or span controls without necessity
+Rely solely on colour or icons
+Replace native controls unnecessarily
+Add silent dynamic updates
+Move focus unexpectedly
+Present WCAG compliance as the sole measure of quality
