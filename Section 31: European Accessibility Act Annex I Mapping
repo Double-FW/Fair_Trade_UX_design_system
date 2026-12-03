@@ -74,6 +74,9 @@ Sections 1–30
 and all future governance sections.
 
 Requirement
+
+Record the applicable jurisdiction, service scope, legal reference and decision owner separately from WCAG and EN 301 549 technical evidence. Use the [Directive (EU) 2019/882 text](https://eur-lex.europa.eu/eli/dir/2019/882/oj/eng) and the applicable national implementation. Treat a mapping as a route to evidence for review. Use [Accessibility Statements and Conformance Claims](Section%2033%3A%20Accessibility%20Statements%20and%20Conformance%20Claims) for any proposed public claim.
+
 Every applicable Annex I requirement SHOULD be traceable to:
 
 Customer Outcome

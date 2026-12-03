@@ -36,33 +36,12 @@ Authentication
 Communications
 ICT Systems
 Functional Performance
-The relationship can be represented as:
+### Record the applicable editions
 
-WCAG 2.2
+Identify the edition of EN 301 549 used for this assessment and cite the applicable clauses for each surface. Record the WCAG version and target level separately. For example, [EN 301 549 V3.2.1](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/03.02.01_60/en_301549v030201p.pdf) references WCAG 2.1 in its web clauses. An additional WCAG 2.2 target should be recorded separately when adopted.
 
-↓
+For each mapping, record the surface, edition, clause, expected result and evidence on the assessed build. Verify the edition and its applicability against the relevant primary source and local baseline.
 
-EN 301 549
-
-↓
-
-Design Requirements
-
-↓
-
-Implementation Standards
-
-↓
-
-Verification
-
-↓
-
-Evidence
-
-↓
-
-Governance
 Conformance with WCAG alone does not necessarily demonstrate EN 301 549 conformance.
 
 Relationship to the European Accessibility Act
@@ -423,7 +402,7 @@ Annex I Section III(b)(iii) Information presented in ways customers can perceive
 Annex I Section III(b)(iv) Information available in text formats supporting alternative presentation	Screen reader and alternative format compatibility	Sections 3, 13, 14	Clause 9, Clause 10, Clause 11	Screen reader and document testing	Accessibility evidence
 Annex I Section III(b)(v) Appropriate presentation including contrast, sizing and spacing	Content remains readable and usable	Sections 3, 4, 13, 14	Clause 9, Clause 10, Clause 11	Visual accessibility review	WCAG evidence
 Annex I Section III(c) Websites, mobile applications and related services must be perceivable, operable, understandable and robust	Independent task completion	Sections 1–24	Clause 9, Clause 11	End-to-end journey testing	Accessibility sign-off evidence
-Annex I Section III(d) Support services available through accessible communication methods	Customers obtain support independently	Future Section 32	Clause 12, Clause 13 where applicable	Support journey testing	Support accessibility evidence
+Annex I Section III(d) Support services available through accessible communication methods	Customers obtain support independently	Section 32	Clause 12, Clause 13 where applicable	Support journey testing	Support accessibility evidence
 Annex I Section IV(g) Accessibility information provided for products and services being sold	Informed purchasing decisions	Sections 13, 14, 15	Clause 9, Clause 10 where applicable	Product information review	Product accessibility evidence
 Annex I Section IV(g) Identification, security, authentication and payment functionality must be perceivable, operable, understandable and robust	Independent checkout and payment completion	Sections 6, 18, 19	Clause 5, Clause 9, Clause 11	Authentication and payment testing	Payment journey evidence
 Primary EN 301 549 Clauses Used by Retail Services

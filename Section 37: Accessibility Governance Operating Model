@@ -406,6 +406,9 @@ Review Date
 Risk ownership should be explicit.
 
 Accessibility Exception Process
+
+Apply the [release acceptance criteria](Section%2027%3A%20Accessibility%20Acceptance%20Criteria) before considering an exception. An exception cannot waive a release blocker or substitute for missing essential evidence. For a non-blocking issue, record the affected journey and users, mitigation, remaining impact, authorising owner, remediation owner, expiry and retest date. Link the record to the assessed build and its test results. At expiry, review fresh evidence before renewing or closing the decision.
+
 Exceptions SHOULD be formally managed.
 
 Recommended process:

@@ -90,31 +90,21 @@ Windows	JAWS
 macOS	VoiceOver
 iOS	VoiceOver
 Android	TalkBack
-Testing SHOULD include at least:
+### Release checks and extended coverage
 
-NVDA
-
-VoiceOver iOS
-for every release.
+Agree the supported operating system, browser, input and assistive technology combinations for the service. Record the versions and the journeys covered in each configuration. As a starting point for release checks, exercise the affected critical journeys and recovery paths with keyboard, a supported desktop screen reader such as NVDA and a supported mobile screen reader such as VoiceOver on iOS. Extend the suite based on risk, supported configurations and actual usage, including TalkBack on Android where supported. Record gaps and their consequences.
 
 Test Evidence Requirements
-Every test SHOULD capture:
+Record each test using the fields below. Keep the actual observation separate from the expected result.
 
-Journey
+| Record | Required detail |
+|---|---|
+| Scenario and basis | Scenario ID, journey, variant, state, source section, applicability and expected outcome |
+| Build and environment | Build or fixture, device and operating system, browser, input method, assistive technology and versions |
+| Observation | What happened, status, evidence reference and affected customer outcome |
+| Finding and follow-up | Defect reference where applicable, severity, owner and retest status |
 
-Environment
-
-Screen Reader
-
-Version
-
-Outcome
-
-Issues
-
-Severity
-
-Evidence
+Use **pass**, **fail**, **not run**, **blocked** or **not applicable**. Give a reason for blocked or inapplicable checks. See [the evidence framework](Section%2034%3A%20Evidence%2C%20Audit%20and%20Assurance%20Framework) for handling test records.
 Evidence MAY include:
 
 Video recordings
@@ -326,10 +316,7 @@ Objective
 Verify recovery from payment failure.
 
 Scenario
-Trigger failed payment.
-Review error.
-Retry payment.
-Choose alternative method.
+Exercise two separate outcomes in a test environment. For a confirmed decline with an eligible retry, check the explanation and alternative method. For a timeout with an unknown outcome, check that the customer can retrieve the existing attempt status and reach support without starting a new payment. Repeat after refresh or return from the provider, and check for duplicate orders or payments.
 Expected Outcomes
 Customer understands:
 
@@ -338,9 +325,11 @@ Available recovery
 Success Criteria
 Pass if:
 
-Recovery achievable.
-Payment state understandable.
+Recovery is achievable in each state. A pending or unknown attempt does not trigger a new payment, and its eventual result can be checked.
 Test Script 10: Order Confirmation
+
+Include a guest variant. Close confirmation, retrieve the order through the guest route and verify access to tracking and after-sales support. Extend the check to starting a return, obtaining return instructions and finding the refund or complaint route using [Customer Communications and Complaints Standards](Section%2032%3A%20Customer%20Communications%20and%20Complaints%20Standards).
+
 Objective
 Verify completion experience.
 
@@ -398,11 +387,7 @@ Pass if:
 Warnings understandable.
 Recovery achievable.
 Mobile Screen Reader Protocol
-Execute all journey tests using:
-
-VoiceOver iOS
-
-TalkBack Android
+Select the applicable mobile journey scripts for supported VoiceOver on iOS and TalkBack on Android configurations. Record configurations exercised, deviations and coverage gaps.
 Additional checks:
 
 Touch exploration
