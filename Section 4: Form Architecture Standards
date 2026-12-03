@@ -114,7 +114,10 @@ No grouping
 No context
 No validation relationship
 Preferred Implementation
-<form>
+
+Host-integrated form. Validate and save the contact details before continuing to delivery.
+
+<form action="/checkout/contact" method="post">
 
     <h1>
         Customer Details
@@ -137,6 +140,8 @@ Preferred Implementation
 
         <input
             id="name"
+            name="name"
+            autocomplete="name"
             type="text"
         >
 
@@ -146,6 +151,8 @@ Preferred Implementation
 
         <input
             id="email"
+            name="email"
+            autocomplete="email"
             type="email"
         >
 
@@ -163,53 +170,25 @@ Clear grouping
 Explicit labels
 Predictable progression
 Reference Implementation
-Sign-In Form
-<form>
+### Sign-in form
 
-    <h1>
-        Sign In
-    </h1>
+This host-integrated example sends named values to the host’s HTTPS sign-in endpoint. The host must implement the route and its session and request protections, validate on the server, and return a usable error or success state. Use [Authentication Standards](Section%206%3A%20Authentication%20Standards) for credential and recovery behaviour.
 
-    <p>
-        Sign in to access saved addresses,
-        payment methods and order history.
-    </p>
-
-    <fieldset>
-
-        <legend>
-            Sign-In Details
-        </legend>
-
-        <label for="email">
-            Email Address
-        </label>
-
-        <input
-            id="email"
-            type="email"
-            autocomplete="email"
-        >
-
-        <label for="password">
-            Password
-        </label>
-
-        <input
-            id="password"
-            type="password"
-            autocomplete="current-password"
-        >
-
-    </fieldset>
-
-    <button type="submit">
-        Sign In
-    </button>
-
+```html
+<form action="/sign-in" method="post">
+  <label for="sign-in-email">Email address</label>
+  <input id="sign-in-email" name="email" type="email" autocomplete="username" required>
+  <label for="sign-in-password">Password</label>
+  <input id="sign-in-password" name="password" type="password" autocomplete="current-password" required>
+  <button type="submit">Sign in</button>
 </form>
+```
+
 Delivery Address Form
-<form>
+
+Host-integrated fragment. The host validates and retains delivery details across checkout steps.
+
+<form action="/checkout/delivery" method="post">
 
     <h1>
         Delivery Address
@@ -227,6 +206,8 @@ Delivery Address Form
 
         <input
             id="address-1"
+            name="address-line1"
+            autocomplete="shipping address-line1"
             type="text"
         >
 
@@ -236,6 +217,8 @@ Delivery Address Form
 
         <input
             id="city"
+            name="city"
+            autocomplete="shipping address-level2"
             type="text"
         >
 
@@ -245,6 +228,8 @@ Delivery Address Form
 
         <input
             id="postcode"
+            name="postcode"
+            autocomplete="shipping postal-code"
             type="text"
         >
 
@@ -252,7 +237,10 @@ Delivery Address Form
 
 </form>
 Checkout Form
-<form>
+
+Structural sketch. Replace the omitted controls with named values and implement validation and order review before use.
+
+<form action="/checkout/review" method="post">
 
     <h1>
         Checkout

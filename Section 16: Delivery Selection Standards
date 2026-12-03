@@ -36,6 +36,9 @@ Home Delivery
 Next Day Delivery
 Scheduled Delivery
 Click and Collect
+
+The collection option is shown separately for illustration. In a checkout where collection and shipping are alternatives, render this radio alongside Standard and Next Day in the same delivery-method fieldset and form. Give each method and slot a distinct explicit submitted value. Validate eligibility and cost on the server, and show the accepted value and current total at review.
+
 Store Collection
 Delivery Slot Booking
 Checkout
@@ -104,6 +107,7 @@ Preferred Implementation
         id="standard"
         type="radio"
         name="delivery"
+        value="standard"
     >
 
     <label for="standard">
@@ -130,6 +134,7 @@ Delivery Method Selection
         id="standard"
         type="radio"
         name="delivery"
+        value="standard"
     >
 
     <label for="standard">
@@ -142,6 +147,7 @@ Delivery Method Selection
         id="next-day"
         type="radio"
         name="delivery"
+        value="next-day"
     >
 
     <label for="next-day">
@@ -162,6 +168,7 @@ Click and Collect
         id="collect"
         type="radio"
         name="delivery"
+        value="collection"
     >
 
     <label for="collect">
@@ -199,6 +206,7 @@ Slot Selection
         id="slot-1"
         type="radio"
         name="slot"
+        value="tue-10-12"
     >
 
     <label for="slot-1">
@@ -210,6 +218,7 @@ Slot Selection
         id="slot-2"
         type="radio"
         name="slot"
+        value="tue-14-16"
     >
 
     <label for="slot-2">
@@ -230,13 +239,13 @@ HTML
     Collection Location
 </label>
 
-<select id="collection-location">
+<select id="collection-location" name="collection-location">
 
-    <option>
+    <option value="hyde-town-centre">
         Hyde Town Centre
     </option>
 
-    <option>
+    <option value="stockport-retail-park">
         Stockport Retail Park
     </option>
 

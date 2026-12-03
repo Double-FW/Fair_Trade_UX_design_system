@@ -113,30 +113,28 @@ Preferred Implementation
 <button type="submit">
     Search
 </button>
+
+This fragment assumes the controls are inside the named GET form below.
 Benefits:
 
 Clear purpose
 Explicit labelling
 Predictable interaction
 Reference Implementation
-Search Form
-<form>
+### Search form
 
-    <label for="product-search">
-        Search Products
-    </label>
+This form submits a named product query to the host’s results route. Keep submission usable without client-side suggestions. If enhancing submission in place, preserve its normal route and use the shared results-state rules in this section.
 
-    <input
-        id="product-search"
-        type="search"
-        autocomplete="off"
-    >
-
-    <button type="submit">
-        Search
-    </button>
-
+```html
+<form action="/search" method="get" role="search" aria-label="Product search">
+  <label for="product-search">Search products</label>
+  <input id="product-search" name="q" type="search">
+  <button type="submit">Search</button>
 </form>
+```
+
+Test Enter from the field and activation of the submit button. Confirm that the displayed and submitted query match.
+
 Search Results Region
 <section>
 

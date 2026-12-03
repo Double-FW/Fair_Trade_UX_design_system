@@ -61,7 +61,7 @@ Memory challenges
 Visual puzzles
 Timed cognitive tasks
 Security questions
-unless no practical alternative exists.
+Apply the requirements and permitted mechanisms of the applicable authentication criterion. See [WCAG 2.2 Accessible Authentication (Minimum)](https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html).
 
 Rationale
 Customers may experience:
@@ -105,121 +105,47 @@ No context
 No recovery links
 No password manager guidance
 No validation relationship
-Preferred Implementation
-<form>
+### Sign-in reference implementation
 
-    <h1>
-        Sign In
-    </h1>
+Use the visible, named sign-in form below. The host implements the HTTPS POST endpoint, validates the request and returns errors using [Validation Standards](Section%205%3A%20Validation%20Standards). Keep credentials out of URLs. Reset and registration are separate routes. Permit password-manager autofill and pasting.
 
-    <p>
-        Sign in to access saved addresses,
-        payment methods and order history.
-    </p>
-
-    <label for="email">
-        Email Address
-    </label>
-
-    <input
-        id="email"
-        type="email"
-        autocomplete="email"
-    >
-
-    <label for="password">
-        Password
-    </label>
-
-    <input
-        id="password"
-        type="password"
-        autocomplete="current-password"
-    >
-
-    <button type="submit">
-        Sign In
-    </button>
-
+```html
+<form action="/sign-in" method="post">
+  <label for="sign-in-email">Email address</label>
+  <input id="sign-in-email" name="email" type="email" autocomplete="username" required>
+  <label for="sign-in-password">Password</label>
+  <input id="sign-in-password" name="password" type="password" autocomplete="current-password" required>
+  <button type="submit">Sign in</button>
 </form>
-Benefits:
+```
 
-Clear purpose
-Explicit labels
-Password manager support
-Context provided
-Reference Implementation
-Standard Sign-In Form
-<form>
+Provide a usable password-reset route adjacent to sign-in. Test Enter from a credential field, the submit button, autofill, paste and error recovery.
 
-    <h1>
-        Sign In
-    </h1>
+### Show password
 
-    <fieldset>
+This standalone control example demonstrates the toggle. In a sign-in form, use the same input as the credential field and adapt the unique IDs. Keep the label stable and expose the state with `aria-pressed`.
 
-        <legend>
-            Sign-In Details
-        </legend>
+```html
+<label for="toggle-password">Password</label>
+<input id="toggle-password" name="password" type="password" autocomplete="current-password">
+<button id="password-visibility" type="button" aria-pressed="false">Show password</button>
+<script>
+  const visibility = document.querySelector('#password-visibility');
+  const password = document.querySelector('#toggle-password');
+  visibility.addEventListener('click', () => {
+    const show = visibility.getAttribute('aria-pressed') === 'false';
+    password.type = show ? 'text' : 'password';
+    visibility.setAttribute('aria-pressed', String(show));
+  });
+</script>
+```
 
-        <label for="email">
-            Email Address
-        </label>
-
-        <input
-            id="email"
-            type="email"
-            autocomplete="email"
-        >
-
-        <label for="password">
-            Password
-        </label>
-
-        <input
-            id="password"
-            type="password"
-            autocomplete="current-password"
-        >
-
-    </fieldset>
-
-    <button type="submit">
-        Sign In
-    </button>
-
-    <a href="/reset-password">
-        Forgot Password?
-    </a>
-
-</form>
-Show Password Control
-Customers should be able to verify password entry.
-
-<label for="password">
-    Password
-</label>
-
-<input
-    id="password"
-    type="password"
->
-
-<button
-    type="button"
-    aria-pressed="false"
->
-    Show Password
-</button>
-Expected announcement:
-
-Show Password. Button.
-
-After activation:
-
-Show Password. Pressed.
+Check that keyboard and pointer activation retain the entered value and focus, that the state matches what is displayed, and that the button never submits the form.
 
 Passkey Authentication
+
+The button below is a host integration point. Connect it to the service’s supported passkey flow. Handle cancellation, unsupported environments and failure without losing the original sign-in path. Offer a usable alternative that meets the applicable authentication requirements.
+
 Passkeys SHOULD be offered where supported.
 
 <button type="button">
@@ -238,6 +164,7 @@ One-Time Code Authentication
 
 <input
     id="verification-code"
+    name="verification-code"
     inputmode="numeric"
     autocomplete="one-time-code"
 >
@@ -246,7 +173,10 @@ Expected announcement:
 Verification Code. Edit text.
 
 Registration Example
-<form>
+
+Host-integrated form. Implement server validation and report the outcome without exposing account details.
+
+<form action="/register" method="post">
 
     <h1>
         Create Account
@@ -258,7 +188,9 @@ Registration Example
 
     <input
         id="email"
+        name="email"
         type="email"
+        autocomplete="email"
     >
 
     <label for="password">
@@ -267,7 +199,9 @@ Registration Example
 
     <input
         id="password"
+        name="password"
         type="password"
+        autocomplete="new-password"
     >
 
     <button type="submit">
@@ -278,7 +212,10 @@ Registration Example
 The purpose of the action should always be explicit.
 
 Password Reset Example
-<form>
+
+Host-integrated form. Implement server validation and report the outcome without exposing account details.
+
+<form action="/reset-password" method="post">
 
     <h1>
         Reset Password
@@ -290,7 +227,9 @@ Password Reset Example
 
     <input
         id="email"
+        name="email"
         type="email"
+        autocomplete="email"
     >
 
     <button type="submit">

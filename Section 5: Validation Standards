@@ -193,19 +193,18 @@ JavaScript
 
 cardNumberError.textContent =
     'Enter a valid card number.';
-Promotion Code Validation
-<label for="promotion">
-    Promotion Code
-</label>
+### Promotion code validation
 
-<input
-    id="promotion"
-    type="text"
->
-JavaScript
+Use the same field, visible error and invalid state in the form’s initial render and server response. This example shows a confirmed expired code. Keep the previous totals accurate and leave the customer a clear way to correct or remove the code.
 
-promotionError.textContent =
-    'Promotion code expired.';
+```html
+<label for="promotion">Promotion code</label>
+<input id="promotion" name="promotion" type="text" aria-invalid="true" aria-describedby="promotion-error">
+<p id="promotion-error">This promotion code has expired. Enter another code or continue without a discount.</p>
+```
+
+On a subsequent valid response, clear the invalid state and error. When submission also produces a focused summary, link the summary to the promotion field. Retain other valid values.
+
 Dynamic Behaviour Example
 Customer Action
 Submit checkout form.
@@ -263,23 +262,11 @@ Expected announcement:
 
 Email address or password is incorrect.
 
-Payment Failure Validation Example
-HTML
+### Payment field errors and unresolved attempts
 
-<div
-    id="payment-error"
-    role="alert"
->
-</div>
-JavaScript
+Identify a known field error next to its field and, when used, in the linked error summary. For example, ask the customer to correct an expiry date only if the service identifies that issue. Preserve unrelated valid details.
 
-paymentError.textContent =
-    'Payment unsuccessful. Check your card details and try again.';
-Expected announcement:
-
-Payment unsuccessful.
-
-Check your card details and try again.
+A provider timeout or lost response is a payment state, not a field error. Follow [Payment Standards](Section%2019%3A%20Payment%20Standards) and [Retry Standards](Section%2023%3A%20Retry%20Standards). Offer status checking or support for the original attempt while its outcome is unresolved, with no fresh payment action.
 
 Recovery Example
 Validation should support correction.
