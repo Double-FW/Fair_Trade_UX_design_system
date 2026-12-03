@@ -315,33 +315,24 @@ status.textContent =
     'Your order is still being processed.';
 This is preferable to repeated silent waiting.
 
-Progress Indicators
-Where progress can be measured, progress SHOULD be communicated.
+### Progress and unresolved submissions
 
-Example
-status.textContent =
-    'Uploading image. 50 percent complete.';
-Expected announcement:
+Use a named progress element when progress can be measured. Use an indeterminate progress indicator or visible status for waiting when no estimate is known. Supply meaningful state changes instead of announcing every increment.
 
-Uploading image. 50 percent complete.
+```html
+<label for="upload-progress">Uploading return evidence</label>
+<progress id="upload-progress" max="100" value="50">50%</progress>
+```
 
-Duplicate Submission Prevention
-Customers should understand when actions have already been received.
+For an in-place payment update, keep one visible, persistent status outside any subtree marked busy. Keep a status route and support reachable even when repeat purchase actions are unavailable. Blocking repeat activation in the browser supplements the host’s duplicate protection and does not confirm receipt of the submission. Follow [the payment outcomes](Section%2019%3A%20Payment%20Standards) for processing, unknown or pending, confirmed decline and confirmed order.
 
-HTML
-<button
-    disabled
->
-    Processing
-</button>
-Expected announcement:
+```html
+<p id="purchase-status" role="status">We are checking your payment.</p>
+<p><a href="/checkout/payment-status">Check payment status</a></p>
+<p><a href="/support/orders">Get help with this order</a></p>
+```
 
-Processing.
-
-Preferred
-status.textContent =
-    'Payment submitted. Processing.';
-This provides greater confidence.
+The host must bind the status route to the existing attempt and verify access. Checking status does not submit a new payment. Verify slow processing, an interrupted connection and a delayed final result.
 
 Skeleton Screens
 Skeleton screens are visual aids only.
