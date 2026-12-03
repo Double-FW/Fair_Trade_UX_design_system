@@ -61,7 +61,7 @@ The repository is organised as a numbered implementation guide:
 
 Additional references:
 
-- [Audio-First Retail Experiences](Designing%20Audio-First%20Retail%20Experiences)
+- [Audio-First Retail Experiences](Designing%20Audio-First%20Retail%20Experiences.md)
 - [HTML Form Elements used for online shopping](HTML%20Form%20Elements%20used%20for%20online%20shopping)
 
 ## Worked example
