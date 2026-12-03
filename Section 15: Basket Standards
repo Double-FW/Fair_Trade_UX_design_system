@@ -349,19 +349,21 @@ Delivery Cost Example
 </p>
 Customers should understand delivery impacts before checkout.
 
-Saved For Later Example
-Customers may move products out of the active basket.
+### Save for later
 
-HTML
-<button>
-    Save for Later
+Keep repeated basket actions distinguishable. This host-integrated example represents two variants. Use unique basket-line identifiers to bind the controls to their respective actions.
+
+```html
+<button type="button" data-line="shoe-blue-7" aria-label="Save for Later: blue walking shoes, size 7">
+  Save for Later
 </button>
-Announcement
-basketStatus.textContent =
-    'Co-op Semi-Skimmed Milk saved for later.';
-Expected announcement:
+<button type="button" data-line="shoe-blue-8" aria-label="Save for Later: blue walking shoes, size 8">
+  Save for Later
+</button>
+<p id="basket-update" role="status"></p>
+```
 
-Co-op Semi-Skimmed Milk saved for later.
+Only move the line after the host confirms the action. Update the correct item, quantity and basket total, then report the outcome. If the action removes the active line, apply this section’s removal focus rule. Provide a way to restore the item and keep other valid lines intact. Verify repeated actions with keyboard, a screen-reader controls list and supported speech input.
 
 Empty Basket Standards
 Empty states must support recovery.

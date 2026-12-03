@@ -250,31 +250,9 @@ Results sorted by Price Low to High.
 
 without needing to compare entire product sequences.
 
-Mobile Sort Example
-Sort controls should remain accessible.
+### Mobile sort controls
 
-HTML
-<button
-    aria-expanded="false"
->
-    Sort Results
-</button>
-When expanded:
-
-<dialog>
-
-    <h2>
-        Sort Results
-    </h2>
-
-</dialog>
-Expected announcement:
-
-Sort Results. Button.
-
-After opening:
-
-Sort Results. Heading level 2.
+Prefer an inline labelled select when there is room to operate it. If sort choices genuinely need a modal, use the opener, accessible name, explicit Apply and Cancel and focus return shown in [Focus Management Standards](Section%207%3A%20Focus%20Management%20Standards), replacing the checkbox with a labelled sort control. Apply commits the new order, while Cancel or Escape preserves it. Keep any exposed expanded state accurate. A disclosure that leaves the background available follows a different focus model.
 
 Combined Search and Sort Example
 Customer searches:

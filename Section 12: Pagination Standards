@@ -125,39 +125,22 @@ Position visible
 Navigation predictable
 Customer orientation maintained
 Reference Implementation
-Standard Pagination
-<nav
-    aria-label="Search Results Pagination"
->
+### Addressable pages and in-place loading
 
-    <p>
-        Showing products 1 to 24 of 187
-    </p>
+Use links when each results page has a URL. Preserve the query, filters and sort in the destination. The host renders the matching range and marks exactly one current page.
 
-    <ul>
-
-        <li>
-            <button aria-current="page">
-                Page 1
-            </button>
-        </li>
-
-        <li>
-            <button>
-                Page 2
-            </button>
-        </li>
-
-        <li>
-            <button>
-                Page 3
-            </button>
-        </li>
-
-    </ul>
-
+```html
+<nav aria-label="Search results pagination">
+  <p>Showing products 1 to 24 of 187</p>
+  <ul>
+    <li><a href="/search?q=walking+shoes&amp;sort=price-asc&amp;page=1" aria-current="page">Page 1</a></li>
+    <li><a href="/search?q=walking+shoes&amp;sort=price-asc&amp;page=2">Page 2</a></li>
+    <li><a href="/search?q=walking+shoes&amp;sort=price-asc&amp;page=3">Page 3</a></li>
+  </ul>
 </nav>
-The example shows page 1 as current for results 1 to 24. If page 2 becomes current, update the marker and the displayed range together.
+```
+
+When a host appends results in place, use a Load more button and supply the handler. On success, add the new items in reading order, expose the updated range and preserve focus or move it to a logical destination if the last Load more control disappears. On failure, preserve the current list and offer retry. Test direct navigation, Back, in-place completion and exhaustion using [the shared search state](Section%209%3A%20Search%20Standards).
 
 Result Range Example
 Preferred:

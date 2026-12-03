@@ -165,28 +165,53 @@ JavaScript
 errorSummary.focus();
 This helps customers discover validation issues immediately.
 
-Modal Dialog Focus
-When dialogs open:
+### Named modal with Apply and Cancel
 
-Focus enters the dialog.
+This standalone demonstration filters a small, preloaded result set. It updates visibility and an external status only after Apply. Escape and Cancel leave the applied filter unchanged.
 
-<dialog
-    id="delivery-dialog"
->
-
-    <h2>
-        Delivery Slot Details
-    </h2>
-
+```html
+<button id="open-filters" type="button">Filters</button>
+<dialog id="filter-dialog" aria-labelledby="filter-title">
+  <h2 id="filter-title">Product filters</h2>
+  <form method="dialog">
+    <label><input id="in-stock-only" type="checkbox" autofocus> In stock only</label>
+    <button type="submit" value="apply">Apply filters</button>
+    <button type="submit" value="cancel">Cancel</button>
+  </form>
 </dialog>
-JavaScript
+<p id="filter-result" role="status">2 results</p>
+<ul>
+  <li>Black walking shoes — in stock</li>
+  <li id="out-of-stock">Blue walking shoes — out of stock</li>
+</ul>
+<script>
+  const opener = document.querySelector('#open-filters');
+  const dialog = document.querySelector('#filter-dialog');
+  const draft = document.querySelector('#in-stock-only');
+  const outOfStock = document.querySelector('#out-of-stock');
+  const result = document.querySelector('#filter-result');
+  let applied = false;
 
-dialog.showModal();
-When dialog closes:
+  opener.addEventListener('click', () => {
+    draft.checked = applied;
+    dialog.returnValue = '';
+    dialog.showModal();
+  });
 
-Focus returns to the element that opened it.
+  dialog.addEventListener('close', () => {
+    if (dialog.returnValue === 'apply') {
+      applied = draft.checked;
+      outOfStock.hidden = applied;
+      const message = applied ? 'In stock only applied. 1 result.' : 'All stock states. 2 results.';
+      if (result.textContent !== message) result.textContent = message;
+    }
+    opener.focus();
+  });
+</script>
+```
 
-openButton.focus();
+The native modal keeps background controls inert while it is open. For host integration, apply the shared discovery-state rules and announce the actual applied results. If the opener disappears, focus a logical equivalent. Check entry, Tab and Shift+Tab, Apply, Cancel, Escape, and focus return with keyboard and supported assistive technology. A non-modal drawer needs a separate interaction model that allows access to background controls.
+
 Dynamic Behaviour Example
 Customer Action
 Customer applies a filter.
