@@ -70,6 +70,10 @@ Use the [POUR+S interaction acceptance matrix](POURS-interaction-acceptance.md) 
 
 Follow a [guest shopping journey](worked-guest-shopping-journey.md) across discovery, checkout, interrupted payment and after-sales support.
 
+## Outcome-led QA matrix
+
+Use the [Fair Trade outcome-led QA matrix](Fair_Trade_Outcome_Led_QA_Matrix.md) to connect each section’s customer outcomes to technical checks, assistive-technology testing and ethical participant research. Record results against the actual build and journey.
+
 ## Using the system
 
 For AI-assisted design, implementation, verification or repository edits, start with [the agent instructions](AGENTS.md).
