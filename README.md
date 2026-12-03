@@ -66,6 +66,8 @@ Additional references:
 
 ## Worked example
 
+Use the [POUR+S interaction acceptance matrix](POURS-interaction-acceptance.md) to define outcomes and evidence for the journey’s supported states and variants.
+
 Follow a [guest shopping journey](worked-guest-shopping-journey.md) across discovery, checkout, interrupted payment and after-sales support.
 
 ## Using the system

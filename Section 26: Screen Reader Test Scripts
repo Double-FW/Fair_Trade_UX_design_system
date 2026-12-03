@@ -95,6 +95,9 @@ Android	TalkBack
 Agree the supported operating system, browser, input and assistive technology combinations for the service. Record the versions and the journeys covered in each configuration. As a starting point for release checks, exercise the affected critical journeys and recovery paths with keyboard, a supported desktop screen reader such as NVDA and a supported mobile screen reader such as VoiceOver on iOS. Extend the suite based on risk, supported configurations and actual usage, including TalkBack on Android where supported. Record gaps and their consequences.
 
 Test Evidence Requirements
+
+Use the [POUR+S interaction acceptance matrix](POURS-interaction-acceptance.md) to identify the applicable interaction families and variants. Record the matrix row ID alongside the scenario. Evaluate satisfactory outcomes separately with suitable customer research, and mark unavailable observations as pending or blocked.
+
 Record each test using the fields below. Keep the actual observation separate from the expected result.
 
 | Record | Required detail |
