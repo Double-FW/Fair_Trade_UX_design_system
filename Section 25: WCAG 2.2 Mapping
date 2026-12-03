@@ -74,6 +74,9 @@ Equal control
 regardless of technology used.
 
 Mapping Methodology
+
+Record the applicable WCAG version and target level for the assessed service. Identify each mapped criterion by identifier and level. Where the target is Level AA, include applicable Level A and AA criteria, and identify any Level AAA checks as additional guidance. Record scoped observations with the source criterion and test configuration, and keep an unverified mapping separate from a conformance claim. Use the [W3C WCAG 2.2 Recommendation](https://www.w3.org/TR/WCAG22/) for criterion wording and levels.
+
 Each success criterion should be evaluated against:
 
 Design Intent

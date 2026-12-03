@@ -307,6 +307,9 @@ Accessibility Sign-Off
 This creates a complete audit trail.
 
 Screen Reader Evidence Standards
+
+Use a reviewable record containing the assessed build or fixture, journey and variant, scenario ID, applicable requirement, browser and platform, assistive technology and versions, expected and actual result, status, evidence reference and retest or release decision link. Keep supplier or previous-build evidence attributable to its original scope. Use synthetic orders and approved accounts for verification. Keep recordings and participant details in the approved, access-controlled evidence store and cite the restricted reference. Record authorised capture, retention and any redaction.
+
 Evidence SHOULD include:
 
 Screen Reader

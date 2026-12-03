@@ -157,36 +157,15 @@ Comparable Control
 Comparable Completion
 to a sighted customer.
 
-Release Decision Model
-Accessibility decisions SHOULD follow:
+### Release decision model
 
-Pass
+| Release decision | Basis |
+|---|---|
+| Approved | Applicable release requirements are met and supported by evidence for the release build and scope. |
+| Approved with a time-limited exception | A named authorised owner has assessed a non-blocking issue, recorded impact and scope, agreed a mitigation and assigned a remediation owner, expiry and retest date. |
+| Blocked | A hard blocker remains, or essential evidence for the release decision is missing. |
 
-Conditional Pass
-
-Fail
-Pass
-Requirements met.
-
-No significant risks identified.
-
-Release approved.
-
-Conditional Pass
-Minor issues identified.
-
-Risk accepted.
-
-Remediation scheduled.
-
-Customer impact limited.
-
-Fail
-Critical issues identified.
-
-Release blocked.
-
-Remediation required before release.
+Record test outcomes separately from the release decision and any standards assessment. A passing individual test does not establish a release decision. The [governance exception process](Section%2037%3A%20Accessibility%20Governance%20Operating%20Model) uses the critical failure and risk acceptance rules below.
 
 Critical Failure Criteria
 A release MUST fail if customers cannot independently:
@@ -343,6 +322,9 @@ Pass if:
 
 Recovery achievable.
 Evidence Requirements
+
+Link the release decision to the local baseline, build, scenario results, identified defects and outstanding checks. For each scoped exception, record the reviewing owner, rationale, expiry and retest plan. Critical faults and risks that prevent the task or its recovery remain release blockers.
+
 Every accessibility sign-off SHOULD include:
 
 Accessibility Review
@@ -499,12 +481,12 @@ Screen Reader Testing
 Verify:
 
 Comparable outcomes.
-Final Decision
-Pass
+Final release decision
+Approved
 
-Conditional Pass
+Approved with a time-limited exception
 
-Fail
+Blocked
 Document rationale.
 
 WCAG 2.2 Mapping
