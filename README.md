@@ -66,6 +66,8 @@ Additional references:
 
 ## Using the system
 
+For AI-assisted design, implementation, verification or repository edits, start with [the agent instructions](AGENTS.md).
+
 ### Start with semantic HTML
 
 Use native HTML elements and browser behaviour before adding custom controls or framework abstractions. Preserve landmarks, headings, labels, relationships, reading order, keyboard operation, and meaningful focus states.

@@ -1,0 +1,51 @@
+# Agent instructions
+
+Fair Trade is an implementation guide for inclusive, audio-first e-commerce. Use it to help customers find products, understand choices and costs, complete a purchase and recover from problems with comparable information, confidence and control across interaction modes.
+
+The repository contains guidance and illustrative code. The host team supplies the application, integrations, supported platforms and evidence of actual customer outcomes.
+
+## Choose the right guidance
+
+Record the customer goal, journey step, variant, host and GitHub commit before working. Start with the [section index](README.md#repository-structure), then read the full relevant sections and their dependencies at that revision. Follow the links in the guidance when an interaction crosses steps or systems.
+
+| Task | Start with | Return |
+|---|---|---|
+| Design or implement a retail journey | [Implementation principles](Section%202%3A%20Implementation%20Principles), then the relevant journey sections in the index. For product discovery, start with [Search](Section%209%3A%20Search%20Standards), [Filters](Section%2010%3A%20Filter%20Standards) and [Product listings](Section%2013%3A%20Product%20Listing%20Standards). For purchase, start with [Basket](Section%2015%3A%20Basket%20Standards) and [Checkout](Section%2018%3A%20Checkout%20Flow%20Standards) and follow their links through delivery, review, payment and confirmation. | A design or implementation brief with the goal, states, customer actions, behaviour, focus, announcements, recovery, dependencies and acceptance criteria. |
+| Verify a design or implementation | The journey standard, [Screen reader test scripts](Section%2026%3A%20Screen%20Reader%20Test%20Scripts) and [Acceptance criteria](Section%2027%3A%20Accessibility%20Acceptance%20Criteria). Use [Research and optimisation](Section%2028%3A%20Research%20and%20Optimisation%20Requirements) and [Customer validation](Section%2035%3A%20Inclusive%20Research%20and%20Customer%20Validation) for questions that require research. | An applicable test plan and, when a representative build is available, observations and evidence for that build. |
+| Review a standards mapping or public claim | [WCAG 2.2 mapping](Section%2025%3A%20WCAG%202.2%20Mapping), [EN 301 549 mapping](Section%2030%3A%20EN%20301%20549%20Mapping), [EAA Annex I mapping](Section%2031%3A%20European%20Accessibility%20Act%20Annex%20I%20Mapping), [Accessibility statements](Section%2033%3A%20Accessibility%20Statements%20and%20Conformance%20Claims) and [Evidence and assurance](Section%2034%3A%20Evidence%2C%20Audit%20and%20Assurance%20Framework). | A scoped mapping or draft claim with the applicable baseline, evidence, limitations and reviewer. |
+| Review customer communications, supplier evidence or governance | [Customer communications and complaints](Section%2032%3A%20Customer%20Communications%20and%20Complaints%20Standards), [Evidence and assurance](Section%2034%3A%20Evidence%2C%20Audit%20and%20Assurance%20Framework), [Supplier governance](Section%2036%3A%20Third-Party%20Supplier%20Governance) and [Governance operating model](Section%2037%3A%20Accessibility%20Governance%20Operating%20Model). | An assessment with each observation attributed to its source and scope, plus open questions and owners. |
+| Evaluate an optimisation, recommendation or persuasive design | [Research and optimisation](Section%2028%3A%20Research%20and%20Optimisation%20Requirements), [Dark patterns review](Section%2029%3A%20Dark%20Patterns%20and%20Inclusive%20Experience%20Review) and [Customer validation](Section%2035%3A%20Inclusive%20Research%20and%20Customer%20Validation). | An assessment of customer understanding, choice, control and completion, with a research plan for unresolved questions. |
+| Edit repository guidance | The affected numbered section, its related sections and the [section index](README.md#repository-structure). | A focused change, updated references where needed and an account of the checks performed. |
+
+When retrieving excerpts for an agent or MCP server, retain the section number, exact title, source commit and path. Keep each requirement with its applicability, outcomes and acceptance criteria. Keep complete code fences with their state, assumptions and dependencies. Keep examples, test procedures, mappings and actual observations identifiable in the result.
+
+## Describe the customer experience
+
+- Start with semantic HTML and native controls. Use explicit, persistent labels and progressive enhancement. Document how keyboard, touch and relevant assistive technology can discover and operate the control.
+- For each applicable state, describe the customer action, next state, visible and programmatic feedback, focus destination and recovery. Preserve context through dynamic updates. Announce meaningful results without duplicating feedback the interface already exposes.
+- Cover the journey beyond the happy path. For checkout, include the effect of a delivery change on the total, validation errors, declined or interrupted payment, retry and order confirmation as applicable. Follow the [Focus management](Section%207%3A%20Focus%20Management%20Standards), [Announcement and live region](Section%208%3A%20Announcement%20and%20Live%20Region%20Standards), [Error handling](Section%2022%3A%20Error%20Handling%20Standards) and [Retry](Section%2023%3A%20Retry%20Standards) guidance alongside the journey standard.
+- Use framework-independent HTML and vanilla JavaScript in repository examples unless the section calls for a specific framework. Identify simulated integrations and states. In a host implementation, map examples to existing components, routes and services and verify the resulting behaviour.
+
+## Decisions and evidence
+
+Proceed with a reversible assumption when it supports a useful draft. Record the assumption, what depends on it and who can confirm it. Ask the relevant owner to confirm decisions about supported platforms and assistive technology, customer promises, third-party journeys, data use, the applicable standards baseline, or any release decision or public claim. Pause the dependent action when confirmation is required.
+
+Use an approved test environment, synthetic customer data and payment-provider test credentials for checkout examples or verification. Keep live customer and payment details out of examples and evidence records. Route participant recruitment and data handling through the agreed research process. Use an access-controlled evidence reference where necessary.
+
+Record one row per scenario, build and test configuration.
+
+| Scenario and source | Build and conditions | Expected outcome | Observation and evidence | Status and action |
+|---|---|---|---|---|
+| Journey, variant and state, source section and commit, acceptance criterion | Build or fixture, OS, browser, input method and assistive technology with versions where applicable | What the customer can understand or do, including relevant feedback, focus and recovery | What was observed and a link or reference to the evidence | Pass, fail, not run, blocked or not applicable. Record the reason and owner where action remains. |
+
+Use **pass** when the expected outcome was observed and **fail** when the check ran and the outcome differed. Use **not run** for pending checks, **blocked** when a prerequisite prevents reliable verification, and **not applicable** with a scope reason. Without a representative build, return a plan and list missing prerequisites.
+
+Combine semantic and automated checks with appropriate keyboard, desktop and mobile assistive technology, end-to-end and recovery checks. Use inclusive research to evaluate customer understanding, confidence and completion. Keep automated results, expert observations, supplier assertions and customer research attributable to their method, build and conditions. Route release acceptance and public claims to the accountable reviewer with the unresolved evidence gaps.
+
+## Edit and validate this repository
+
+- Use British English. Preserve the numbered `Section N: Title` filenames, including their URL-encoded spaces and colons in links. Update the [section index](README.md#repository-structure) and affected references when a section or major reference is added, removed or renamed.
+- Keep changes focused. Retain the relevant purpose, design-guide phases, customer journeys, requirements, rationale and customer goals. Where applicable, include contrasting implementation examples, an annotated reference implementation, acceptance criteria, anti-patterns, a test procedure, standards mappings and related sections.
+- Use **MUST** for mandatory requirements in this design system, **SHOULD** for recommendations and **MAY** for optional behaviour. Preserve the existing level of obligation unless the task explicitly changes it. Keep design-system requirements, adopted host requirements and external obligations traceable to their respective sources.
+- Review the affected mappings and cross-references when behaviour or acceptance criteria change. Preserve relevant applicability and qualifications.
+- Validate Markdown rendering, local link destinations, section names and cross-references. If changing an example, check semantic structure, labels and relevant JavaScript or browser behaviour. Execute interaction or assistive technology checks only where a suitable fixture and tools are available, and report what was verified and what remains pending.
