@@ -26,6 +26,8 @@ When retrieving excerpts for an agent or MCP server, retain the section number, 
 - Cover the journey beyond the happy path. For checkout, include the effect of a delivery change on the total, validation errors, declined or interrupted payment, retry and order confirmation as applicable. Follow the [Focus management](Section%207%3A%20Focus%20Management%20Standards.md), [Announcement and live region](Section%208%3A%20Announcement%20and%20Live%20Region%20Standards.md), [Error handling](Section%2022%3A%20Error%20Handling%20Standards.md) and [Retry](Section%2023%3A%20Retry%20Standards.md) guidance alongside the journey standard.
 - Use framework-independent HTML and vanilla JavaScript in repository examples unless the section calls for a specific framework. Identify simulated integrations and states. In a host implementation, map examples to existing components, routes and services and verify the resulting behaviour.
 
+Use the [outcome-led QA matrix](Fair_Trade_Outcome_Led_QA_Matrix.md) to select relevant section outcomes, scenarios, candidate canonical checks and research methods. Cite FTQA IDs in evidence and keep technical and customer research results attributable to their method and scope.
+
 ## Decisions and evidence
 
 Use the [POUR+S interaction acceptance matrix](POURS-interaction-acceptance.md) to select the applicable interaction families and required states. Cite their IDs in the test record. Assess technical outcomes against the applicable baseline and collect Satisfactory outcome evidence separately. Record any unavailable host, assistive technology or participant checks with the reason.
