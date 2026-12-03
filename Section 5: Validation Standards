@@ -114,6 +114,7 @@ Preferred Implementation
 <input
     id="postcode"
     type="text"
+    aria-invalid="true"
     aria-describedby="postcode-error"
 >
 
@@ -144,10 +145,13 @@ Inline Validation
 </p>
 JavaScript
 
+email.setAttribute('aria-invalid', 'true');
 emailError.textContent =
     'Enter a valid email address.';
+
+On correction, clear the visible error and remove aria-invalid when the field is valid.
 Validation Summary
-Validation summaries help customers understand all errors before reviewing individual fields.
+Validation summaries help customers understand all errors before reviewing individual fields. Include links to the affected controls, update inline messages first and focus the summary after a failed submission where appropriate. The summary and its linked fields need to be visible and rendered before moving focus. Avoid a second assertive announcement of the same content.
 
 <div
     id="error-summary"
@@ -161,11 +165,11 @@ Validation summaries help customers understand all errors before reviewing indiv
     <ul>
 
         <li>
-            Enter a valid email address
+            <a href="#email">Enter a valid email address</a>
         </li>
 
         <li>
-            Enter a valid postcode
+            <a href="#postcode">Enter a valid postcode</a>
         </li>
 
     </ul>

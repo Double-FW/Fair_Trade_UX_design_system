@@ -324,28 +324,12 @@ Completion:
 
 status.textContent =
     'Payment accepted.';
-Validation Announcement Standards
-Validation should focus on recovery.
+### Validation announcements
 
-Poor:
+Use [the validation pattern](Section%205%3A%20Validation%20Standards) for a failed submission. When focus moves to the linked error summary, use its heading and content to convey the result. Associate the inline errors with their fields so that customers hear the details when they reach the controls.
 
-Error.
+For an in-place validation result that needs a status update, use a persistent polite region and avoid duplicating the same message through focus or another announcement. Reserve an interrupting alert for urgent cases where waiting would prevent recovery. See [the focus rules by transition](Section%207%3A%20Focus%20Management%20Standards).
 
-Preferred:
-
-Enter a valid postcode, for example M1 1AA.
-
-HTML
-
-<div
-    role="alert"
-    id="validation-status"
->
-</div>
-JavaScript
-
-validationStatus.textContent =
-    'Enter a valid postcode, for example M1 1AA.';
 Authentication Announcement Standards
 Success:
 
@@ -392,6 +376,9 @@ Order review ready.
 These assist orientation during complex journeys.
 
 Order Confirmation Announcement Standards
+
+For a new confirmation page, use the page title and main heading to convey the result. Use a persistent status for an outcome that changes in place, such as when the order status becomes available on a pending page. Use [Order Confirmation Standards](Section%2020%3A%20Order%20Confirmation%20Standards) for the authoritative outcome and guest recovery.
+
 HTML
 
 <div
