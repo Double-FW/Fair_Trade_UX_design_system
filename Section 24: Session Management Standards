@@ -108,73 +108,23 @@ Customer remains informed
 Recovery is possible
 Progress protected
 Reference Implementation
-Session Warning
-<div
-    id="session-warning"
-    role="alert"
->
-</div>
-JavaScript
-sessionWarning.textContent =
-    'Your session will expire in 5 minutes.';
-Expected Announcement
-Your session will expire in 5 minutes.
+### Warning, extension and recovery
 
-Session Extension Example
-Customers should be able to extend their session.
+Agree the applicable timing behaviour for the service and record any supported exception against [WCAG Timing Adjustable](https://www.w3.org/WAI/WCAG22/Understanding/timing-adjustable.html). Give usable advance warning and a simple extension action where applicable. Use one meaningful alert for an imminent expiry, and avoid repeated countdown announcements.
 
-HTML
-<button>
-    Keep Me Signed In
-</button>
-Expected Announcement
-Keep Me Signed In. Button.
+This host-integrated structure distinguishes warning and completion. Render the warning at the relevant threshold, set the visible time from the server’s expiry, and populate the persistent status with a confirmed outcome.
 
-JavaScript
-sessionStatus.textContent =
-    'Session extended.';
-Expected Announcement
-Session extended.
+```html
+<p id="session-warning" role="alert"></p>
+<form action="/session/extend" method="post">
+  <button type="submit" aria-describedby="session-warning">Extend session</button>
+</form>
+<p id="session-status" role="status"></p>
+```
 
-Dynamic Behaviour Example
-Customer Action
-Continue shopping.
+The host implements the protected extension route and reports success, refusal or expiry. After success, show the updated deadline and keep the customer at the current step. After failure or expiry, explain the state and link to the appropriate resume or sign-in path, including which safe details remain. For an unresolved payment, reconnect to its existing status rather than inviting another payment.
 
-System Behaviour
-Session extended automatically.
-
-HTML
-<div
-    id="session-status"
-    role="status"
->
-</div>
-JavaScript
-sessionStatus.textContent =
-    'Session extended.';
-Expected Outcome
-Customer understands:
-
-Session remains active
-No action required
-Progress preserved
-Expected Announcement
-Session extended.
-
-Live Region Example
-Session warnings should be announced immediately.
-
-HTML
-<div
-    id="session-alert"
-    role="alert"
->
-</div>
-JavaScript
-sessionAlert.textContent =
-    'Your session will expire in 2 minutes.';
-Expected Announcement
-Your session will expire in 2 minutes.
+Test warning discovery, keyboard extension, confirmation, expiry while busy, and recovery after re-authentication. Confirm the actual deadline and restored values in a test session.
 
 Session Expiry Standards
 Customers should understand exactly what happened.

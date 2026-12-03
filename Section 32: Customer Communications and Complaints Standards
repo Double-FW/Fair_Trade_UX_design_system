@@ -241,6 +241,20 @@ What happens next
 What action is required
 Returns Communications Standards
 
+### Guest returns and accessible documents
+
+Provide a route from [guest order lookup](Section%2020%3A%20Order%20Confirmation%20Standards) to return eligibility, instructions, label or a usable alternative, refund status and support. Use clear, named links. Keep essential instructions in accessible HTML even where a shipping label or document is also supplied. State what must be printed, what can be shown on a phone, and what help is available to a shopper who cannot use either route.
+
+```html
+<h1>Return an item</h1>
+<p>Choose an item from the verified order to see its return options.</p>
+<p><a href="/orders/returns/instructions">Read return instructions</a></p>
+<p><a href="/support/returns">Get help returning an item</a></p>
+```
+
+These routes represent host destinations scoped to the verified guest order. Verify current eligibility, label access and return status before displaying a successful outcome.
+
+
 Keep guest order access usable after purchase. From the receipt and guest lookup, let the customer find tracking, cancellation where available, return instructions, an accessible label or alternative, refund status and the complaints route. Use verification appropriate for the order and offer an accessible support alternative when self-service or verification fails. Keep account creation optional for guest recovery. See [Order Confirmation Standards](Section%2020%3A%20Order%20Confirmation%20Standards).
 
 Customers should be able to:
@@ -304,6 +318,9 @@ Relay Services
 where appropriate.
 
 Complaint Form Requirements
+
+Use named fields, explicit labels and the accessible error and recovery behaviour in [Validation Standards](Section%205%3A%20Validation%20Standards). Where an upload is offered, explain the format, size and accessible alternative. On successful submission, retain a case reference and a usable status or escalation route. If submission fails, preserve safe information and offer a retry or contact route.
+
 Supports:
 
 Labels

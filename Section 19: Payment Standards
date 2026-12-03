@@ -103,6 +103,9 @@ Commitment explicit
 Outcome clear
 Reference Implementation
 Payment Method Selection
+
+Place the options in the host payment-method form. Submit distinct values for supported methods and verify on the server that the selected method is available for the current order. The card field fragments below describe semantics for a provider integration. Use an approved test provider and its own field implementation where it hosts payment entry.
+
 <fieldset>
 
     <legend>
@@ -113,6 +116,7 @@ Payment Method Selection
         id="card"
         type="radio"
         name="payment-method"
+        value="card"
     >
 
     <label for="card">
@@ -123,6 +127,7 @@ Payment Method Selection
         id="paypal"
         type="radio"
         name="payment-method"
+        value="paypal"
     >
 
     <label for="paypal">
@@ -292,34 +297,19 @@ Payment accepted.
 
 Check the provider result and the retailer's order record after refresh, reconnection or provider return. Preserve the attempt reference through the relevant handoffs. See [Order Confirmation Standards](Section%2020%3A%20Order%20Confirmation%20Standards) and [Retry Standards](Section%2023%3A%20Retry%20Standards).
 
-Strong Customer Authentication
-Where additional verification is required:
+### Provider verification and return
 
-Customers should understand:
+When the provider needs additional verification, explain the destination and why the person is leaving or changing context. For an embedded provider surface, give its frame a specific title such as “Verify your payment with your bank”. The provider must also expose usable labels, focus and errors inside its own surface. For a redirect, provide a predictable route back to the original attempt.
 
-Why verification is required
-What action is needed
-What happens next
-Example
-<p>
-    Additional verification is required by your bank.
-</p>
-Expected announcement:
+This field is a provider-side fragment for an example one-time code. Keep direct entry and paste available and use the host’s accessible verification route. Offer resend, expiry feedback and a supported alternative where applicable.
 
-Additional verification is required by your bank.
+```html
+<label for="verification-code">Verification code</label>
+<input id="verification-code" name="verification-code" type="text"
+       inputmode="numeric" autocomplete="one-time-code">
+```
 
-One-Time Code Example
-<label for="verification-code">
-    Verification Code
-</label>
-
-<input
-    id="verification-code"
-    autocomplete="one-time-code"
->
-Expected announcement:
-
-Verification Code. Edit text.
+Check what happened after success, decline, cancellation, expiry and a lost response. Recover the recorded attempt on return and orient the customer to the new page heading or its updated status. While the original outcome is unresolved, link to [the payment status and support routes](Section%2023%3A%20Retry%20Standards) and keep a new attempt unavailable.
 
 Payment Retry Standards
 Offer an eligible retry only once the previous attempt has a confirmed outcome and a new attempt is safe. Communicate the new attempt clearly.

@@ -256,6 +256,9 @@ Show Retry Payment or another payment action only after the previous attempt is 
 While the original outcome is pending or unknown, offer Check Payment Status and an accessible support route with the attempt or order reference. A status check must not create a new payment. Use the outcomes in [Payment Standards](Section%2019%3A%20Payment%20Standards).
 
 Automatic Retry Standards
+
+A payment status request can retrieve the state of the existing attempt. It cannot start, resubmit or silently repeat a purchase. Keep the customer-visible outcome and safe status or support actions consistent with [the payment outcome table](Section%2019%3A%20Payment%20Standards).
+
 Automatic retry MAY be appropriate for:
 
 Non-destructive requests

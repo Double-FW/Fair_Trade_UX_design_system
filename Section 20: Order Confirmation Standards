@@ -296,6 +296,25 @@ Confirmation email sent to customer@example.com.
 
 Order Tracking Standards
 
+### Guest lookup
+
+This host-integrated example submits a reference without making it a credential. The host must independently verify access, request only what it needs, and offer usable help if the customer cannot use the verification route. On failure, show a linked error or a scoped recovery message without exposing another person’s order.
+
+```html
+<h1>Find your order</h1>
+<form action="/orders/lookup" method="post">
+  <label for="order-reference">Order reference</label>
+  <p id="order-reference-hint">You can find this in your order receipt.</p>
+  <input id="order-reference" name="order-reference" type="text"
+         aria-describedby="order-reference-hint" required>
+  <button type="submit">Find my order</button>
+</form>
+<p><a href="/support/orders">Get help finding an order</a></p>
+```
+
+Once access is verified, provide descriptive links to tracking, available changes, returns and support. Do not require account creation. Test from a receipt and after the confirmation page has closed, including expired or unavailable verification.
+
+
 Give guests a way to find order status and tracking after closing confirmation, for example from an accessible receipt and a guest lookup route with proportionate verification. Offer support if lookup or verification fails. Use [Customer Communications and Complaints Standards](Section%2032%3A%20Customer%20Communications%20and%20Complaints%20Standards) for cancellation, returns, refunds and complaints.
 
 Customers should be able to continue the journey.
