@@ -22,47 +22,47 @@ The design system supports teams to:
 The repository is organised as a numbered implementation guide:
 
 - **[Section 1: Introduction](Section%201%3A%20Introduction.md)** — purpose, principles, and customer outcomes.
-- **[Section 2: Implementation Principles](Section%202%3A%20Implementation%20Principles)** — native HTML-first implementation and implementation quality.
-- **[Section 3: Semantic Page Architecture](Section%203%3A%20Semantic%20Page%20Architecture)** — landmarks, headings, regions, and reading order.
-- **[Section 4: Form Architecture Standards](Section%204%3A%20Form%20Architecture%20Standards)** — form structure and control relationships.
-- **[Section 5: Validation Standards](Section%205%3A%20Validation%20Standards)** — understandable errors and validation feedback.
-- **[Section 6: Authentication Standards](Section%206%3A%20Authentication%20Standards)** — accessible account and sign-in flows.
-- **[Section 7: Focus Management Standards](Section%207%3A%20Focus%20Management%20Standards)** — focus movement and focus visibility.
-- **[Section 8: Announcement and Live Region Standards](Section%208%3A%20Announcement%20and%20Live%20Region%20Standards)** — timely, purposeful status updates.
-- **[Section 9: Search Standards](Section%209%3A%20Search%20Standards)** — search entry, results, and feedback.
-- **[Section 10: Filter Standards](Section%2010%3A%20Filter%20Standards)** — filter discovery, selection, and update behaviour.
-- **[Section 11: Sort Standards](Section%2011%3A%20Sort%20Standards)** — sorting controls and result communication.
-- **[Section 12: Pagination Standards](Section%2012%3A%20Pagination%20Standards)** — navigable pages and position awareness.
-- **[Section 13: Product Listing Standards](Section%2013%3A%20Product%20Listing%20Standards)** — accessible discovery and list navigation.
-- **[Section 14: Product Detail Standards](Section%2014%3A%20Product%20Detail%20Standards)** — product information, choices, and actions.
-- **[Section 15: Basket Standards](Section%2015%3A%20Basket%20Standards)** — basket content, updates, and control.
-- **[Section 16: Delivery Selection Standards](Section%2016%3A%20Delivery%20Selection%20Standards)** — delivery choices and comparisons.
-- **[Section 17: Order Summary Standards](Section%2017%3A%20Order%20Summary%20Standards)** — clear cost and order information.
-- **[Section 18: Checkout Flow Standards](Section%2018%3A%20Checkout%20Flow%20Standards)** — oriented, recoverable checkout journeys.
-- **[Section 19: Payment Standards](Section%2019%3A%20Payment%20Standards)** — accessible payment fields and confirmation.
-- **[Section 20: Order Confirmation Standards](Section%2020%3A%20Order%20Confirmation%20Standards)** — confirmation, receipts, and next steps.
-- **[Section 21: Loading State Standards](Section%2021%3A%20Loading%20State%20Standards)** — progress, wait, and completion states.
-- **[Section 22: Error Handling Standards](Section%2022%3A%20Error%20Handling%20Standards)** — recoverable system and customer errors.
-- **[Section 23: Retry Standards](Section%2023%3A%20Retry%20Standards)** — recovery actions and retry behaviour.
-- **[Section 24: Session Management Standards](Section%2024%3A%20Session%20Management%20Standards)** — timeout, continuity, and session security.
-- **[Section 25: WCAG 2.2 Mapping](Section%2025%3A%20WCAG%202.2%20Mapping)** — criteria and implementation relationships.
-- **[Section 26: Screen Reader Test Scripts](Section%2026%3A%20Screen%20Reader%20Test%20Scripts)** — repeatable assistive technology testing.
-- **[Section 27: Accessibility Acceptance Criteria](Section%2027%3A%20Accessibility%20Acceptance%20Criteria)** — testable delivery requirements.
-- **[Section 28: Research and Optimisation Requirements](Section%2028%3A%20Research%20and%20Optimisation%20Requirements)** — inclusive research and optimisation.
-- **[Section 29: Dark Patterns and Inclusive Experience Review](Section%2029%3A%20Dark%20Patterns%20and%20Inclusive%20Experience%20Review)** — misleading, coercive, or exclusionary patterns.
-- **[Section 30: EN 301 549 Mapping](Section%2030%3A%20EN%20301%20549%20Mapping)** — European digital accessibility requirements.
-- **[Section 31: European Accessibility Act Annex I Mapping](Section%2031%3A%20European%20Accessibility%20Act%20Annex%20I%20Mapping)** — applicable EU accessibility obligations.
-- **[Section 32: Customer Communications and Complaints Standards](Section%2032%3A%20Customer%20Communications%20and%20Complaints%20Standards)** — accessible communications and recovery.
-- **[Section 33: Accessibility Statements and Conformance Claims](Section%2033%3A%20Accessibility%20Statements%20and%20Conformance%20Claims)** — accurate public claims and statements.
-- **[Section 34: Evidence, Audit and Assurance Framework](Section%2034%3A%20Evidence%2C%20Audit%20and%20Assurance%20Framework)** — evidence, audits, and quality assurance.
-- **[Section 35: Inclusive Research and Customer Validation](Section%2035%3A%20Inclusive%20Research%20and%20Customer%20Validation)** — representative research and validation.
-- **[Section 36: Third-Party Supplier Governance](Section%2036%3A%20Third-Party%20Supplier%20Governance)** — accessibility responsibilities across vendors.
-- **[Section 37: Accessibility Governance Operating Model](Section%2037%3A%20Accessibility%20Governance%20Operating%20Model)** — ownership, process, and operational accountability.
+- **[Section 2: Implementation Principles](Section%202%3A%20Implementation%20Principles.md)** — native HTML-first implementation and implementation quality.
+- **[Section 3: Semantic Page Architecture](Section%203%3A%20Semantic%20Page%20Architecture.md)** — landmarks, headings, regions, and reading order.
+- **[Section 4: Form Architecture Standards](Section%204%3A%20Form%20Architecture%20Standards.md)** — form structure and control relationships.
+- **[Section 5: Validation Standards](Section%205%3A%20Validation%20Standards.md)** — understandable errors and validation feedback.
+- **[Section 6: Authentication Standards](Section%206%3A%20Authentication%20Standards.md)** — accessible account and sign-in flows.
+- **[Section 7: Focus Management Standards](Section%207%3A%20Focus%20Management%20Standards.md)** — focus movement and focus visibility.
+- **[Section 8: Announcement and Live Region Standards](Section%208%3A%20Announcement%20and%20Live%20Region%20Standards.md)** — timely, purposeful status updates.
+- **[Section 9: Search Standards](Section%209%3A%20Search%20Standards.md)** — search entry, results, and feedback.
+- **[Section 10: Filter Standards](Section%2010%3A%20Filter%20Standards.md)** — filter discovery, selection, and update behaviour.
+- **[Section 11: Sort Standards](Section%2011%3A%20Sort%20Standards.md)** — sorting controls and result communication.
+- **[Section 12: Pagination Standards](Section%2012%3A%20Pagination%20Standards.md)** — navigable pages and position awareness.
+- **[Section 13: Product Listing Standards](Section%2013%3A%20Product%20Listing%20Standards.md)** — accessible discovery and list navigation.
+- **[Section 14: Product Detail Standards](Section%2014%3A%20Product%20Detail%20Standards.md)** — product information, choices, and actions.
+- **[Section 15: Basket Standards](Section%2015%3A%20Basket%20Standards.md)** — basket content, updates, and control.
+- **[Section 16: Delivery Selection Standards](Section%2016%3A%20Delivery%20Selection%20Standards.md)** — delivery choices and comparisons.
+- **[Section 17: Order Summary Standards](Section%2017%3A%20Order%20Summary%20Standards.md)** — clear cost and order information.
+- **[Section 18: Checkout Flow Standards](Section%2018%3A%20Checkout%20Flow%20Standards.md)** — oriented, recoverable checkout journeys.
+- **[Section 19: Payment Standards](Section%2019%3A%20Payment%20Standards.md)** — accessible payment fields and confirmation.
+- **[Section 20: Order Confirmation Standards](Section%2020%3A%20Order%20Confirmation%20Standards.md)** — confirmation, receipts, and next steps.
+- **[Section 21: Loading State Standards](Section%2021%3A%20Loading%20State%20Standards.md)** — progress, wait, and completion states.
+- **[Section 22: Error Handling Standards](Section%2022%3A%20Error%20Handling%20Standards.md)** — recoverable system and customer errors.
+- **[Section 23: Retry Standards](Section%2023%3A%20Retry%20Standards.md)** — recovery actions and retry behaviour.
+- **[Section 24: Session Management Standards](Section%2024%3A%20Session%20Management%20Standards.md)** — timeout, continuity, and session security.
+- **[Section 25: WCAG 2.2 Mapping](Section%2025%3A%20WCAG%202.2%20Mapping.md)** — criteria and implementation relationships.
+- **[Section 26: Screen Reader Test Scripts](Section%2026%3A%20Screen%20Reader%20Test%20Scripts.md)** — repeatable assistive technology testing.
+- **[Section 27: Accessibility Acceptance Criteria](Section%2027%3A%20Accessibility%20Acceptance%20Criteria.md)** — testable delivery requirements.
+- **[Section 28: Research and Optimisation Requirements](Section%2028%3A%20Research%20and%20Optimisation%20Requirements.md)** — inclusive research and optimisation.
+- **[Section 29: Dark Patterns and Inclusive Experience Review](Section%2029%3A%20Dark%20Patterns%20and%20Inclusive%20Experience%20Review.md)** — misleading, coercive, or exclusionary patterns.
+- **[Section 30: EN 301 549 Mapping](Section%2030%3A%20EN%20301%20549%20Mapping.md)** — European digital accessibility requirements.
+- **[Section 31: European Accessibility Act Annex I Mapping](Section%2031%3A%20European%20Accessibility%20Act%20Annex%20I%20Mapping.md)** — applicable EU accessibility obligations.
+- **[Section 32: Customer Communications and Complaints Standards](Section%2032%3A%20Customer%20Communications%20and%20Complaints%20Standards.md)** — accessible communications and recovery.
+- **[Section 33: Accessibility Statements and Conformance Claims](Section%2033%3A%20Accessibility%20Statements%20and%20Conformance%20Claims.md)** — accurate public claims and statements.
+- **[Section 34: Evidence, Audit and Assurance Framework](Section%2034%3A%20Evidence%2C%20Audit%20and%20Assurance%20Framework.md)** — evidence, audits, and quality assurance.
+- **[Section 35: Inclusive Research and Customer Validation](Section%2035%3A%20Inclusive%20Research%20and%20Customer%20Validation.md)** — representative research and validation.
+- **[Section 36: Third-Party Supplier Governance](Section%2036%3A%20Third-Party%20Supplier%20Governance.md)** — accessibility responsibilities across vendors.
+- **[Section 37: Accessibility Governance Operating Model](Section%2037%3A%20Accessibility%20Governance%20Operating%20Model.md)** — ownership, process, and operational accountability.
 
 Additional references:
 
 - [Audio-First Retail Experiences](Designing%20Audio-First%20Retail%20Experiences.md)
-- [HTML Form Elements used for online shopping](HTML%20Form%20Elements%20used%20for%20online%20shopping)
+- [HTML Form Elements used for online shopping](HTML%20Form%20Elements%20used%20for%20online%20shopping.md)
 
 ## Worked example
 
