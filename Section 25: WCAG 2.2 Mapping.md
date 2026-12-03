@@ -404,31 +404,34 @@ Customer outcome:
 Reduced cognitive burden.
 
 Coverage Matrix
-Section	Primary WCAG Coverage
-1 Introduction	Foundational
-2 Implementation Principles	Foundational
-3 Semantic Architecture	1.3.x, 2.4.x
-4 Forms	3.3.x, 4.1.x
-5 Validation	3.3.x
-6 Authentication	3.3.8, 3.3.9
-7 Focus Management	2.4.x
-8 Announcements	4.1.3
-9 Search	1.3.x, 4.1.x
-10 Filters	1.3.x, 4.1.x
-11 Sorting	1.3.x, 4.1.x
-12 Pagination	2.4.x
-13 Product Listings	1.1.1, 1.3.x
-14 Product Details	1.1.1, 1.3.x
-15 Basket	4.1.3
-16 Delivery	3.3.x
-17 Order Summary	3.3.4
-18 Checkout	3.3.x
-19 Payment	3.3.x, 4.1.3
-20 Order Confirmation	4.1.3
-21 Loading States	4.1.3
-22 Error Handling	3.3.x
-23 Retry	3.3.x
-24 Session Management	2.2.x
+
+| Section | Primary WCAG Coverage |
+| --- | --- |
+| 1 Introduction | Foundational |
+| 2 Implementation Principles | Foundational |
+| 3 Semantic Architecture | 1.3.x, 2.4.x |
+| 4 Forms | 3.3.x, 4.1.x |
+| 5 Validation | 3.3.x |
+| 6 Authentication | 3.3.8, 3.3.9 |
+| 7 Focus Management | 2.4.x |
+| 8 Announcements | 4.1.3 |
+| 9 Search | 1.3.x, 4.1.x |
+| 10 Filters | 1.3.x, 4.1.x |
+| 11 Sorting | 1.3.x, 4.1.x |
+| 12 Pagination | 2.4.x |
+| 13 Product Listings | 1.1.1, 1.3.x |
+| 14 Product Details | 1.1.1, 1.3.x |
+| 15 Basket | 4.1.3 |
+| 16 Delivery | 3.3.x |
+| 17 Order Summary | 3.3.4 |
+| 18 Checkout | 3.3.x |
+| 19 Payment | 3.3.x, 4.1.3 |
+| 20 Order Confirmation | 4.1.3 |
+| 21 Loading States | 4.1.3 |
+| 22 Error Handling | 3.3.x |
+| 23 Retry | 3.3.x |
+| 24 Session Management | 2.2.x |
+
 Verification Standards
 WCAG conformance SHOULD be verified using:
 

@@ -430,29 +430,34 @@ Section 32 Customer Communications and Complaints
 
 Section 36 Third-Party Supplier Governance
 EAA Annex I to EN 301 549 Mapping Matrix
-EAA Annex I Requirement	Customer Outcome	Implementation Guide Coverage	EN 301 549 Reference	Verification	Evidence
-Annex I Section III(a) Accessibility of products used to provide services	Customers can use service technologies with assistive technologies	Sections 6–24	Clause 4, Clause 5, Clause 9, Clause 11	Screen reader, keyboard and journey testing	Compatibility evidence
-Annex I Section III(b)(i) Information available through more than one sensory channel	Information perceivable by all customers	Sections 3, 8, 13, 14	Clause 9, Clause 11	Content review	Accessibility review
-Annex I Section III(b)(ii) Information presented in an understandable way	Customers understand content and instructions	Sections 4, 5, 17, 22	Clause 9, Clause 11	Usability testing	Research findings
-Annex I Section III(b)(iii) Information presented in ways customers can perceive	Information available regardless of sensory capability	Sections 3, 8, 21	Clause 9, Clause 11	Perceivability testing	Assessment evidence
-Annex I Section III(b)(iv) Information available in text formats supporting alternative presentation	Screen reader and alternative format compatibility	Sections 3, 13, 14	Clause 9, Clause 10, Clause 11	Screen reader and document testing	Accessibility evidence
-Annex I Section III(b)(v) Appropriate presentation including contrast, sizing and spacing	Content remains readable and usable	Sections 3, 4, 13, 14	Clause 9, Clause 10, Clause 11	Visual accessibility review	WCAG evidence
-Annex I Section III(c) Websites, mobile applications and related services must be perceivable, operable, understandable and robust	Independent task completion	Sections 1–24	Clause 9, Clause 11	End-to-end journey testing	Accessibility sign-off evidence
-Annex I Section III(d) Support services available through accessible communication methods	Customers obtain support independently	Section 32	Clause 12, Clause 13 where applicable	Support journey testing	Support accessibility evidence
-Annex I Section IV(g) Accessibility information provided for products and services being sold	Informed purchasing decisions	Sections 13, 14, 15	Clause 9, Clause 10 where applicable	Product information review	Product accessibility evidence
-Annex I Section IV(g) Identification, security, authentication and payment functionality must be perceivable, operable, understandable and robust	Independent checkout and payment completion	Sections 6, 18, 19	Clause 5, Clause 9, Clause 11	Authentication and payment testing	Payment journey evidence
+
+| EAA Annex I Requirement | Customer Outcome | Implementation Guide Coverage | EN 301 549 Reference | Verification | Evidence |
+| --- | --- | --- | --- | --- | --- |
+| Annex I Section III(a) Accessibility of products used to provide services | Customers can use service technologies with assistive technologies | Sections 6–24 | Clause 4, Clause 5, Clause 9, Clause 11 | Screen reader, keyboard and journey testing | Compatibility evidence |
+| Annex I Section III(b)(i) Information available through more than one sensory channel | Information perceivable by all customers | Sections 3, 8, 13, 14 | Clause 9, Clause 11 | Content review | Accessibility review |
+| Annex I Section III(b)(ii) Information presented in an understandable way | Customers understand content and instructions | Sections 4, 5, 17, 22 | Clause 9, Clause 11 | Usability testing | Research findings |
+| Annex I Section III(b)(iii) Information presented in ways customers can perceive | Information available regardless of sensory capability | Sections 3, 8, 21 | Clause 9, Clause 11 | Perceivability testing | Assessment evidence |
+| Annex I Section III(b)(iv) Information available in text formats supporting alternative presentation | Screen reader and alternative format compatibility | Sections 3, 13, 14 | Clause 9, Clause 10, Clause 11 | Screen reader and document testing | Accessibility evidence |
+| Annex I Section III(b)(v) Appropriate presentation including contrast, sizing and spacing | Content remains readable and usable | Sections 3, 4, 13, 14 | Clause 9, Clause 10, Clause 11 | Visual accessibility review | WCAG evidence |
+| Annex I Section III(c) Websites, mobile applications and related services must be perceivable, operable, understandable and robust | Independent task completion | Sections 1–24 | Clause 9, Clause 11 | End-to-end journey testing | Accessibility sign-off evidence |
+| Annex I Section III(d) Support services available through accessible communication methods | Customers obtain support independently | Section 32 | Clause 12, Clause 13 where applicable | Support journey testing | Support accessibility evidence |
+| Annex I Section IV(g) Accessibility information provided for products and services being sold | Informed purchasing decisions | Sections 13, 14, 15 | Clause 9, Clause 10 where applicable | Product information review | Product accessibility evidence |
+| Annex I Section IV(g) Identification, security, authentication and payment functionality must be perceivable, operable, understandable and robust | Independent checkout and payment completion | Sections 6, 18, 19 | Clause 5, Clause 9, Clause 11 | Authentication and payment testing | Payment journey evidence |
+
 Primary EN 301 549 Clauses Used by Retail Services
 The following EN 301 549 clauses provide most of the technical accessibility evidence required by digital retail services.
 
-EN 301 549 Clause	Coverage
-Clause 4	Functional Performance Statements
-Clause 5	Generic ICT Accessibility Requirements
-Clause 9	Websites and Web Applications
-Clause 10	Non-Web Documents
-Clause 11	Software and Mobile Applications
-Clause 12	Documentation and Support Services
-Clause 13	Relay and Communication Accessibility
-Clause 14	Conformance Requirements
+| EN 301 549 Clause | Coverage |
+| --- | --- |
+| Clause 4 | Functional Performance Statements |
+| Clause 5 | Generic ICT Accessibility Requirements |
+| Clause 9 | Websites and Web Applications |
+| Clause 10 | Non-Web Documents |
+| Clause 11 | Software and Mobile Applications |
+| Clause 12 | Documentation and Support Services |
+| Clause 13 | Relay and Communication Accessibility |
+| Clause 14 | Conformance Requirements |
+
 These clauses collectively form the primary technical evidence base for retail accessibility conformance.
 
 Critical Compliance Principle
@@ -484,14 +489,17 @@ Governance Evidence
 All of these evidence sources are addressed throughout this framework.
 
 Verification Mapping
-Area	Verification Method
-Functional Performance	Section 26
-Web Accessibility	Sections 25 and 26
-Software Accessibility	Sections 26 and 27
-Documentation Accessibility	Sections 32 and 33
-Support Service Accessibility	Section 32
-Customer Outcomes	Section 28
-Governance and Assurance	Sections 34–37
+
+| Area | Verification Method |
+| --- | --- |
+| Functional Performance | Section 26 |
+| Web Accessibility | Sections 25 and 26 |
+| Software Accessibility | Sections 26 and 27 |
+| Documentation Accessibility | Sections 32 and 33 |
+| Support Service Accessibility | Section 32 |
+| Customer Outcomes | Section 28 |
+| Governance and Assurance | Sections 34–37 |
+
 
 ## Evidence Requirements
 

@@ -517,14 +517,16 @@ Not merely compliance.
 Governance Review Frequency
 Recommended minimum reviews:
 
-- Activity	Frequency
-- Accessibility Board Review	Quarterly
-- Risk Review	Quarterly
-- Accessibility Statement Review	Annually
-- Supplier Accessibility Review	Annually
-- Research Review	Ongoing
-- Compliance Review	Annually or Following Significant Change
-- Continuous Improvement Framework
+| Activity | Frequency |
+| --- | --- |
+| Accessibility Board Review | Quarterly |
+| Risk Review | Quarterly |
+| Accessibility Statement Review | Annually |
+| Supplier Accessibility Review | Annually |
+| Research Review | Ongoing |
+| Compliance Review | Annually or Following Significant Change |
+
+Continuous Improvement Framework
 Accessibility SHOULD follow:
 
 Assess

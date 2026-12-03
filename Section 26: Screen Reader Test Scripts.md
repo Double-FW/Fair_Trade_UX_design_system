@@ -98,12 +98,14 @@ The customer should be able to:
 Supported Screen Readers
 The minimum recommended screen reader matrix is:
 
-- Platform	Screen Reader
-- Windows	NVDA
-- Windows	JAWS
-- macOS	VoiceOver
-- iOS	VoiceOver
-- Android	TalkBack
+| Platform | Screen Reader |
+| --- | --- |
+| Windows | NVDA |
+| Windows | JAWS |
+| macOS | VoiceOver |
+| iOS | VoiceOver |
+| Android | TalkBack |
+
 ### Release checks and extended coverage
 
 Agree the supported operating system, browser, input and assistive technology combinations for the service. Record the versions and the journeys covered in each configuration. As a starting point for release checks, exercise the affected critical journeys and recovery paths with keyboard, a supported desktop screen reader such as NVDA and a supported mobile screen reader such as VoiceOver on iOS. Extend the suite based on risk, supported configurations and actual usage, including TalkBack on Android where supported. Record gaps and their consequences.

@@ -188,13 +188,15 @@ These perspectives remain valuable but are not substitutes for customer research
 Minimum Representation Model
 Recommended minimum representation:
 
-- Participant Group	Included
-- Screen Reader Users	Yes
-- Keyboard-Only Users	Yes
-- Low Vision Users	Yes
-- Cognitive Accessibility Participants	Yes
-- Mobile Accessibility Participants	Yes
-- Additional representation SHOULD be included whenever practical.
+| Participant Group | Included |
+| --- | --- |
+| Screen Reader Users | Yes |
+| Keyboard-Only Users | Yes |
+| Low Vision Users | Yes |
+| Cognitive Accessibility Participants | Yes |
+| Mobile Accessibility Participants | Yes |
+
+Additional representation SHOULD be included whenever practical.
 
 Screen Reader Research Standards
 Participants SHOULD include users of:
