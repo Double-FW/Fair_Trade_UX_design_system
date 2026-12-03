@@ -21,7 +21,7 @@ The design system supports teams to:
 
 The repository is organised as a numbered implementation guide:
 
-- **[Section 1: Introduction](Section%201%3A%20Introduction)** — purpose, principles, and customer outcomes.
+- **[Section 1: Introduction](Section%201%3A%20Introduction.md)** — purpose, principles, and customer outcomes.
 - **[Section 2: Implementation Principles](Section%202%3A%20Implementation%20Principles)** — native HTML-first implementation and implementation quality.
 - **[Section 3: Semantic Page Architecture](Section%203%3A%20Semantic%20Page%20Architecture)** — landmarks, headings, regions, and reading order.
 - **[Section 4: Form Architecture Standards](Section%204%3A%20Form%20Architecture%20Standards)** — form structure and control relationships.
