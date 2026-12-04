@@ -1,5 +1,7 @@
 # Section 5: Validation Standards
 
+For platform-specific checks on these examples, see [web, iOS and Android pattern tests](Platform_Testing.md).
+
 ## Purpose
 
 Validation is one of the most critical aspects of an audio-first retail experience.

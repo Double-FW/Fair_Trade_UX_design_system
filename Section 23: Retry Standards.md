@@ -1,5 +1,7 @@
 # Section 23: Retry Standards
 
+For platform-specific checks on these examples, see [web, iOS and Android pattern tests](Platform_Testing.md).
+
 ## Purpose
 
 Retry mechanisms allow customers to recover from temporary failures without restarting an entire journey.

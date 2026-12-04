@@ -1,5 +1,7 @@
 # Section 24: Session Management Standards
 
+For platform-specific checks on these examples, see [web, iOS and Android pattern tests](Platform_Testing.md).
+
 ## Purpose
 
 Session management governs how customer progress, authentication and transaction state are maintained throughout a retail experience.

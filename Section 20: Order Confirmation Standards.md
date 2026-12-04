@@ -1,5 +1,7 @@
 # Section 20: Order Confirmation Standards
 
+For platform-specific checks on these examples, see [web, iOS and Android pattern tests](Platform_Testing.md).
+
 ## Purpose
 
 Order confirmation is the final stage of the retail purchase journey.

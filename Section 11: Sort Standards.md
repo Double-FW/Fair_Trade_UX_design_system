@@ -1,5 +1,7 @@
 # Section 11: Sort Standards
 
+For platform-specific checks on these examples, see [web, iOS and Android pattern tests](Platform_Testing.md).
+
 ## Purpose
 
 Sorting enables customers to control the order in which products are presented.
@@ -124,7 +126,7 @@ Problems:
 ```
 
 ```html
-<select id="sort-results">
+<select id="sort-results" name="sort">
 
     <option value="relevance">
         Most Relevant
@@ -158,6 +160,7 @@ Standard Sort Control
 ```html
 <select
     id="sort-results"
+    name="sort"
 >
 
     <option value="relevance">

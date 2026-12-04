@@ -1,5 +1,7 @@
 # Section 17: Order Summary Standards
 
+For platform-specific checks on these examples, see [web, iOS and Android pattern tests](Platform_Testing.md).
+
 ## Purpose
 
 The Order Summary is the final customer verification step before purchase commitment.

@@ -1,5 +1,7 @@
 # Section 16: Delivery Selection Standards
 
+For platform-specific checks on these examples, see [web, iOS and Android pattern tests](Platform_Testing.md).
+
 ## Purpose
 
 Delivery selection is one of the final decision-making stages before checkout completion.

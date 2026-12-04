@@ -1,5 +1,7 @@
 # Section 2: Implementation Principles
 
+For platform-specific checks on these examples, see [web, iOS and Android pattern tests](Platform_Testing.md).
+
 ## Purpose
 
 This section establishes the implementation principles that govern every pattern described within this guide.

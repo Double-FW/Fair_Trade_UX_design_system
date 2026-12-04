@@ -1,5 +1,7 @@
 # Section 15: Basket Standards
 
+For platform-specific checks on these examples, see [web, iOS and Android pattern tests](Platform_Testing.md).
+
 ## Purpose
 
 The basket represents the transition from product discovery to purchase intent.

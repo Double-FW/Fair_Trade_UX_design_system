@@ -1,5 +1,7 @@
 # Section 18: Checkout Flow Standards
 
+For platform-specific checks on these examples, see [web, iOS and Android pattern tests](Platform_Testing.md).
+
 ## Purpose
 
 The checkout flow is the orchestration layer that connects:

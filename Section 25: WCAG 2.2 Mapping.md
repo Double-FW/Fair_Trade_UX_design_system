@@ -1,5 +1,7 @@
 # Section 25: WCAG 2.2 Mapping
 
+For platform-specific checks on these examples, see [web, iOS and Android pattern tests](Platform_Testing.md).
+
 ## Purpose
 
 This section provides traceability between:
