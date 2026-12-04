@@ -123,7 +123,6 @@ Customer does not know:
 ```html
 <nav
     aria-label="Search Results Pagination"
-```
 >
 
     <p>
@@ -138,7 +137,7 @@ Customer does not know:
         Next Page
     </button>
 
-```html
+
 </nav>
 ```
 Benefits:
@@ -182,10 +181,9 @@ HTML
 ```html
 <button
     id="load-more"
-```
 >
     Load 24 More Products
-```html
+
 </button>
 ```
 Expected Screen Reader Experience
@@ -229,9 +227,8 @@ HTML
 <div
     id="pagination-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript
@@ -262,9 +259,8 @@ HTML
 <div
     id="pagination-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript
@@ -292,9 +288,8 @@ Customers MUST understand:
 <div
     id="scroll-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript

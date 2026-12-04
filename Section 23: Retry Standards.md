@@ -150,9 +150,8 @@ Retry Status Region
 <div
     id="retry-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 Used to communicate retry progress and outcomes.
@@ -177,9 +176,8 @@ HTML
 <div
     id="retry-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript
@@ -210,9 +208,8 @@ HTML
 <div
     id="retry-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript

@@ -122,8 +122,8 @@ Examples:
 ```html
 <img
     alt="Co-op Semi-Skimmed Milk 2 Litres"
-```
 >
+```
 Supports:
 
 - Product understanding

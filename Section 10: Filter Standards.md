@@ -111,8 +111,8 @@ The customer should always understand:
 ```html
 <input
     type="checkbox"
-```
 >
+```
 
 ```html
 <label>
@@ -283,9 +283,8 @@ HTML
 <div
     id="results-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript
@@ -316,9 +315,8 @@ HTML
 <div
     id="filter-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript
@@ -338,10 +336,9 @@ HTML
 ```html
 <button
     type="button"
-```
 >
     Remove In Stock Filter
-```html
+
 </button>
 ```
 JavaScript
@@ -361,10 +358,9 @@ HTML
 ```html
 <button
     type="button"
-```
 >
     Clear All Filters
-```html
+
 </button>
 ```
 JavaScript

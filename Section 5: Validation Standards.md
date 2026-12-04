@@ -106,8 +106,8 @@ The customer should always understand:
 ```html
 <input
     class="error"
-```
 >
+```
 Problems:
 
 - Error communicated through styling only
@@ -141,17 +141,16 @@ Problems:
     type="text"
     aria-invalid="true"
     aria-describedby="postcode-error"
-```
 >
+```
 
 ```html
 <p
     id="postcode-error"
-```
 >
     Enter a valid postcode,
     for example M1 1AA.
-```html
+
 </p>
 ```
 Benefits:
@@ -174,8 +173,8 @@ Inline Validation
     id="email"
     type="email"
     aria-describedby="email-error"
-```
 >
+```
 
 ```html
 <p id="email-error">
@@ -199,7 +198,6 @@ Validation summaries help customers understand all errors before reviewing indiv
 <div
     id="error-summary"
     tabindex="-1"
-```
 >
 
     <h2>
@@ -218,7 +216,7 @@ Validation summaries help customers understand all errors before reviewing indiv
 
     </ul>
 
-```html
+
 </div>
 ```
 Payment Validation
@@ -234,8 +232,8 @@ Payment Validation
     aria-describedby="
         card-number-error
     "
-```
 >
+```
 
 ```html
 <p id="card-number-error">
@@ -276,9 +274,8 @@ HTML
 ```html
 <p
     id="postcode-error"
-```
 >
-```html
+
 </p>
 ```
 JavaScript
@@ -309,9 +306,8 @@ HTML
 <div
     id="validation-status"
     role="alert"
-```
 >
-```html
+
 </div>
 ```
 JavaScript
@@ -333,9 +329,8 @@ HTML
 <div
     id="signin-error"
     role="alert"
-```
 >
-```html
+
 </div>
 ```
 JavaScript

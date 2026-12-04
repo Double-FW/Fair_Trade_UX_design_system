@@ -108,8 +108,8 @@ The customer should always understand:
 ```html
 <input
     type="search"
-```
 >
+```
 Problems:
 
 - No label
@@ -129,8 +129,8 @@ Problems:
 <input
     id="product-search"
     type="search"
-```
 >
+```
 
 ```html
 <button type="submit">
@@ -180,9 +180,8 @@ Search Status Region
 <div
     id="search-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 This region communicates dynamic search updates.
@@ -224,9 +223,8 @@ HTML
 <div
     id="search-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript
@@ -269,9 +267,8 @@ HTML
 <div
     id="results-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript

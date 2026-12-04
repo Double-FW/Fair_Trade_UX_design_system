@@ -173,7 +173,6 @@ Forms with multiple errors SHOULD provide an error summary.
 <div
     id="error-summary"
     tabindex="-1"
-```
 >
 
     <h2>
@@ -192,7 +191,7 @@ Forms with multiple errors SHOULD provide an error summary.
 
     </ul>
 
-```html
+
 </div>
 ```
 
@@ -213,9 +212,8 @@ HTML
 <div
     id="payment-error"
     role="alert"
-```
 >
-```html
+
 </div>
 ```
 JavaScript
@@ -246,9 +244,8 @@ HTML
 <div
     role="alert"
     id="error-status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript

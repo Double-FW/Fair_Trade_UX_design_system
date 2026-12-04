@@ -343,10 +343,9 @@ HTML
 ```html
 <p
     id="results-count"
-```
 >
     84 products found
-```html
+
 </p>
 ```
 JavaScript
@@ -378,9 +377,8 @@ HTML
 <div
     id="results-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript

@@ -400,9 +400,8 @@ HTML
 ```html
 <p
     id="postcode-error"
-```
 >
-```html
+
 </p>
 ```
 JavaScript
@@ -433,9 +432,8 @@ HTML
 <div
     id="validation-status"
     role="alert"
-```
 >
-```html
+
 </div>
 ```
 JavaScript
@@ -455,9 +453,8 @@ HTML
 <div
     id="form-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript
@@ -596,8 +593,8 @@ Placeholder-as-Label
 ```html
 <input
     placeholder="Email"
-```
 >
+```
 Visual-Only Validation
 ```html
 <input class="error">

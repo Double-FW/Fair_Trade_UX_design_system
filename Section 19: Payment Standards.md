@@ -297,9 +297,8 @@ HTML
 <div
     id="payment-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript
@@ -330,9 +329,8 @@ HTML
 <div
     id="payment-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript
@@ -401,10 +399,9 @@ HTML
 ```html
 <button
     disabled
-```
 >
     Processing Payment
-```html
+
 </button>
 ```
 Expected announcement:

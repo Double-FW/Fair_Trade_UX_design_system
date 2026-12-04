@@ -226,9 +226,8 @@ HTML
 <div
     id="checkout-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript
@@ -259,9 +258,8 @@ HTML
 <div
     id="checkout-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript

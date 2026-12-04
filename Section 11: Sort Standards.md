@@ -158,7 +158,6 @@ Standard Sort Control
 ```html
 <select
     id="sort-results"
-```
 >
 
     <option value="relevance">
@@ -181,7 +180,7 @@ Standard Sort Control
         New Arrivals
     </option>
 
-```html
+
 </select>
 ```
 Current Sort Indicator
@@ -216,9 +215,8 @@ HTML
 <div
     id="sort-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript
@@ -249,9 +247,8 @@ HTML
 <div
     id="sort-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript

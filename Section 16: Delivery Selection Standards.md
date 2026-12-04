@@ -100,8 +100,8 @@ The customer should always understand:
 ```html
 <input
     type="radio"
-```
 >
+```
 
 ```html
 <label>
@@ -310,9 +310,8 @@ HTML
 <div
     id="delivery-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript
@@ -343,9 +342,8 @@ HTML
 <div
     id="delivery-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript
