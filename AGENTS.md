@@ -21,6 +21,8 @@ When retrieving excerpts for an agent or MCP server, retain the section number, 
 
 ## Describe the customer experience
 
+Use the [screen reader interaction flows](Screen_Reader_Interaction_Flows.md) to identify applicable actions, states, branches, focus, feedback and recovery. Follow each flow's textual description and links to the numbered requirements and QA matrix; do not treat a diagram, illustrative announcement or platform-neutral flow as a tested implementation. Record platform-specific behaviour and untested states.
+
 - Start with semantic HTML and native controls. Use explicit, persistent labels and progressive enhancement. Document how keyboard, touch and relevant assistive technology can discover and operate the control.
 - For each applicable state, describe the customer action, next state, visible and programmatic feedback, focus destination and recovery. Preserve context through dynamic updates. Announce meaningful results without duplicating feedback the interface already exposes.
 - Cover the journey beyond the happy path. For checkout, include the effect of a delivery change on the total, validation errors, declined or interrupted payment, retry and order confirmation as applicable. Follow the [Focus management](Section%207%3A%20Focus%20Management%20Standards.md), [Announcement and live region](Section%208%3A%20Announcement%20and%20Live%20Region%20Standards.md), [Error handling](Section%2022%3A%20Error%20Handling%20Standards.md) and [Retry](Section%2023%3A%20Retry%20Standards.md) guidance alongside the journey standard.
