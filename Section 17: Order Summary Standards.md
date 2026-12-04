@@ -547,9 +547,9 @@ Expected announcement:
 Review basket before continuing.
 
 
-## Comparable Sighted Experience
+## Comparable experience across interaction modes
 
-Sighted customers review:
+Visual presentation may help customers review:
 
 - Basket contents
 - Delivery details

@@ -603,9 +603,9 @@ Expected announcement:
 View similar products.
 
 
-## Comparable Sighted Experience
+## Comparable experience across interaction modes
 
-Sighted customers evaluate:
+Visual presentation may help customers evaluate:
 
 - Images
 - Prices

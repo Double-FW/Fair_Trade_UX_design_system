@@ -169,7 +169,7 @@ Comparable Confidence
 Comparable Control
 
 Comparable Completion
-to a sighted customer.
+across relevant supported ways of interacting. Assess confidence and comparable quality with suitable participant research; record the comparison, scope and limitations.
 
 ### Release decision model
 
@@ -182,6 +182,9 @@ to a sighted customer.
 Record test outcomes separately from the release decision and any standards assessment. A passing individual test does not establish a release decision. The [governance exception process](Section%2037%3A%20Accessibility%20Governance%20Operating%20Model.md) uses the critical failure and risk acceptance rules below.
 
 Critical Failure Criteria
+
+Assess independent access and the listed critical tasks in the declared scope. Distinguish assistance a person chooses from assistance forced by a barrier. A participant choosing assistance is not, by itself, evidence that the journey is inaccessible; investigate whether independent operation is available and whether the person can choose their preferred route. The release gate below remains in force. Record the evidence, limitations and accountable decision.
+
 A release MUST fail if customers cannot independently:
 
 - Complete authentication

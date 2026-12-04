@@ -420,9 +420,9 @@ Expected announcement:
 Enter a valid postcode, for example M1 1AA.
 
 
-## Comparable Sighted Experience
+## Comparable experience across interaction modes
 
-Sighted customers benefit from:
+Visual presentation may provide:
 
 - Error styling
 - Visual grouping

@@ -262,9 +262,7 @@ Disabled Customers
 and
 
 Non-Disabled Customers
-The objective is comparable outcomes.
-
-Not identical interactions.
+Compare relevant participants and interaction contexts where the research question supports it; disabled and non-disabled groups are not uniform, and screen reader use and sight can overlap. Report material differences, participant-chosen assistance, access methods, missing perspectives and limits. The objective is comparable outcomes, not identical interactions.
 
 Customer Confidence Assessment
 Participants SHOULD be asked:

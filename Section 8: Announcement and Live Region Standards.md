@@ -528,9 +528,9 @@ Expected announcement:
 Try another payment method.
 
 
-## Comparable Sighted Experience
+## Comparable experience across interaction modes
 
-Sighted customers observe:
+Visual presentation may communicate:
 
 - Toast messages
 - Loading indicators

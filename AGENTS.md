@@ -4,6 +4,12 @@ Fair Trade is an implementation guide for inclusive, audio-first e-commerce. Use
 
 The repository contains guidance and illustrative code. The host team supplies the application, integrations, supported platforms and evidence of actual customer outcomes.
 
+## Shared terminology and evidence
+
+Use [Double FW terminology and principles](https://github.com/Double-FW/Terminology-and-Principles) for the relevant scoped concept and its source, status and limits. The [foundations glossary](https://github.com/Double-FW/Terminology-and-Principles/blob/d5a7dfc1f12858855e5ddd8edd4f89681f76b73b/glossary/foundations.md) distinguishes comparable experience from equivalent experience; the [experience glossary](https://github.com/Double-FW/Terminology-and-Principles/blob/d5a7dfc1f12858855e5ddd8edd4f89681f76b73b/glossary/experience.md) distinguishes Satisfactory from satisfaction and official WCAG principles. These glossary entries are proposed for owner review; the [principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/d5a7dfc1f12858855e5ddd8edd4f89681f76b73b/governance/PRINCIPLE_REGISTRY.md) records its principles as in review. Do not extend their approval status. Record the terminology source revision; check for a newer adopted decision before relying on it.
+
+Keep customer, user and research participant roles distinct. Do not infer a person's abilities, diagnosis or preferences from their chosen technology. Separate observations, interpretations and participant accounts, and retain contrary evidence and limitations. Describe the outcome intended across modes rather than assuming screen reader use and sight are mutually exclusive. Apply the relevant host, evidence and human decision processes below.
+
 ## Choose the right guidance
 
 Record the customer goal, journey step, variant, host and GitHub commit before working. Start with the [section index](README.md#repository-structure), then read the full relevant sections and their dependencies at that revision. Follow the links in the guidance when an interaction crosses steps or systems.

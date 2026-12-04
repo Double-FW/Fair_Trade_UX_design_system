@@ -85,7 +85,7 @@ This section applies to:
 ## Requirement
 
 
-Record the applicable jurisdiction, service scope, legal reference and decision owner separately from WCAG and EN 301 549 technical evidence. Use the [Directive (EU) 2019/882 text](https://eur-lex.europa.eu/eli/dir/2019/882/oj/eng) and the applicable national implementation. Treat a mapping as a route to evidence for review. Use [Accessibility Statements and Conformance Claims](Section%2033%3A%20Accessibility%20Statements%20and%20Conformance%20Claims.md) for any proposed public claim.
+Intended customer outcomes below are assessment questions or goals, not legal findings or established conformance. Keep each applicable requirement, observed evidence and authorised compliance assertion separate. Record the applicable jurisdiction, service scope, legal reference and decision owner separately from WCAG and EN 301 549 technical evidence. Use the [Directive (EU) 2019/882 text](https://eur-lex.europa.eu/eli/dir/2019/882/oj/eng) and the applicable national implementation. Treat a mapping as a route to evidence for review. Use [Accessibility Statements and Conformance Claims](Section%2033%3A%20Accessibility%20Statements%20and%20Conformance%20Claims.md) for any proposed public claim.
 
 Every applicable Annex I requirement SHOULD be traceable to:
 
@@ -215,7 +215,7 @@ Accessibility Assessments
 Research Findings
 
 Acceptance Evidence
-Compliance Assertion
+Intended Customer Outcome
 Customers can independently complete retail journeys using assistive technologies.
 
 Annex I Section III(b)
@@ -251,7 +251,7 @@ Verification
 Content Review
 
 Screen Reader Testing
-Compliance Assertion
+Intended Customer Outcome
 Information is available through multiple accessible mechanisms.
 
 Section III(b)(ii)
@@ -277,7 +277,7 @@ Verification
 Usability Testing
 
 Research Validation
-Compliance Assertion
+Intended Customer Outcome
 Content remains understandable without specialist knowledge.
 
 Section III(b)(iii)
@@ -301,7 +301,7 @@ Verification
 Screen Reader Testing
 
 Perceivability Review
-Compliance Assertion
+Intended Customer Outcome
 Customers can perceive service information through assistive technologies.
 
 Section III(b)(iv)
@@ -331,7 +331,7 @@ Verification
 Document Review
 
 Assistive Technology Testing
-Compliance Assertion
+Intended Customer Outcome
 Information supports assistive presentation technologies.
 
 Section III(b)(v)
@@ -357,7 +357,7 @@ Verification
 Accessibility Review
 
 Visual Testing
-Compliance Assertion
+Intended Customer Outcome
 Information remains perceivable under foreseeable usage conditions.
 
 Annex I Section III(c)
@@ -400,7 +400,7 @@ Evidence
 Journey Completion Evidence
 
 Accessibility Sign-Off
-Compliance Assertion
+Intended Customer Outcome
 Customers can independently discover, evaluate and purchase products.
 
 Annex I Section III(d)
@@ -425,7 +425,7 @@ Verification
 Support Journey Testing
 Evidence
 Support Accessibility Assessment
-Compliance Assertion
+Intended Customer Outcome
 Support mechanisms are available through accessible communication methods.
 
 Annex I Section IV(g)
@@ -453,7 +453,7 @@ Clause 9
 Clause 10
 Verification
 Product Information Review
-Compliance Assertion
+Intended Customer Outcome
 Accessibility information supports informed customer decision-making.
 
 Identification, Authentication and Security
@@ -488,7 +488,7 @@ Verification
 Authentication Testing
 
 Screen Reader Testing
-Compliance Assertion
+Intended Customer Outcome
 Customers can successfully authenticate and access retail services.
 
 Payment Services
@@ -529,7 +529,7 @@ Payment Completion Results
 Research Findings
 
 Acceptance Evidence
-Compliance Assertion
+Intended Customer Outcome
 Customers can successfully complete financial transactions.
 
 EAA Compliance Evidence Framework

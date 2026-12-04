@@ -458,9 +458,9 @@ Expected announcement:
 Choose another delivery slot.
 
 
-## Comparable Sighted Experience
+## Comparable experience across interaction modes
 
-Sighted customers often receive:
+Visual presentation may provide:
 
 - Error banners
 - Highlighted fields

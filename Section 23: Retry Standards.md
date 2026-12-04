@@ -465,9 +465,9 @@ Expected announcement:
 Contact Customer Support.
 
 
-## Comparable Sighted Experience
+## Comparable experience across interaction modes
 
-Sighted customers observe:
+Visual presentation may communicate:
 
 - Retry buttons
 - Loading indicators
