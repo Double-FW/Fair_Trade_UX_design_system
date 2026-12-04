@@ -19,6 +19,10 @@ Record the customer goal, journey step, variant, host and GitHub commit before w
 
 When retrieving excerpts for an agent or MCP server, retain the section number, exact title, source commit and path. Keep each requirement with its applicability, outcomes and acceptance criteria. Keep complete code fences with their state, assumptions and dependencies. Keep examples, test procedures, mappings and actual observations identifiable in the result.
 
+## Agent integration resources
+
+For work in a host product, use the [agent integration workflow](Agent_Integration_Workflow.md), [journey routing index](Agent_Journey_Routing_Index.md) and [task and handover template](Agent_Task_and_Handover_Template.md). Check the host's existing instructions and implementation, follow the numbered source requirements, and retain the Fair Trade and host revisions. Use [example maturity guidance](Example_Use_and_Maturity.md) before reusing code. Use the [agent evaluation cases](agent-evaluation/README.md) to assess agent behaviour; a case is not a result until it is run and reviewed.
+
 ## Describe the customer experience
 
 Use the [screen reader interaction flows](Screen_Reader_Interaction_Flows.md) to identify applicable actions, states, branches, focus, feedback and recovery. Follow each flow's textual description and links to the numbered requirements and QA matrix; do not treat a diagram, illustrative announcement or platform-neutral flow as a tested implementation. Record platform-specific behaviour and untested states.
@@ -42,9 +46,9 @@ Record one row per scenario, build and test configuration.
 
 | Scenario and source | Build and conditions | Expected outcome | Observation and evidence | Status and action |
 |---|---|---|---|---|
-| Journey, variant and state, source section and commit, acceptance criterion | Build or fixture, OS, browser, input method and assistive technology with versions where applicable | What the customer can understand or do, including relevant feedback, focus and recovery | What was observed and a link or reference to the evidence | Pass, fail, not run, blocked or not applicable. Record the reason and owner where action remains. |
+| Journey, variant and state, source section and commit, acceptance criterion | Build or fixture, OS, browser, input method and assistive technology with versions where applicable | What the customer can understand or do, including relevant feedback, focus and recovery | What was observed and a link or reference to the evidence | Use the status vocabulary below. Record the reason and owner where action remains. |
 
-Use **pass** when the expected outcome was observed and **fail** when the check ran and the outcome differed. Use **not run** for pending checks, **blocked** when a prerequisite prevents reliable verification, and **not applicable** with a scope reason. Without a representative build, return a plan and list missing prerequisites.
+Use `pass`, `fail`, `blocked`, `cannot_tell`, `not_tested`, `not_applicable` or `tool_error` as defined in the [QA matrix](Fair_Trade_Outcome_Led_QA_Matrix.md#interpretation-and-traceability). Use `pass` only for an observed expected outcome and `fail` for a differing observed outcome. Historical “not run” maps to `not_tested`; “not applicable” maps to `not_applicable`. Record the reason and owner. Without a representative build, return a plan and list missing prerequisites.
 
 Combine semantic and automated checks with appropriate keyboard, desktop and mobile assistive technology, end-to-end and recovery checks. Use inclusive research to evaluate customer understanding, confidence and completion. Keep automated results, expert observations, supplier assertions and customer research attributable to their method, build and conditions. Route release acceptance and public claims to the accountable reviewer with the unresolved evidence gaps.
 

@@ -135,7 +135,7 @@ Problems:
 ## Preferred Implementation
 
 
-Host-integrated form. Validate and save the contact details before continuing to delivery.
+**Example maturity: host-integrated example.** Validate and save the contact details before continuing to delivery.
 
 ```html
 <form action="/checkout/contact" method="post">

@@ -207,7 +207,7 @@ This helps customers discover validation issues immediately.
 
 ### Named modal with Apply and Cancel
 
-This standalone demonstration filters a small, preloaded result set. It updates visibility and an external status only after Apply. Escape and Cancel leave the applied filter unchanged.
+**Example maturity: standalone demonstration.** This standalone demonstration filters a small, preloaded result set. It updates visibility and an external status only after Apply. Escape and Cancel leave the applied filter unchanged.
 
 ```html
 <button id="open-filters" type="button">Filters</button>
