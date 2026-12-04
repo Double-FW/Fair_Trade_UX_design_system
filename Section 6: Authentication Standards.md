@@ -424,9 +424,9 @@ Expected announcement:
 Reset Password. Link.
 
 
-## Comparable Sighted Experience
+## Comparable experience across interaction modes
 
-Sighted customers benefit from:
+Visual presentation may provide:
 
 - Contextual instructions
 - Visual status indicators

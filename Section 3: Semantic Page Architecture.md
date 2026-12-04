@@ -454,9 +454,9 @@ Expected announcement:
 Try again.
 
 
-## Comparable Sighted Experience
+## Comparable experience across interaction modes
 
-Sighted customers understand structure from:
+Visual presentation may communicate structure through:
 
 - Layout
 - Typography

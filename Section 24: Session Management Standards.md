@@ -380,9 +380,9 @@ Expected announcement:
 Sign in again to continue.
 
 
-## Comparable Sighted Experience
+## Comparable experience across interaction modes
 
-Sighted customers observe:
+Visual presentation may communicate:
 
 - Timeout banners
 - Modal warnings

@@ -417,9 +417,9 @@ Expected announcement:
 Please try again.
 
 
-## Comparable Sighted Experience
+## Comparable experience across interaction modes
 
-Sighted customers observe:
+Visual presentation may communicate:
 
 - Product positions changing
 - Active sort controls

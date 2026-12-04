@@ -81,6 +81,12 @@ Follow a [guest shopping journey](worked-guest-shopping-journey.md) across disco
 
 Use the [Fair Trade outcome-led QA matrix](Fair_Trade_Outcome_Led_QA_Matrix.md) to connect each section’s customer outcomes to technical checks, assistive-technology testing and ethical participant research. Record results against the actual build and journey.
 
+## Shared terminology and principles
+
+Use the [Double FW terminology and principles framework](https://github.com/Double-FW/Terminology-and-Principles) alongside this retail guidance. Its [foundations glossary](https://github.com/Double-FW/Terminology-and-Principles/blob/d5a7dfc1f12858855e5ddd8edd4f89681f76b73b/glossary/foundations.md) distinguishes **comparable experience** from **equivalent experience**: comparable concerns a fair opportunity to achieve outcomes with appropriate quality, control, dignity and effort; equivalent concerns preserving meaningful value across formats or routes. The glossary wording is proposed for owner review; do not present that status as approved policy. An alternative route is not equivalent solely because it reaches the same endpoint.
+
+People can use vision, speech, touch and assistive technologies in different combinations; screen reader use and sight are not mutually exclusive. Describe the information available across modes and verify the experience in the supported host, rather than treating any group as a uniform benchmark. Preserve the meanings and authority of external standards, and distinguish Fair Trade outcomes, test evidence and authorised conformance claims.
+
 ## Using the system
 
 For AI-assisted design, implementation, verification or repository edits, start with [the agent instructions](AGENTS.md).

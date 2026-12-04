@@ -420,9 +420,9 @@ Focus moves to error summary.
 Customer reviews error list and returns to fields.
 
 
-## Comparable Sighted Experience
+## Comparable experience across interaction modes
 
-Sighted customers naturally maintain awareness of:
+Visual presentation may help customers maintain awareness of:
 
 - Current location
 - Current task

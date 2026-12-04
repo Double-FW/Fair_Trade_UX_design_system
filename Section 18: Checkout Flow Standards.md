@@ -489,9 +489,9 @@ Expected announcement:
 Enter a valid postcode, for example M1 1AA.
 
 
-## Comparable Sighted Experience
+## Comparable experience across interaction modes
 
-Sighted customers observe:
+Visual presentation may communicate:
 
 - Progress indicators
 - Step transitions

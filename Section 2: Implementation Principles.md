@@ -94,7 +94,7 @@ Announcements
 Labels
 Relationships
 State changes
-These principles ensure equivalent information is available regardless of how customers access the service.
+These principles help make equivalent information available across supported ways of accessing the service. Verify the outcome in the host and record any gaps.
 
 
 ## Customer Goal
@@ -342,9 +342,9 @@ Expected announcement:
 Try again.
 
 
-## Comparable Sighted Experience
+## Comparable experience across interaction modes
 
-Sighted customers observe:
+Visual presentation may communicate:
 
 - Results changing
 - Basket totals changing

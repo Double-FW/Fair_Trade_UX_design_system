@@ -503,9 +503,9 @@ Expected announcement:
 Try again or clear filters.
 
 
-## Comparable Sighted Experience
+## Comparable experience across interaction modes
 
-Sighted customers observe:
+Visual presentation may communicate:
 
 - Checked filters
 - Result counts
