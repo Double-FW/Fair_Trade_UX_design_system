@@ -62,6 +62,7 @@ The repository is organised as a numbered implementation guide:
 Additional references:
 
 - [Audio-First Retail Experiences](Designing%20Audio-First%20Retail%20Experiences.md)
+- [Screen reader interaction flows](Screen_Reader_Interaction_Flows.md) — customer actions, decisions, focus, feedback and recovery.
 - [HTML Form Elements used for online shopping](HTML%20Form%20Elements%20used%20for%20online%20shopping.md)
 - [Platform-specific pattern and component tests](Platform_Testing.md)
 
