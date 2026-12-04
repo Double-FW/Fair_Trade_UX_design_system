@@ -1,0 +1,19 @@
+name: Check agent resources
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check-agent-resources:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check resource links and routing
+        run: python3 scripts/check_agent_resources.py
+      - name: Test the checker
+        run: python3 -m unittest discover -s scripts -p 'test_check_agent_resources.py'

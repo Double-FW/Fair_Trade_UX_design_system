@@ -61,6 +61,11 @@ The repository is organised as a numbered implementation guide:
 
 Additional references:
 
+- [Agent integration workflow](Agent_Integration_Workflow.md)
+- [Agent journey routing index](Agent_Journey_Routing_Index.md)
+- [Agent task and handover template](Agent_Task_and_Handover_Template.md)
+- [Example use and maturity](Example_Use_and_Maturity.md)
+- [Agent evaluation cases](agent-evaluation/README.md)
 - [Audio-First Retail Experiences](Designing%20Audio-First%20Retail%20Experiences.md)
 - [Screen reader interaction flows](Screen_Reader_Interaction_Flows.md) — customer actions, decisions, focus, feedback and recovery.
 - [HTML Form Elements used for online shopping](HTML%20Form%20Elements%20used%20for%20online%20shopping.md)
@@ -115,6 +120,10 @@ Use these resources when a Fair Trade section needs a broader method or reusable
 | 20 and 32 | [Accessible Email Design](https://github.com/Double-FW/Accessible-Email-Design) | Design and verify transactional email for receipts, order updates, recovery and customer support. |
 | 30, 31, 33 and 34 | [European Accessibility Act delivery and evidence](https://github.com/Double-FW/European-Accessibility-Act-EAA-Compliance-Approach) | Track applicable obligations, verify the edition of each technical standard and tie decisions to evidence. |
 | 34, 36 and 37 | [Accessibility Programme Runbooks](https://github.com/Double-FW/Accessibility_Programme_Runbooks) | Assign ownership for programme decisions, follow-up and evidence, including work assisted by authorised agents. |
+
+## Checking agent resources
+
+Run `python3 scripts/check_agent_resources.py` to check the maintained agent resource links, fragments, fences and routing IDs. Run `python3 -m unittest discover -s scripts -p 'test_check_agent_resources.py'` to test the checker. Python 3.9 or later is required. The GitHub Actions workflow runs these checks on pull requests and pushes to main. The checks do not verify external links, diagram rendering, example behaviour or accessibility.
 
 ## Contributing
 

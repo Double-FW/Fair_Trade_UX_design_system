@@ -110,6 +110,8 @@ The customer should always understand:
 
 ## Poor Implementation
 
+**Example maturity: poor example.** This deliberately incomplete control illustrates an anti-pattern.
+
 ```html
 <input
     type="checkbox"

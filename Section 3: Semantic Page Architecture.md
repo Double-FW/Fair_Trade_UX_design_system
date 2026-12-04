@@ -152,7 +152,7 @@ Problems:
 
 ### Page shell with a bypass link
 
-This standalone shell illustrates a skip link, a page title and a single main content area. Replace the example destinations in the host.
+**Example maturity: standalone demonstration.** This standalone shell illustrates a skip link, a page title and a single main content area. Replace the example destinations in the host.
 
 ```html
 <!doctype html>

@@ -4,7 +4,7 @@ Use the [platform-specific pattern and component tests](Platform_Testing.md) to 
 
 Use this matrix to plan and record how a retail service performs against the outcomes in all 37 Fair Trade sections. Each row identifies an intended outcome and how to observe it on the actual service or in its assurance records. Record execution and research results for the assessed build and scope.
 
-Fair Trade source baseline `01f776113d15e33cc8c92acdb40348dd1b8bc4ad`. Recheck the relevant section when the source or service changes. Use this matrix with [POUR+S interaction acceptance](POURS-interaction-acceptance.md) and the [worked guest journey](worked-guest-shopping-journey.md).
+Fair Trade source baseline `01f776113d15e33cc8c92acdb40348dd1b8bc4ad` records the revision used to develop this matrix, not an assertion that later guidance is unchanged. When a section, example, flow, requirement or related source changes, review the affected scenario, outcome, FT/FTQA mapping and evidence against the selected revision. Record the comparison, decisions and unresolved differences; do not silently change the baseline or claim a row is current without review. Use this matrix with [POUR+S interaction acceptance](POURS-interaction-acceptance.md) and the [worked guest journey](worked-guest-shopping-journey.md).
 
 ## Start a service assessment
 
