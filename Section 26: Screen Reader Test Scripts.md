@@ -1,5 +1,7 @@
 # Section 26: Screen Reader Test Scripts
 
+Use the [platform-specific pattern and component tests](Platform_Testing.md) alongside these journey scripts. Record separate results for desktop web, iOS web, Android web and each supported native app.
+
 ## Purpose
 
 This section defines the formal testing procedures used to verify that retail experiences support comparable outcomes for screen reader users.

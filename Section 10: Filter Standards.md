@@ -1,5 +1,7 @@
 # Section 10: Filter Standards
 
+For platform-specific checks on these examples, see [web, iOS and Android pattern tests](Platform_Testing.md).
+
 ## Purpose
 
 Filters allow customers to reduce large product catalogues into manageable sets of relevant results.
@@ -138,6 +140,8 @@ Problems:
     <input
         id="in-stock"
         type="checkbox"
+        name="availability"
+        value="in-stock"
     >
 
     <label for="in-stock">
@@ -166,6 +170,8 @@ Availability Filter
     <input
         id="in-stock"
         type="checkbox"
+        name="availability"
+        value="in-stock"
     >
 
     <label for="in-stock">
@@ -175,6 +181,8 @@ Availability Filter
     <input
         id="out-of-stock"
         type="checkbox"
+        name="availability"
+        value="out-of-stock"
     >
 
     <label for="out-of-stock">
@@ -194,6 +202,8 @@ Brand Filter
     <input
         id="coop"
         type="checkbox"
+        name="brand"
+        value="coop"
     >
 
     <label for="coop">
@@ -203,6 +213,8 @@ Brand Filter
     <input
         id="tesco"
         type="checkbox"
+        name="brand"
+        value="tesco"
     >
 
     <label for="tesco">
@@ -222,6 +234,8 @@ Price Filter
     <input
         id="under-five"
         type="checkbox"
+        name="price"
+        value="under-five"
     >
 
     <label for="under-five">

@@ -1,5 +1,7 @@
 # Section 12: Pagination Standards
 
+For platform-specific checks on these examples, see [web, iOS and Android pattern tests](Platform_Testing.md).
+
 ## Purpose
 
 Pagination enables customers to navigate large result sets efficiently.

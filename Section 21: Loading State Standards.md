@@ -1,5 +1,7 @@
 # Section 21: Loading State Standards
 
+For platform-specific checks on these examples, see [web, iOS and Android pattern tests](Platform_Testing.md).
+
 ## Purpose
 
 Loading states communicate that an action has started, is progressing or has completed.

@@ -1,5 +1,7 @@
 # HTML form elements used for online shopping
 
+For platform-specific checks on these examples, see [web, iOS and Android pattern tests](Platform_Testing.md).
+
 This guide is a practical companion to the [Form Architecture Standards](Section%204%3A%20Form%20Architecture%20Standards.md), [Validation Standards](Section%205%3A%20Validation%20Standards.md) and [Payment Standards](Section%2019%3A%20Payment%20Standards.md). Use those sections for the design system's requirements and the wider retail journey. The examples below show common controls and their relationships; the host must supply the routes, validation, integrations and states described with each example.
 
 ## Choose the right element

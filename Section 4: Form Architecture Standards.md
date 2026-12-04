@@ -1,5 +1,7 @@
 # Section 4: Form Architecture Standards
 
+For platform-specific checks on these examples, see [web, iOS and Android pattern tests](Platform_Testing.md).
+
 ## Purpose
 
 Forms are the foundation of most retail customer journeys.

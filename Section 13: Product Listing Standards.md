@@ -1,5 +1,7 @@
 # Section 13: Product Listing Standards
 
+For platform-specific checks on these examples, see [web, iOS and Android pattern tests](Platform_Testing.md).
+
 ## Purpose
 
 Product listings are the primary mechanism by which customers evaluate available products.

@@ -1,5 +1,7 @@
 # Section 1: Introduction
 
+For platform-specific checks on these examples, see [web, iOS and Android pattern tests](Platform_Testing.md).
+
 ## Purpose
 
 This guide provides implementation standards, reference patterns and verification requirements for building audio-first retail experiences that deliver a customer experience comparable to that of a sighted customer.
@@ -238,23 +240,16 @@ Recommended
 <button>
     Add to Basket
 </button>
-<input
-    id="email"
-    type="email"
->
-<select id="delivery-method">
-
-    <option>
-        Standard Delivery
-    </option>
-
+<label for="email">Email address</label>
+<input id="email" name="email" type="email">
+<label for="delivery-method">Delivery method</label>
+<select id="delivery-method" name="delivery-method">
+    <option value="standard">Standard Delivery</option>
 </select>
 <fieldset>
-
-    <legend>
-        Delivery Method
-    </legend>
-
+    <legend>Delivery updates</legend>
+    <input id="delivery-updates" name="delivery-updates" type="checkbox" value="yes">
+    <label for="delivery-updates">Send delivery updates</label>
 </fieldset>
 ```
 Avoid Where Possible

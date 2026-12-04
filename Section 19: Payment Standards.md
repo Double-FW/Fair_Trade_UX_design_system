@@ -1,5 +1,7 @@
 # Section 19: Payment Standards
 
+For platform-specific checks on these examples, see [web, iOS and Android pattern tests](Platform_Testing.md).
+
 ## Purpose
 
 Payment is the most sensitive stage of the retail journey.

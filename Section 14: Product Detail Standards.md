@@ -1,5 +1,7 @@
 # Section 14: Product Detail Standards
 
+For platform-specific checks on these examples, see [web, iOS and Android pattern tests](Platform_Testing.md).
+
 ## Purpose
 
 Product detail pages allow customers to evaluate a product in sufficient detail to make a purchasing decision.
@@ -244,6 +246,7 @@ Size Selector
         type="radio"
         id="size-1l"
         name="size"
+        value="1l"
     >
 
     <label for="size-1l">
@@ -254,6 +257,7 @@ Size Selector
         type="radio"
         id="size-2l"
         name="size"
+        value="2l"
     >
 
     <label for="size-2l">
@@ -282,6 +286,7 @@ Colour Selection Example
         type="radio"
         id="blue"
         name="colour"
+        value="blue"
     >
 
     <label for="blue">

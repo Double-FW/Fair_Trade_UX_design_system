@@ -1,5 +1,7 @@
 # Section 32: Customer Communications and Complaints Standards
 
+For platform-specific checks on these examples, see [web, iOS and Android pattern tests](Platform_Testing.md).
+
 ## Purpose
 
 Accessibility responsibilities do not end when the customer leaves the website or mobile application.

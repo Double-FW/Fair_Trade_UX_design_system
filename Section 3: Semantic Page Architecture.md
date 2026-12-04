@@ -1,5 +1,7 @@
 # Section 3: Semantic Page Architecture
 
+For platform-specific checks on these examples, see [web, iOS and Android pattern tests](Platform_Testing.md).
+
 ## Purpose
 
 Semantic page architecture forms the foundation of every audio-first retail experience.

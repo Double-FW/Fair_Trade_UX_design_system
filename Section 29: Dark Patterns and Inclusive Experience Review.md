@@ -1,5 +1,7 @@
 # Section 29: Dark Patterns and Inclusive Experience Review
 
+For platform-specific checks on these examples, see [web, iOS and Android pattern tests](Platform_Testing.md).
+
 ## Purpose
 
 Accessibility is not solely concerned with whether customers can use a service.

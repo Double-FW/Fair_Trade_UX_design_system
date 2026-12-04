@@ -1,5 +1,7 @@
 # Section 8: Announcement and Live Region Standards
 
+For platform-specific checks on these examples, see [web, iOS and Android pattern tests](Platform_Testing.md).
+
 ## Purpose
 
 Announcements are the primary mechanism by which dynamic changes are communicated to screen reader users.

@@ -1,5 +1,7 @@
 # Section 7: Focus Management Standards
 
+For platform-specific checks on these examples, see [web, iOS and Android pattern tests](Platform_Testing.md).
+
 ## Purpose
 
 Focus management is one of the most critical aspects of an audio-first retail experience.
@@ -472,14 +474,16 @@ Sign-In Failure
 Focus moves:
 
 ```html
-<div
-    id="signin-errors"
-    tabindex="-1"
->
+<div id="signin-errors" tabindex="-1">
+    <h2>There is a problem</h2>
+    <p>Email address or password is incorrect.</p>
+</div>
 ```
-Expected announcement:
+In the host, move focus to the visible summary after a failed submission, without also issuing a duplicate assertive announcement. Keep the original field values and provide a route to correct them.
 
-Email address or password is incorrect.
+Expected feedback includes:
+
+There is a problem. Email address or password is incorrect.
 
 Sign-In Success
 Focus lands on:

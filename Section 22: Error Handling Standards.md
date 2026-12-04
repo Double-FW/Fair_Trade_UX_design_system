@@ -1,5 +1,7 @@
 # Section 22: Error Handling Standards
 
+For platform-specific checks on these examples, see [web, iOS and Android pattern tests](Platform_Testing.md).
+
 ## Purpose
 
 Errors are inevitable within retail experiences.
@@ -167,7 +169,7 @@ There Is A Problem.
 Enter a valid postcode, for example M1 1AA.
 
 Error Summary
-Forms with multiple errors SHOULD provide an error summary.
+Forms with multiple errors SHOULD provide an error summary. This fragment assumes the corresponding form controls have the IDs `postcode` and `email`. Place the visible summary before the form, focus it after submission where appropriate, and link each message to its field. Follow [Validation Standards](Section%205%3A%20Validation%20Standards.md) for field-level messages and recovery.
 
 ```html
 <div
@@ -182,11 +184,11 @@ Forms with multiple errors SHOULD provide an error summary.
     <ul>
 
         <li>
-            Enter a valid postcode
+            <a href="#postcode">Enter a valid postcode</a>
         </li>
 
         <li>
-            Enter a valid email address
+            <a href="#email">Enter a valid email address</a>
         </li>
 
     </ul>
