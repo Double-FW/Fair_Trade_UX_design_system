@@ -152,8 +152,8 @@ Search Results Page
 <input
     id="coop"
     type="checkbox"
-```
 >
+```
 
 ```html
 <label for="coop">
@@ -165,9 +165,8 @@ Search Results Page
 <div
     id="results-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 Customer selects filter.
@@ -177,8 +176,8 @@ Focus remains:
 ```html
 <input
     id="coop"
-```
 >
+```
 Results update through status messaging rather than focus movement.
 
 Validation Summary Focus
@@ -188,14 +187,13 @@ After form submission, focus MAY move to the error summary.
 <div
     id="error-summary"
     tabindex="-1"
-```
 >
 
     <h2>
         There is a problem
     </h2>
 
-```html
+
 </div>
 ```
 JavaScript
@@ -272,8 +270,8 @@ HTML
 <input
     id="in-stock"
     type="checkbox"
-```
 >
+```
 
 ```html
 <label for="in-stock">
@@ -285,9 +283,8 @@ HTML
 <div
     id="results-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript
@@ -319,9 +316,8 @@ HTML
 <div
     id="basket-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript
@@ -479,8 +475,8 @@ Focus moves:
 <div
     id="signin-errors"
     tabindex="-1"
-```
 >
+```
 Expected announcement:
 
 Email address or password is incorrect.

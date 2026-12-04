@@ -239,8 +239,8 @@ Quantity Control
     type="number"
     min="1"
     value="2"
-```
 >
+```
 Expected announcement:
 
 Quantity for Co-op Semi-Skimmed Milk. Spin button. 2.
@@ -285,9 +285,8 @@ HTML
 <div
     id="basket-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript
@@ -318,9 +317,8 @@ HTML
 <div
     id="basket-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript
@@ -361,8 +359,8 @@ HTML
 <input
     id="promotion-code"
     type="text"
-```
 >
+```
 Successful Application
 ```js
 basketStatus.textContent =

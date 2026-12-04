@@ -114,10 +114,9 @@ A custom control with no accessible name.
 ```html
 <div
     role="button"
-```
 >
     +
-```html
+
 </div>
 ```
 Problems:
@@ -132,10 +131,9 @@ Problems:
 ```html
 <button
     type="button"
-```
 >
     Add to Basket
-```html
+
 </button>
 ```
 Benefits:
@@ -159,8 +157,8 @@ Preferred:
 <input
     id="email"
     type="email"
-```
 >
+```
 ```html
 <select id="delivery-method">
 
@@ -185,10 +183,9 @@ Avoid:
 <div
     role="button"
     tabindex="0"
-```
 >
     Place Order
-```html
+
 </div>
 ```
 unless native HTML cannot satisfy the requirement.
@@ -214,10 +211,9 @@ HTML
 ```html
 <button
     id="add-item"
-```
 >
     Add to Basket
-```html
+
 </button>
 ```
 
@@ -225,8 +221,8 @@ HTML
 <div
     id="basket-status"
     role="status"
-```
 ></div>
+```
 JavaScript
 ```js
 const status =
@@ -269,9 +265,8 @@ HTML
 <div
     id="results-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript
@@ -385,10 +380,9 @@ Avoid:
 <div
     role="heading"
     aria-level="1"
-```
 >
     Checkout
-```html
+
 </div>
 ```
 Prefer:
@@ -437,8 +431,8 @@ Preferred:
 <input
     id="email"
     type="email"
-```
 >
+```
 Principle 6: Context Must Survive Dynamic Updates
 Customers should remain oriented when content changes.
 
@@ -525,14 +519,14 @@ Clickable Divs
 ```html
 <div
     role="button"
-```
 >
+```
 Placeholder-as-Label
 ```html
 <input
     placeholder="Email"
-```
 >
+```
 Silent Updates
 Results changing without communication.
 

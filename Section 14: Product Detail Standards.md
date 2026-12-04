@@ -308,8 +308,8 @@ HTML
     type="number"
     min="1"
     value="1"
-```
 >
+```
 Expected announcement:
 
 Quantity. Spin button. 1.
@@ -334,9 +334,8 @@ HTML
 <div
     id="quantity-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript
@@ -535,9 +534,8 @@ HTML
 <div
     id="basket-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript

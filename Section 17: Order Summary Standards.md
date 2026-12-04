@@ -375,9 +375,8 @@ HTML
 <div
     id="summary-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript
@@ -408,9 +407,8 @@ HTML
 <div
     id="summary-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript

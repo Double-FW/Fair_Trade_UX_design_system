@@ -145,9 +145,8 @@ HTML:
 <div
     id="status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript:
@@ -169,9 +168,8 @@ HTML:
 <div
     id="alert"
     role="alert"
-```
 >
-```html
+
 </div>
 ```
 JavaScript:
@@ -190,9 +188,8 @@ HTML:
 ```html
 <div
     aria-live="polite"
-```
 >
-```html
+
 </div>
 ```
 Used when interruptions are not required.
@@ -203,9 +200,8 @@ HTML:
 ```html
 <div
     aria-live="assertive"
-```
 >
-```html
+
 </div>
 ```
 Used only for urgent situations.
@@ -230,9 +226,8 @@ HTML
 <div
     id="basket-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript
@@ -263,9 +258,8 @@ HTML:
 <div
     id="results-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript:
@@ -296,9 +290,8 @@ HTML:
 <div
     id="delivery-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript:
@@ -471,9 +464,8 @@ HTML
 <div
     id="order-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript

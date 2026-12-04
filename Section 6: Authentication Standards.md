@@ -103,15 +103,15 @@ The customer should always understand:
 <input
     type="text"
     placeholder="Username"
-```
 >
+```
 
 ```html
 <input
     type="password"
     placeholder="Password"
-```
 >
+```
 
 ```html
 <button>
@@ -192,8 +192,8 @@ One-Time Code Authentication
     name="verification-code"
     inputmode="numeric"
     autocomplete="one-time-code"
-```
 >
+```
 Expected announcement:
 
 Verification Code. Edit text.
@@ -289,9 +289,8 @@ HTML
 <div
     id="signin-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript
@@ -322,9 +321,8 @@ HTML
 <div
     id="signin-error"
     role="alert"
-```
 >
-```html
+
 </div>
 ```
 JavaScript
@@ -345,9 +343,8 @@ HTML
 <div
     id="session-warning"
     role="alert"
-```
 >
-```html
+
 </div>
 ```
 JavaScript

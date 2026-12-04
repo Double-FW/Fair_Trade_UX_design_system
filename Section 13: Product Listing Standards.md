@@ -243,9 +243,8 @@ HTML
 <div
     id="basket-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript
@@ -276,9 +275,8 @@ HTML
 <div
     id="availability-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript

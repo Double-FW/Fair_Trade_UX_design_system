@@ -102,8 +102,8 @@ The customer should always understand:
 ```html
 <div
     class="spinner"
-```
 ></div>
+```
 Problems:
 
 - Visual only
@@ -117,9 +117,8 @@ Problems:
 <div
     id="loading-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 ```js
@@ -139,9 +138,8 @@ Standard Loading Status
 <div
     id="loading-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 Search Loading
@@ -182,9 +180,8 @@ HTML
 <div
     id="search-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript
@@ -215,9 +212,8 @@ HTML
 <div
     id="loading-status"
     role="status"
-```
 >
-```html
+
 </div>
 ```
 JavaScript
