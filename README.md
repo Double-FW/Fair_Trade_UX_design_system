@@ -1,4 +1,4 @@
-# Fair Trade UX Design System
+# Fair Trade UX design system
 
 The Fair Trade UX design system provides practical foundations for inclusive e-commerce experiences. It brings together implementation standards, semantic HTML patterns, JavaScript examples, testing procedures, acceptance criteria, accessibility mappings, and governance guidance.
 
