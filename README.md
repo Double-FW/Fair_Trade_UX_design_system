@@ -138,3 +138,7 @@ Contributions should improve clarity, testability, and inclusive customer outcom
 ## License
 
 This project is available under the [MIT License](LICENSE).
+
+## Agentic experience guidance
+
+For agent-assisted product discovery, purchase commitments and recovery, use the [LGIR+S Agentic Experience Principles](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles) to consider legibility, governance, interpretation, robustness and satisfactory outcomes. LGIR+S is an editorial draft. Evaluate its relevance and outcomes with people affected by the experience.
