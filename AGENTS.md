@@ -59,3 +59,7 @@ Combine semantic and automated checks with appropriate keyboard, desktop and mob
 - Use **MUST** for mandatory requirements in this design system, **SHOULD** for recommendations and **MAY** for optional behaviour. Preserve the existing level of obligation unless the task explicitly changes it. Keep design-system requirements, adopted host requirements and external obligations traceable to their respective sources.
 - Review the affected mappings and cross-references when behaviour or acceptance criteria change. Preserve relevant applicability and qualifications.
 - Validate Markdown rendering, local link destinations, section names and cross-references. If changing an example, check semantic structure, labels and relevant JavaScript or browser behaviour. Execute interaction or assistive technology checks only where a suitable fixture and tools are available, and report what was verified and what remains pending.
+
+## Agentic experience
+
+For agent-assisted product discovery, purchase commitments and recovery, consult the [LGIR+S specification](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/main/SPECIFICATION.md) and relevant Understanding pages. For agentic shopping journeys, examine spending authority, costs, confirmation, stopping and the experience of people affected by the transaction. Preserve Fair Trade requirements and QA evidence. Treat its candidate criteria as draft guidance and distinguish proposed measures from observed results.
