@@ -110,6 +110,12 @@ Validate implementation with:
 - customer task and recovery scenarios; and
 - the applicable WCAG 2.2, EN 301 549, and legal requirements.
 
+## Connect retail patterns to the whole customer lifecycle
+
+Use Fair Trade to design and verify retail interactions. Use the [Inclusive customer lifecycle framework](https://github.com/Double-FW/Inclusive_customer_lifecycle_mapping_and_flow) alongside it to examine the customer's wider relationship: awareness, choice, delivery, use, support, renewal and exit. Its [shopping guidance](https://github.com/Double-FW/Inclusive_customer_lifecycle_mapping_and_flow/blob/main/Inclusive_Shopping_and_Fair_Trade_Guidance.md) connects customer intentions and emotional experience to Fair Trade patterns. Its [agentic shopping guidance](https://github.com/Double-FW/Inclusive_customer_lifecycle_mapping_and_flow/blob/main/Agentic_Shopping_and_Delegation.md) considers delegated decisions, authority and recovery.
+
+Select the guidance relevant to the actual task and record its revision. The lifecycle resource is complementary guidance; a link does not prove an implementation or customer outcome.
+
 ## Related public Double FW guidance
 
 Use these resources when a Fair Trade section needs a broader method or reusable pattern. Keep the Fair Trade requirements, local decisions and evidence tied to the retail journey being assessed.

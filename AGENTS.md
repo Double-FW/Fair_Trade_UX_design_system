@@ -25,6 +25,12 @@ Record the customer goal, journey step, variant, host and GitHub commit before w
 
 When retrieving excerpts for an agent or MCP server, retain the section number, exact title, source commit and path. Keep each requirement with its applicability, outcomes and acceptance criteria. Keep complete code fences with their state, assumptions and dependencies. Keep examples, test procedures, mappings and actual observations identifiable in the result.
 
+## Connect the whole customer lifecycle
+
+For journeys extending beyond individual retail interactions, consult the [Inclusive customer lifecycle framework](https://github.com/Double-FW/Inclusive_customer_lifecycle_mapping_and_flow) and its [shopping guidance](https://github.com/Double-FW/Inclusive_customer_lifecycle_mapping_and_flow/blob/main/Inclusive_Shopping_and_Fair_Trade_Guidance.md). Use it for awareness, physical or digital handoffs, delivery, use, support, return, renewal and exit, and for functional and emotional outcomes. For delegated actions consult its [agentic shopping guidance](https://github.com/Double-FW/Inclusive_customer_lifecycle_mapping_and_flow/blob/main/Agentic_Shopping_and_Delegation.md) alongside LGIR+S.
+
+Fair Trade remains the source for its own retail implementation requirements and local QA. Select applicable sections and FTQA IDs; record both repository revisions, host scope, evidence, untested needs and ownership. Do not infer that a linked framework establishes implementation, customer outcomes or legal conformance.
+
 ## Agent integration resources
 
 For work in a host product, use the [agent integration workflow](Agent_Integration_Workflow.md), [journey routing index](Agent_Journey_Routing_Index.md) and [task and handover template](Agent_Task_and_Handover_Template.md). Check the host's existing instructions and implementation, follow the numbered source requirements, and retain the Fair Trade and host revisions. Use [example maturity guidance](Example_Use_and_Maturity.md) before reusing code. Use the [agent evaluation cases](agent-evaluation/README.md) to assess agent behaviour; a case is not a result until it is run and reviewed.

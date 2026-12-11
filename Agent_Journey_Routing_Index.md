@@ -28,3 +28,8 @@ The links point to files in the same checkout. Record the Fair Trade commit used
 ## How to extend the route
 
 Always check the [interaction acceptance matrix](POURS-interaction-acceptance.md), [outcome-led QA matrix](Fair_Trade_Outcome_Led_QA_Matrix.md) and [platform testing](Platform_Testing.md) for the full applicable scope. When a task crosses a provider, account, session, payment or after-sales boundary, follow both sides of the handoff. Consider keyboard, touch, speech, desktop and mobile assistive technology as supported. Select the [research and ethics guidance](Section%2035%3A%20Inclusive%20Research%20and%20Customer%20Validation.md) when an outcome depends on customer understanding, confidence or satisfaction.
+
+
+## Customer lifecycle beyond the retail interaction
+
+For awareness, fulfilment, physical and digital handoffs, using a product, returns, renewal and exit, use the [Inclusive customer lifecycle framework](https://github.com/Double-FW/Inclusive_customer_lifecycle_mapping_and_flow) and [shopping guidance](https://github.com/Double-FW/Inclusive_customer_lifecycle_mapping_and_flow/blob/main/Inclusive_Shopping_and_Fair_Trade_Guidance.md) to identify customer intentions, emotional outcomes, responsibilities and evidence. For delegated purchases, add [agentic shopping guidance](https://github.com/Double-FW/Inclusive_customer_lifecycle_mapping_and_flow/blob/main/Agentic_Shopping_and_Delegation.md). These are external companion resources: retain this index's local routes, applicable Fair Trade requirements and QA IDs, and record the revision and limits of each source.
