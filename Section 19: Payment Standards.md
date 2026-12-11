@@ -495,9 +495,9 @@ Expected announcement:
 Choose another payment method or try again.
 
 
-## Comparable Sighted Experience
+## Comparable experience across interaction modes
 
-Sighted customers observe:
+Visual presentation may communicate:
 
 - Processing indicators
 - Success messages

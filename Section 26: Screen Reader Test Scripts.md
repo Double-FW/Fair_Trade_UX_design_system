@@ -125,7 +125,7 @@ Record each test using the fields below. Keep the actual observation separate fr
 | Observation | What happened, status, evidence reference and affected customer outcome |
 | Finding and follow-up | Defect reference where applicable, severity, owner and retest status |
 
-Use **pass**, **fail**, **not run**, **blocked** or **not applicable**. Give a reason for blocked or inapplicable checks. See [the evidence framework](Section%2034%3A%20Evidence%2C%20Audit%20and%20Assurance%20Framework.md) for handling test records.
+Use `pass`, `fail`, `blocked`, `cannot_tell`, `not_tested`, `not_applicable` or `tool_error` as defined in the [QA matrix](Fair_Trade_Outcome_Led_QA_Matrix.md#interpretation-and-traceability). Historical “not run” maps to `not_tested`; “not applicable” maps to `not_applicable`. Record the reason, scope and owner for gaps. See [the evidence framework](Section%2034%3A%20Evidence%2C%20Audit%20and%20Assurance%20Framework.md) for handling test records.
 Evidence MAY include:
 
 - Video recordings
@@ -427,7 +427,7 @@ Was the experience efficient?
 Was confidence maintained?
 
 Would the customer trust the outcome?
-This is the core comparable-experience test.
+These questions guide the tester’s observations and hypotheses for the defined scenario. They do not establish what customers feel or prove a comparable experience for everyone. Assess understanding, effort, confidence, choice and satisfaction through appropriate participant research, record differing accounts and limitations, and keep those findings distinct from expert checks.
 
 Evidence Template
 For each test record:
@@ -440,7 +440,7 @@ Browser
 
 Device
 
-Pass / Fail
+Result status using the QA matrix vocabulary
 
 Findings
 
@@ -457,7 +457,7 @@ Pass if:
 - All critical journeys pass.
 - Independent completion possible.
 - Recovery achievable.
-- Comparable experience achieved.
+- Comparable experience assessed for the stated scope, with appropriate participant evidence and limitations recorded.
 Fail if:
 
 - Task completion blocked.

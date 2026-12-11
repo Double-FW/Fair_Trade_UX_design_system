@@ -477,9 +477,9 @@ Expected announcement:
 Use guest order lookup, view order history if signed in, or contact customer support.
 
 
-## Comparable Sighted Experience
+## Comparable experience across interaction modes
 
-Sighted customers observe:
+Visual presentation may communicate:
 
 - Confirmation page
 - Success messaging

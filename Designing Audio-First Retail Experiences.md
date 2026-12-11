@@ -1290,7 +1290,7 @@ Satisfaction
 Comparative Experience Measures
 Most important:
 
-Can screen reader customers achieve comparable outcomes, with comparable confidence, to sighted customers?
+Can customers using screen readers achieve comparable outcomes and confidence across relevant interaction modes and contexts? Assess confidence with appropriate participant research; do not assume screen reader use and sight are mutually exclusive.
 
 ## Final Deliverable
 The final output of this methodology is a Screen Reader Journey Specification.

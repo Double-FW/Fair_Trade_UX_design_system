@@ -368,9 +368,9 @@ Expected announcement:
 Try searching again.
 
 
-## Comparable Sighted Experience
+## Comparable experience across interaction modes
 
-Sighted customers gain understanding from:
+Visual presentation may communicate information through:
 
 Layout
 Positioning
