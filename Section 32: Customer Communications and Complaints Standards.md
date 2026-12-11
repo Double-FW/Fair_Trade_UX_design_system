@@ -228,6 +228,12 @@ Expected outcome:
 
 Customers understand support availability.
 
+### Email across customer communications
+
+Use [Double FW's email accessibility guidance](https://github.com/Double-FW/Accessible-Email-Design/blob/main/Email_Accessibility.md) for offers and product information, account messages, order and delivery updates, complaints, returns, refunds, cancellations and support. Preserve essential facts, qualifications and actions across accessible HTML and any plain-text version. Make links descriptive and maintain accessible alternatives when a customer cannot use email or an emailed attachment.
+
+Review the final message and actual delivery pipeline in the supported client and assistive-technology combinations. Follow links and verify the linked service journey separately; delivery, opens and clicks do not prove comprehension or resolution. Observe applicable customer communication preferences and distinguish optional marketing from essential service information without claiming a universal legal rule.
+
 Accessible Email Standards
 Emails SHOULD:
 
