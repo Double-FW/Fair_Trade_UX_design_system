@@ -129,7 +129,7 @@ Use these resources when a Fair Trade section needs a broader method or reusable
 | 28 and 35 | [Accessibility Demographics](https://github.com/Double-FW/Accessibility_Demographics) | Plan research coverage around functional access needs and record who and which contexts are under-represented. |
 | 28, 34 and 35 | [Data Ethics and Disability](https://github.com/Double-FW/Data_Ethics_and_Disability) | Plan what evidence can be collected, who can access it and how long it is retained. |
 | 29 | [Deceptive Patterns and Inclusive Experience Evaluation](https://github.com/Double-FW/Deceptive_Patterns_and-Inclusive_Experience_Evaluation) | Review choice, consent, pricing, pressure and barriers to cancellation. |
-| 20 and 32 | [Accessible Email Design](https://github.com/Double-FW/Accessible-Email-Design) | Design and verify transactional email for receipts, order updates, recovery and customer support. |
+| 6, 20 and 32 | [Accessible Email Design](https://github.com/Double-FW/Accessible-Email-Design) | Design and verify account access, one-time codes, password resets, offers, receipts, order updates, recovery and customer support email, including the linked journey. |
 | 30, 31, 33 and 34 | [European Accessibility Act delivery and evidence](https://github.com/Double-FW/European-Accessibility-Act-EAA-Compliance-Approach) | Track applicable obligations, verify the edition of each technical standard and tie decisions to evidence. |
 | 34, 36 and 37 | [Accessibility Programme Runbooks](https://github.com/Double-FW/Accessibility_Programme_Runbooks) | Assign ownership for programme decisions, follow-up and evidence, including work assisted by authorised agents. |
 

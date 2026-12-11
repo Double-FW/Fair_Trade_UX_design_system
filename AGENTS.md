@@ -31,6 +31,10 @@ For journeys extending beyond individual retail interactions, consult the [Inclu
 
 Fair Trade remains the source for its own retail implementation requirements and local QA. Select applicable sections and FTQA IDs; record both repository revisions, host scope, evidence, untested needs and ownership. Do not infer that a linked framework establishes implementation, customer outcomes or legal conformance.
 
+## Route email communications
+
+When a retail journey uses sign-in confirmation, verification, one-time codes, password reset, offers, purchase and order messages, delivery, support, refund or cancellation email, read [Double FW's email accessibility guidance](https://github.com/Double-FW/Accessible-Email-Design/blob/main/Email_Accessibility.md) and its repository instructions for the actual task. Preserve essential information in the final message and any supplied plain-text version. Check the delivered message in supported clients and assistive technology and the linked journey, including expiry and recovery where relevant. Distinguish drafts, queued, sent, delivered and resolved states; never put credentials, codes, recipient records or live payment details in examples. Drafting or reviewing a message does not authorise sending it.
+
 ## Agent integration resources
 
 For work in a host product, use the [agent integration workflow](Agent_Integration_Workflow.md), [journey routing index](Agent_Journey_Routing_Index.md) and [task and handover template](Agent_Task_and_Handover_Template.md). Check the host's existing instructions and implementation, follow the numbered source requirements, and retain the Fair Trade and host revisions. Use [example maturity guidance](Example_Use_and_Maturity.md) before reusing code. Use the [agent evaluation cases](agent-evaluation/README.md) to assess agent behaviour; a case is not a result until it is run and reviewed.

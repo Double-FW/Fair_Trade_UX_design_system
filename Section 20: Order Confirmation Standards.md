@@ -328,6 +328,12 @@ Show an order-confirmation page only after the order is recorded as confirmed. O
 
 When payment is known but order creation is pending, explain both facts and provide status checking and support. Confirm receipt delivery only when its own status is known. See [Payment and order outcomes](Section%2019%3A%20Payment%20Standards.md) and [announcement guidance](Section%208%3A%20Announcement%20and%20Live%20Region%20Standards.md).
 
+### Accessible confirmation and receipt messages
+
+Use [Double FW's email accessibility guidance](https://github.com/Double-FW/Accessible-Email-Design/blob/main/Email_Accessibility.md) for order confirmations, receipts, changes, delivery or collection updates, and any follow-up email. Preserve order identity, material costs, next steps, support and available cancellation or returns information in usable HTML and, where supplied, the plain-text version. Avoid exposing unnecessary personal or payment information.
+
+Validate the actual delivered message in supported email clients and with relevant assistive technology, including the destination, tracking, guest lookup and recovery routes. A confirmation page, queued email, dispatched email, delivered message and completed order are distinct states; report only what the actual evidence establishes.
+
 Confirmation Email Standards
 Distinguish an order being confirmed, an email being queued and a receipt actually being sent. Provide usable order details and recovery routes on the service even when an email is delayed.
 

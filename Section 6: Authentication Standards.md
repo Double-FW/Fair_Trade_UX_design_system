@@ -74,6 +74,12 @@ Authentication MUST NOT rely solely on:
 Apply the requirements and permitted mechanisms of the applicable authentication criterion. See [WCAG 2.2 Accessible Authentication (Minimum)](https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html).
 
 
+### Account access emails and recovery
+
+For sign-in confirmation, verification links or one-time codes, password reset and account recovery messages, use [Double FW's email accessibility guidance](https://github.com/Double-FW/Accessible-Email-Design/blob/main/Email_Accessibility.md) alongside this section. Preserve the purpose, essential instructions, recipient context and a descriptive action in the delivered message. Explain any expiry and offer a usable route to request a replacement or get help. Do not expose passwords or one-time codes in logs or public evidence. Do not require email where the actual service supports an appropriate alternative; document any limitation.
+
+Test the actual delivered HTML and plain-text versions where provided in supported email clients and with relevant assistive technology, then follow the link or code through the real reset, verification or recovery journey in an approved test environment. Check expired, invalid, reused and delayed messages and usable recovery. Template review alone does not establish delivery, accessibility or successful authentication.
+
 ## Rationale
 
 Customers may experience:
