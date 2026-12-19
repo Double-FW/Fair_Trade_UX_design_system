@@ -122,7 +122,7 @@ Use these resources when a Fair Trade section needs a broader method or reusable
 
 | Fair Trade sections | Public guidance | When to use it |
 |---|---|---|
-| 3–8 and 21 | [Inclusive Multimodal UX](https://github.com/Double-FW/Inclusive-Multimodal-UX) | Keep meaning, state and control available across input and output modes. Coordinate speech, visual feedback and status updates. |
+| 3–8 and 21 | [Design Thinking: multimodal design (draft for review)](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/multimodal-design/meaning-input-output-and-continuity.md) | Keep meaning, state and control available across input and output modes. Coordinate speech, visual feedback and status updates. |
 | 4–6 and 17–24 | [Cognitive UX Design](https://github.com/Double-FW/Cognitive-UX-Design) | Reduce memory demands in forms and authentication. Design for review, interruption and recovery. |
 | 7 and 9–20 | [Cosmos UX Design](https://github.com/Double-FW/Cosmos-UX-Design) | Find reusable interaction guidance for focus, disclosure, filters, sorting and other web patterns. Apply the retail journey rules in Fair Trade. |
 | 25–27 and 34 | [QA Accessibility Testing](https://github.com/Double-FW/QA_Accessibility_Testing) | Turn applicable requirements into a verification plan, combining automated, manual and assistive-technology checks with traceable evidence. |
