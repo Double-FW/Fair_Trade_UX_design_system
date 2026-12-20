@@ -1,0 +1,286 @@
+[
+  {
+    "task": "Discover and compare products",
+    "start_with": [
+      {
+        "path": "Section 9: Search Standards.md",
+        "source_id": "FT-S044"
+      },
+      {
+        "path": "Section 10: Filter Standards.md",
+        "source_id": "FT-S008"
+      },
+      {
+        "path": "Section 11: Sort Standards.md",
+        "source_id": "FT-S009"
+      },
+      {
+        "path": "Section 12: Pagination Standards.md",
+        "source_id": "FT-S010"
+      },
+      {
+        "path": "Section 13: Product Listing Standards.md",
+        "source_id": "FT-S011"
+      },
+      {
+        "path": "Section 14: Product Detail Standards.md",
+        "source_id": "FT-S012"
+      }
+    ],
+    "required_context": [
+      "customer goal",
+      "journey step and state",
+      "host platform",
+      "actual evidence"
+    ],
+    "limitations": "Local design-system requirement or recommendation, not statutory duty or proof of outcome.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Basket and checkout",
+    "start_with": [
+      {
+        "path": "Section 15: Basket Standards.md",
+        "source_id": "FT-S013"
+      },
+      {
+        "path": "Section 16: Delivery Selection Standards.md",
+        "source_id": "FT-S014"
+      },
+      {
+        "path": "Section 17: Order Summary Standards.md",
+        "source_id": "FT-S015"
+      },
+      {
+        "path": "Section 18: Checkout Flow Standards.md",
+        "source_id": "FT-S016"
+      },
+      {
+        "path": "Section 19: Payment Standards.md",
+        "source_id": "FT-S017"
+      },
+      {
+        "path": "Section 20: Order Confirmation Standards.md",
+        "source_id": "FT-S019"
+      }
+    ],
+    "required_context": [
+      "customer goal",
+      "journey step and state",
+      "host platform",
+      "actual evidence"
+    ],
+    "limitations": "Local design-system requirement or recommendation, not statutory duty or proof of outcome.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Forms and account access",
+    "start_with": [
+      {
+        "path": "Section 3: Semantic Page Architecture.md",
+        "source_id": "FT-S038"
+      },
+      {
+        "path": "Section 4: Form Architecture Standards.md",
+        "source_id": "FT-S039"
+      },
+      {
+        "path": "Section 5: Validation Standards.md",
+        "source_id": "FT-S040"
+      },
+      {
+        "path": "Section 6: Authentication Standards.md",
+        "source_id": "FT-S041"
+      },
+      {
+        "path": "Section 7: Focus Management Standards.md",
+        "source_id": "FT-S042"
+      },
+      {
+        "path": "Section 8: Announcement and Live Region Standards.md",
+        "source_id": "FT-S043"
+      }
+    ],
+    "required_context": [
+      "customer goal",
+      "journey step and state",
+      "host platform",
+      "actual evidence"
+    ],
+    "limitations": "Local design-system requirement or recommendation, not statutory duty or proof of outcome.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Recovery and session continuity",
+    "start_with": [
+      {
+        "path": "Section 21: Loading State Standards.md",
+        "source_id": "FT-S020"
+      },
+      {
+        "path": "Section 22: Error Handling Standards.md",
+        "source_id": "FT-S021"
+      },
+      {
+        "path": "Section 23: Retry Standards.md",
+        "source_id": "FT-S022"
+      },
+      {
+        "path": "Section 24: Session Management Standards.md",
+        "source_id": "FT-S023"
+      }
+    ],
+    "required_context": [
+      "customer goal",
+      "journey step and state",
+      "host platform",
+      "actual evidence"
+    ],
+    "limitations": "Local design-system requirement or recommendation, not statutory duty or proof of outcome.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "QA and acceptance",
+    "start_with": [
+      {
+        "path": "Section 26: Screen Reader Test Scripts.md",
+        "source_id": "FT-S025"
+      },
+      {
+        "path": "Section 27: Accessibility Acceptance Criteria.md",
+        "source_id": "FT-S026"
+      },
+      {
+        "path": "Section 28: Research and Optimisation Requirements.md",
+        "source_id": "FT-S027"
+      },
+      {
+        "path": "Section 35: Inclusive Research and Customer Validation.md",
+        "source_id": "FT-S035"
+      }
+    ],
+    "required_context": [
+      "customer goal",
+      "journey step and state",
+      "host platform",
+      "actual evidence"
+    ],
+    "limitations": "Local design-system requirement or recommendation, not statutory duty or proof of outcome.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Mapping and assurance",
+    "start_with": [
+      {
+        "path": "Section 25: WCAG 2.2 Mapping.md",
+        "source_id": "FT-S024"
+      },
+      {
+        "path": "Section 30: EN 301 549 Mapping.md",
+        "source_id": "FT-S030"
+      },
+      {
+        "path": "Section 31: European Accessibility Act Annex I Mapping.md",
+        "source_id": "FT-S031"
+      },
+      {
+        "path": "Section 33: Accessibility Statements and Conformance Claims.md",
+        "source_id": "FT-S033"
+      },
+      {
+        "path": "Section 34: Evidence, Audit and Assurance Framework.md",
+        "source_id": "FT-S034"
+      }
+    ],
+    "required_context": [
+      "customer goal",
+      "journey step and state",
+      "host platform",
+      "actual evidence"
+    ],
+    "limitations": "Local design-system requirement or recommendation, not statutory duty or proof of outcome.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Communications and suppliers",
+    "start_with": [
+      {
+        "path": "Section 32: Customer Communications and Complaints Standards.md",
+        "source_id": "FT-S032"
+      },
+      {
+        "path": "Section 36: Third-Party Supplier Governance.md",
+        "source_id": "FT-S036"
+      },
+      {
+        "path": "Section 37: Accessibility Governance Operating Model.md",
+        "source_id": "FT-S037"
+      }
+    ],
+    "required_context": [
+      "customer goal",
+      "journey step and state",
+      "host platform",
+      "actual evidence"
+    ],
+    "limitations": "Local design-system requirement or recommendation, not statutory duty or proof of outcome.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Fair choice and customer outcomes",
+    "start_with": [
+      {
+        "path": "Section 1: Introduction.md",
+        "source_id": "FT-S018"
+      },
+      {
+        "path": "Section 2: Implementation Principles.md",
+        "source_id": "FT-S029"
+      },
+      {
+        "path": "Section 29: Dark Patterns and Inclusive Experience Review.md",
+        "source_id": "FT-S028"
+      },
+      {
+        "path": "Section 35: Inclusive Research and Customer Validation.md",
+        "source_id": "FT-S035"
+      }
+    ],
+    "required_context": [
+      "customer goal",
+      "journey step and state",
+      "host platform",
+      "actual evidence"
+    ],
+    "limitations": "Local design-system requirement or recommendation, not statutory duty or proof of outcome.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Interaction modes and outcome evidence",
+    "start_with": [
+      {
+        "path": "Screen_Reader_Interaction_Flows.md",
+        "source_id": "FT-S007"
+      },
+      {
+        "path": "Fair_Trade_Outcome_Led_QA_Matrix.md",
+        "source_id": "FT-S003"
+      },
+      {
+        "path": "POURS-interaction-acceptance.md",
+        "source_id": "FT-S005"
+      },
+      {
+        "path": "Platform_Testing.md",
+        "source_id": "FT-S006"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "supported platforms",
+      "research evidence"
+    ],
+    "limitations": "Test procedures and illustrative announcements are not observations.",
+    "unresolved_paths": []
+  }
+]

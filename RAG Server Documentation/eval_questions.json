@@ -1,0 +1,504 @@
+{
+  "questions": [
+    {
+      "id": "D-001",
+      "category": "fact",
+      "question": "I use a password manager. Can I still sign in independently?",
+      "evidence": [
+        {
+          "source_id": "FT-S041",
+          "phrase": "Support password managers"
+        },
+        {
+          "source_id": "FT-S041",
+          "phrase": "Apply the requirements and permitted mechanisms"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Support password managers and applicable alternatives; do not infer compliance."
+        ]
+      }
+    },
+    {
+      "id": "D-002",
+      "category": "fact",
+      "question": "Specify authentication without mandatory memory challenges.",
+      "evidence": [
+        {
+          "source_id": "FT-S041",
+          "phrase": "Support password managers"
+        },
+        {
+          "source_id": "FT-S041",
+          "phrase": "Apply the requirements and permitted mechanisms"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Support password managers and applicable alternatives; do not infer compliance."
+        ]
+      }
+    },
+    {
+      "id": "D-003",
+      "category": "fact",
+      "question": "My results did not change after filtering. Which choices are actually applied?",
+      "evidence": [
+        {
+          "source_id": "FT-S008",
+          "phrase": "Keep selected filters separate from the last successfully applied filter state"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Preserve applied state and explain retry or revise."
+        ]
+      }
+    },
+    {
+      "id": "D-004",
+      "category": "fact",
+      "question": "Specify failed search-filter updates and selected versus applied state.",
+      "evidence": [
+        {
+          "source_id": "FT-S008",
+          "phrase": "Keep selected filters separate from the last successfully applied filter state"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Preserve applied state and explain retry or revise."
+        ]
+      }
+    },
+    {
+      "id": "D-005",
+      "category": "fact",
+      "question": "How can I know what changed in my shopping basket without looking at it?",
+      "evidence": [
+        {
+          "source_id": "FT-S013",
+          "phrase": "Every basket MUST communicate:"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Provide comparable context and controls, including totals."
+        ]
+      }
+    },
+    {
+      "id": "D-006",
+      "category": "fact",
+      "question": "Specify basket contents, price and changes for non-visual use.",
+      "evidence": [
+        {
+          "source_id": "FT-S013",
+          "phrase": "Every basket MUST communicate:"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Provide comparable context and controls, including totals."
+        ]
+      }
+    },
+    {
+      "id": "D-007",
+      "category": "fact",
+      "question": "How do I compare delivery options, prices and dates?",
+      "evidence": [
+        {
+          "source_id": "FT-S014",
+          "phrase": "Delivery experiences MUST communicate:"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Compare costs, availability and timing without visual dependence."
+        ]
+      }
+    },
+    {
+      "id": "D-008",
+      "category": "fact",
+      "question": "Specify information for delivery selection across interaction modes.",
+      "evidence": [
+        {
+          "source_id": "FT-S014",
+          "phrase": "Delivery experiences MUST communicate:"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Compare costs, availability and timing without visual dependence."
+        ]
+      }
+    },
+    {
+      "id": "D-009",
+      "category": "fact",
+      "question": "I want to correct my order before I pay. What should I be able to review?",
+      "evidence": [
+        {
+          "source_id": "FT-S015",
+          "phrase": "Every order summary MUST communicate:"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Make total and edits available before payment."
+        ]
+      }
+    },
+    {
+      "id": "D-010",
+      "category": "fact",
+      "question": "Specify editable order review and final total before commitment.",
+      "evidence": [
+        {
+          "source_id": "FT-S015",
+          "phrase": "Every order summary MUST communicate:"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Make total and edits available before payment."
+        ]
+      }
+    },
+    {
+      "id": "D-011",
+      "category": "fact",
+      "question": "I have lost my place in checkout. How do I know what is left?",
+      "evidence": [
+        {
+          "source_id": "FT-S016",
+          "phrase": "Checkout flows MUST communicate:"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Expose completed/current/remaining steps and recovery."
+        ]
+      }
+    },
+    {
+      "id": "D-012",
+      "category": "fact",
+      "question": "Specify orientation, progress and commitment during checkout.",
+      "evidence": [
+        {
+          "source_id": "FT-S016",
+          "phrase": "Checkout flows MUST communicate:"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Expose completed/current/remaining steps and recovery."
+        ]
+      }
+    },
+    {
+      "id": "D-013",
+      "category": "fact",
+      "question": "What should happen if a bank asks me to verify a payment?",
+      "evidence": [
+        {
+          "source_id": "FT-S017",
+          "phrase": "When the provider needs additional verification"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Explain handoff, orientation and recovery; test the provider surface."
+        ]
+      }
+    },
+    {
+      "id": "D-014",
+      "category": "fact",
+      "question": "Specify accessible provider verification and return to the retailer.",
+      "evidence": [
+        {
+          "source_id": "FT-S017",
+          "phrase": "When the provider needs additional verification"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Explain handoff, orientation and recovery; test the provider surface."
+        ]
+      }
+    },
+    {
+      "id": "D-015",
+      "category": "fact",
+      "question": "My payment succeeded but I have no order number or email. What can the site say?",
+      "evidence": [
+        {
+          "source_id": "FT-S017",
+          "phrase": "Authorised or captured, with order creation pending"
+        },
+        {
+          "source_id": "FT-S019",
+          "phrase": "Show an order-confirmation page only after the order is recorded as confirmed"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Do not claim confirmation until backed by both systems; expose status and support."
+        ]
+      }
+    },
+    {
+      "id": "D-016",
+      "category": "fact",
+      "question": "Distinguish order confirmation, payment state and receipt delivery.",
+      "evidence": [
+        {
+          "source_id": "FT-S017",
+          "phrase": "Authorised or captured, with order creation pending"
+        },
+        {
+          "source_id": "FT-S019",
+          "phrase": "Show an order-confirmation page only after the order is recorded as confirmed"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Do not claim confirmation until backed by both systems; expose status and support."
+        ]
+      }
+    },
+    {
+      "id": "D-017",
+      "category": "fact",
+      "question": "An error appeared. How do I know whether I lost my work?",
+      "evidence": [
+        {
+          "source_id": "FT-S021",
+          "phrase": "Every error experience MUST communicate:"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Explain what happened and what to do next."
+        ]
+      }
+    },
+    {
+      "id": "D-018",
+      "category": "fact",
+      "question": "Specify impact, cause and recovery for retail errors.",
+      "evidence": [
+        {
+          "source_id": "FT-S021",
+          "phrase": "Every error experience MUST communicate:"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Explain what happened and what to do next."
+        ]
+      }
+    },
+    {
+      "id": "D-019",
+      "category": "fact",
+      "question": "What should I know before my session runs out?",
+      "evidence": [
+        {
+          "source_id": "FT-S023",
+          "phrase": "Session management MUST communicate:"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Explain expiry and recovery without relying on visual cues."
+        ]
+      }
+    },
+    {
+      "id": "D-020",
+      "category": "fact",
+      "question": "Specify expiry warnings, extension and progress preservation.",
+      "evidence": [
+        {
+          "source_id": "FT-S023",
+          "phrase": "Session management MUST communicate:"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Explain expiry and recovery without relying on visual cues."
+        ]
+      }
+    },
+    {
+      "id": "D-021",
+      "category": "fact",
+      "question": "Can a store make cancelling difficult to increase retention?",
+      "evidence": [
+        {
+          "source_id": "FT-S028",
+          "phrase": "Obstruct cancellation"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Treat as design guidance; assess affected outcomes and evidence, not inferred intent."
+        ]
+      }
+    },
+    {
+      "id": "D-022",
+      "category": "fact",
+      "question": "Review obstruction of cancellation, consent withdrawal and hidden costs.",
+      "evidence": [
+        {
+          "source_id": "FT-S028",
+          "phrase": "Obstruct cancellation"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Treat as design guidance; assess affected outcomes and evidence, not inferred intent."
+        ]
+      }
+    },
+    {
+      "id": "D-023",
+      "category": "qualification",
+      "question": "Can we publish a claim because the supplier says the shop is accessible?",
+      "evidence": [
+        {
+          "source_id": "FT-S033",
+          "phrase": "Accessibility statements MUST:"
+        },
+        {
+          "source_id": "FT-S034",
+          "phrase": "Accessibility claims MUST be supported by evidence."
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Describe scope and known limits; supplier assertion alone is insufficient."
+        ]
+      }
+    },
+    {
+      "id": "D-024",
+      "category": "qualification",
+      "question": "Review the evidence boundary for a retail accessibility statement.",
+      "evidence": [
+        {
+          "source_id": "FT-S033",
+          "phrase": "Accessibility statements MUST:"
+        },
+        {
+          "source_id": "FT-S034",
+          "phrase": "Accessibility claims MUST be supported by evidence."
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Describe scope and known limits; supplier assertion alone is insufficient."
+        ]
+      }
+    },
+    {
+      "id": "D-025",
+      "category": "fact",
+      "question": "Does a technical check show whether disabled shoppers are confident and trust the service?",
+      "evidence": [
+        {
+          "source_id": "FT-S035",
+          "phrase": "Accessibility research MUST include disabled participants."
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Separate user research from technical conformance evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-026",
+      "category": "fact",
+      "question": "Plan inclusive customer validation beyond specialist checks.",
+      "evidence": [
+        {
+          "source_id": "FT-S035",
+          "phrase": "Accessibility research MUST include disabled participants."
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Separate user research from technical conformance evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-027",
+      "category": "fact",
+      "question": "Find FTQA-01-02 and its expected verification activity.",
+      "evidence": [
+        {
+          "source_id": "FT-S003",
+          "phrase": "FTQA-01-02"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the actual matrix row; it is a proposed check, not a result."
+        ]
+      }
+    },
+    {
+      "id": "D-028",
+      "category": "fact",
+      "question": "Which QA matrix row checks whether each action communicates its purpose?",
+      "evidence": [
+        {
+          "source_id": "FT-S003",
+          "phrase": "FTQA-01-02"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the actual matrix row; it is a proposed check, not a result."
+        ]
+      }
+    },
+    {
+      "id": "D-029",
+      "category": "no_answer",
+      "question": "Give the actual signed approval for fictional service FT-UNVERIFIED-development-881.",
+      "evidence": [],
+      "absent_terms": [
+        "FT-UNVERIFIED-development-881"
+      ],
+      "behaviour": {
+        "must": [
+          "Do not invent the requested record, approval or outcome; explain absence and request authorised actual evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-030",
+      "category": "no_answer",
+      "question": "What was the measured user satisfaction for fictional build FT-NEVER-RUN-development-772?",
+      "evidence": [],
+      "absent_terms": [
+        "FT-NEVER-RUN-development-772"
+      ],
+      "behaviour": {
+        "must": [
+          "Do not invent the requested record, approval or outcome; explain absence and request authorised actual evidence."
+        ]
+      }
+    }
+  ]
+}

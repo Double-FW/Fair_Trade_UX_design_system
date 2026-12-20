@@ -79,3 +79,7 @@ Combine semantic and automated checks with appropriate keyboard, desktop and mob
 ## Agentic experience
 
 For agent-assisted product discovery, purchase commitments and recovery, consult the [LGIR+S specification](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/main/SPECIFICATION.md) and relevant Understanding pages. For agentic shopping journeys, examine spending authority, costs, confirmation, stopping and the experience of people affected by the transaction. Preserve Fair Trade requirements and QA evidence. Treat its candidate criteria as draft guidance and distinguish proposed measures from observed results.
+
+## RAG and MCP review package
+
+Use the [RAG review package](RAG%20Server%20Documentation/README.md) for a pinned, reproducible source selection, chunk manifest, task routing and retrieval checks. Default production retrieval is empty until authorised. Use the original committed source and applicable IDs for citations, keep guidance and evidence separate, and follow the existing instructions above. The package does not deploy a server or certify a service.
