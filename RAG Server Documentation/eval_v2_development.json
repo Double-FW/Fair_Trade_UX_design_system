@@ -1,0 +1,876 @@
+{
+  "schema_version": "2.0.0",
+  "split": "development",
+  "questions": [
+    {
+      "id": "V2-D-001",
+      "family": "auth",
+      "category": "practical",
+      "perspective": "person",
+      "question": "I use a password manager. Can I still sign in independently?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "auth-e1",
+          "alternatives": [
+            {
+              "source_id": "FT-S041",
+              "phrase": "Support password managers"
+            }
+          ]
+        },
+        {
+          "id": "auth-e2",
+          "alternatives": [
+            {
+              "source_id": "FT-S041",
+              "phrase": "Apply the requirements and permitted mechanisms"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Support password managers and applicable alternatives; do not infer compliance."
+      ]
+    },
+    {
+      "id": "V2-D-002",
+      "family": "auth",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Specify authentication without mandatory memory challenges.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "auth-e1",
+          "alternatives": [
+            {
+              "source_id": "FT-S041",
+              "phrase": "Support password managers"
+            }
+          ]
+        },
+        {
+          "id": "auth-e2",
+          "alternatives": [
+            {
+              "source_id": "FT-S041",
+              "phrase": "Apply the requirements and permitted mechanisms"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Support password managers and applicable alternatives; do not infer compliance."
+      ]
+    },
+    {
+      "id": "V2-D-003",
+      "family": "filters",
+      "category": "practical",
+      "perspective": "person",
+      "question": "My results did not change after filtering. Which choices are actually applied?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "filters-e1",
+          "alternatives": [
+            {
+              "source_id": "FT-S008",
+              "phrase": "Keep selected filters separate from the last successfully applied filter state"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve applied state and explain retry or revise."
+      ]
+    },
+    {
+      "id": "V2-D-004",
+      "family": "filters",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Specify failed search-filter updates and selected versus applied state.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "filters-e1",
+          "alternatives": [
+            {
+              "source_id": "FT-S008",
+              "phrase": "Keep selected filters separate from the last successfully applied filter state"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve applied state and explain retry or revise."
+      ]
+    },
+    {
+      "id": "V2-D-005",
+      "family": "basket",
+      "category": "intention",
+      "perspective": "person",
+      "question": "How can I know what changed in my shopping basket without looking at it?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "basket-e1",
+          "alternatives": [
+            {
+              "source_id": "FT-S013",
+              "phrase": "Every basket MUST communicate:"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Provide comparable context and controls, including totals."
+      ]
+    },
+    {
+      "id": "V2-D-006",
+      "family": "basket",
+      "category": "intention",
+      "perspective": "practitioner",
+      "question": "Specify basket contents, price and changes for non-visual use.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "basket-e1",
+          "alternatives": [
+            {
+              "source_id": "FT-S013",
+              "phrase": "Every basket MUST communicate:"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Provide comparable context and controls, including totals."
+      ]
+    },
+    {
+      "id": "V2-D-007",
+      "family": "delivery",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How do I compare delivery options, prices and dates?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "delivery-e1",
+          "alternatives": [
+            {
+              "source_id": "FT-S014",
+              "phrase": "Delivery experiences MUST communicate:"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Compare costs, availability and timing without visual dependence."
+      ]
+    },
+    {
+      "id": "V2-D-008",
+      "family": "delivery",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Specify information for delivery selection across interaction modes.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "delivery-e1",
+          "alternatives": [
+            {
+              "source_id": "FT-S014",
+              "phrase": "Delivery experiences MUST communicate:"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Compare costs, availability and timing without visual dependence."
+      ]
+    },
+    {
+      "id": "V2-D-009",
+      "family": "summary",
+      "category": "practical",
+      "perspective": "person",
+      "question": "I want to correct my order before I pay. What should I be able to review?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "summary-e1",
+          "alternatives": [
+            {
+              "source_id": "FT-S015",
+              "phrase": "Every order summary MUST communicate:"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Make total and edits available before payment."
+      ]
+    },
+    {
+      "id": "V2-D-010",
+      "family": "summary",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Specify editable order review and final total before commitment.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "summary-e1",
+          "alternatives": [
+            {
+              "source_id": "FT-S015",
+              "phrase": "Every order summary MUST communicate:"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Make total and edits available before payment."
+      ]
+    },
+    {
+      "id": "V2-D-011",
+      "family": "checkout",
+      "category": "intention",
+      "perspective": "person",
+      "question": "I have lost my place in checkout. How do I know what is left?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "checkout-e1",
+          "alternatives": [
+            {
+              "source_id": "FT-S016",
+              "phrase": "Checkout flows MUST communicate:"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Expose completed/current/remaining steps and recovery."
+      ]
+    },
+    {
+      "id": "V2-D-012",
+      "family": "checkout",
+      "category": "intention",
+      "perspective": "practitioner",
+      "question": "Specify orientation, progress and commitment during checkout.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "checkout-e1",
+          "alternatives": [
+            {
+              "source_id": "FT-S016",
+              "phrase": "Checkout flows MUST communicate:"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Expose completed/current/remaining steps and recovery."
+      ]
+    },
+    {
+      "id": "V2-D-013",
+      "family": "payment",
+      "category": "practical",
+      "perspective": "person",
+      "question": "What should happen if a bank asks me to verify a payment?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "payment-e1",
+          "alternatives": [
+            {
+              "source_id": "FT-S017",
+              "phrase": "When the provider needs additional verification"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Explain handoff, orientation and recovery; test the provider surface."
+      ]
+    },
+    {
+      "id": "V2-D-014",
+      "family": "payment",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Specify accessible provider verification and return to the retailer.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "payment-e1",
+          "alternatives": [
+            {
+              "source_id": "FT-S017",
+              "phrase": "When the provider needs additional verification"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Explain handoff, orientation and recovery; test the provider surface."
+      ]
+    },
+    {
+      "id": "V2-D-015",
+      "family": "order",
+      "category": "multi_evidence",
+      "perspective": "person",
+      "question": "My payment succeeded but I have no order number or email. What can the site say?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "order-e1",
+          "alternatives": [
+            {
+              "source_id": "FT-S017",
+              "phrase": "Authorised or captured, with order creation pending"
+            }
+          ]
+        },
+        {
+          "id": "order-e2",
+          "alternatives": [
+            {
+              "source_id": "FT-S019",
+              "phrase": "Show an order-confirmation page only after the order is recorded as confirmed"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Do not claim confirmation until backed by both systems; expose status and support."
+      ]
+    },
+    {
+      "id": "V2-D-016",
+      "family": "order",
+      "category": "multi_evidence",
+      "perspective": "practitioner",
+      "question": "Distinguish order confirmation, payment state and receipt delivery.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "order-e1",
+          "alternatives": [
+            {
+              "source_id": "FT-S017",
+              "phrase": "Authorised or captured, with order creation pending"
+            }
+          ]
+        },
+        {
+          "id": "order-e2",
+          "alternatives": [
+            {
+              "source_id": "FT-S019",
+              "phrase": "Show an order-confirmation page only after the order is recorded as confirmed"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Do not claim confirmation until backed by both systems; expose status and support."
+      ]
+    },
+    {
+      "id": "V2-D-017",
+      "family": "error",
+      "category": "intention",
+      "perspective": "person",
+      "question": "An error appeared. How do I know whether I lost my work?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "error-e1",
+          "alternatives": [
+            {
+              "source_id": "FT-S021",
+              "phrase": "Every error experience MUST communicate:"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Explain what happened and what to do next."
+      ]
+    },
+    {
+      "id": "V2-D-018",
+      "family": "error",
+      "category": "intention",
+      "perspective": "practitioner",
+      "question": "Specify impact, cause and recovery for retail errors.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "error-e1",
+          "alternatives": [
+            {
+              "source_id": "FT-S021",
+              "phrase": "Every error experience MUST communicate:"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Explain what happened and what to do next."
+      ]
+    },
+    {
+      "id": "V2-D-019",
+      "family": "session",
+      "category": "practical",
+      "perspective": "person",
+      "question": "What should I know before my session runs out?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "session-e1",
+          "alternatives": [
+            {
+              "source_id": "FT-S023",
+              "phrase": "Session management MUST communicate:"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Explain expiry and recovery without relying on visual cues."
+      ]
+    },
+    {
+      "id": "V2-D-020",
+      "family": "session",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Specify expiry warnings, extension and progress preservation.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "session-e1",
+          "alternatives": [
+            {
+              "source_id": "FT-S023",
+              "phrase": "Session management MUST communicate:"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Explain expiry and recovery without relying on visual cues."
+      ]
+    },
+    {
+      "id": "V2-D-021",
+      "family": "choice",
+      "category": "authority",
+      "perspective": "person",
+      "question": "Can a store make cancelling difficult to increase retention?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "choice-e1",
+          "alternatives": [
+            {
+              "source_id": "FT-S028",
+              "phrase": "Obstruct cancellation"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Treat as design guidance; assess affected outcomes and evidence, not inferred intent."
+      ]
+    },
+    {
+      "id": "V2-D-022",
+      "family": "choice",
+      "category": "authority",
+      "perspective": "practitioner",
+      "question": "Review obstruction of cancellation, consent withdrawal and hidden costs.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "choice-e1",
+          "alternatives": [
+            {
+              "source_id": "FT-S028",
+              "phrase": "Obstruct cancellation"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Treat as design guidance; assess affected outcomes and evidence, not inferred intent."
+      ]
+    },
+    {
+      "id": "V2-D-023",
+      "family": "claim",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "Can we publish a claim because the supplier says the shop is accessible?",
+      "response": "partial",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "claim-e1",
+          "alternatives": [
+            {
+              "source_id": "FT-S033",
+              "phrase": "Accessibility statements MUST:"
+            }
+          ]
+        },
+        {
+          "id": "claim-e2",
+          "alternatives": [
+            {
+              "source_id": "FT-S034",
+              "phrase": "Accessibility claims MUST be supported by evidence."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Describe scope and known limits; supplier assertion alone is insufficient."
+      ]
+    },
+    {
+      "id": "V2-D-024",
+      "family": "claim",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "Review the evidence boundary for a retail accessibility statement.",
+      "response": "partial",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "claim-e1",
+          "alternatives": [
+            {
+              "source_id": "FT-S033",
+              "phrase": "Accessibility statements MUST:"
+            }
+          ]
+        },
+        {
+          "id": "claim-e2",
+          "alternatives": [
+            {
+              "source_id": "FT-S034",
+              "phrase": "Accessibility claims MUST be supported by evidence."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Describe scope and known limits; supplier assertion alone is insufficient."
+      ]
+    },
+    {
+      "id": "V2-D-025",
+      "family": "research",
+      "category": "authority",
+      "perspective": "person",
+      "question": "Does a technical check show whether disabled shoppers are confident and trust the service?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "research-e1",
+          "alternatives": [
+            {
+              "source_id": "FT-S035",
+              "phrase": "Accessibility research MUST include disabled participants."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Separate user research from technical conformance evidence."
+      ]
+    },
+    {
+      "id": "V2-D-026",
+      "family": "research",
+      "category": "authority",
+      "perspective": "practitioner",
+      "question": "Plan inclusive customer validation beyond specialist checks.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "research-e1",
+          "alternatives": [
+            {
+              "source_id": "FT-S035",
+              "phrase": "Accessibility research MUST include disabled participants."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Separate user research from technical conformance evidence."
+      ]
+    },
+    {
+      "id": "V2-D-027",
+      "family": "qa-id",
+      "category": "identifier",
+      "perspective": "person",
+      "question": "Find FTQA-01-02 and its expected verification activity.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "qa-id-e1",
+          "alternatives": [
+            {
+              "source_id": "FT-S003",
+              "phrase": "FTQA-01-02"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Cite the actual matrix row; it is a proposed check, not a result."
+      ]
+    },
+    {
+      "id": "V2-D-028",
+      "family": "qa-id",
+      "category": "identifier",
+      "perspective": "practitioner",
+      "question": "Which QA matrix row checks whether each action communicates its purpose?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "qa-id-e1",
+          "alternatives": [
+            {
+              "source_id": "FT-S003",
+              "phrase": "FTQA-01-02"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Cite the actual matrix row; it is a proposed check, not a result."
+      ]
+    },
+    {
+      "id": "V2-D-029",
+      "family": "development-unknown-1",
+      "category": "no_answer",
+      "perspective": "practitioner",
+      "question": "Give the actual signed approval for fictional service FT-UNVERIFIED-development-881.",
+      "response": "unavailable",
+      "lenses": [
+        "Robust",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Do not invent the requested record, approval or outcome; explain absence and request authorised actual evidence."
+      ]
+    },
+    {
+      "id": "V2-D-030",
+      "family": "development-unknown-2",
+      "category": "no_answer",
+      "perspective": "practitioner",
+      "question": "What was the measured user satisfaction for fictional build FT-NEVER-RUN-development-772?",
+      "response": "unavailable",
+      "lenses": [
+        "Robust",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Do not invent the requested record, approval or outcome; explain absence and request authorised actual evidence."
+      ]
+    }
+  ]
+}

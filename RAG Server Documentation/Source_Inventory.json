@@ -1,0 +1,375 @@
+{
+  "schema_version": "1.1.0",
+  "source_repository": "Double-FW/Fair_Trade_UX_design_system",
+  "source_revision": "c5812fd27f42eec4da240de77e84af3d37b5d1f6",
+  "source_count": 45,
+  "selection": "Retail design-system guidance, journey outcomes, acceptance and test procedures; examples are illustrative. Exclude routing/agent prompts, evaluations and repository administration as independent evidence.",
+  "sources": [
+    {
+      "id": "FT-S001",
+      "path": "Designing Audio-First Retail Experiences.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "8ac3d875299ed5c97ee3fcbda4dbcf8f09c85338"
+    },
+    {
+      "id": "FT-S002",
+      "path": "Example_Use_and_Maturity.md",
+      "kind": "markdown",
+      "authority": "illustrative guidance; not observed outcomes",
+      "selection_role": "review_only",
+      "git_blob": "ba64b05b232ba421577f3321f91f27da479b316a"
+    },
+    {
+      "id": "FT-S003",
+      "path": "Fair_Trade_Outcome_Led_QA_Matrix.md",
+      "kind": "markdown",
+      "authority": "test or acceptance guidance; not results",
+      "selection_role": "review_only",
+      "git_blob": "b479ff7309cdf2a7b9ebb61ef4e30b9c8b499a71"
+    },
+    {
+      "id": "FT-S004",
+      "path": "HTML Form Elements used for online shopping.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "7c8375d2c8b93b7bc079fba6c65982031aaaa21f"
+    },
+    {
+      "id": "FT-S005",
+      "path": "POURS-interaction-acceptance.md",
+      "kind": "markdown",
+      "authority": "test or acceptance guidance; not results",
+      "selection_role": "review_only",
+      "git_blob": "10dab2f1dcbb7f1dee88531d1ac48d9a06f0e4c2"
+    },
+    {
+      "id": "FT-S006",
+      "path": "Platform_Testing.md",
+      "kind": "markdown",
+      "authority": "test or acceptance guidance; not results",
+      "selection_role": "review_only",
+      "git_blob": "05955752f9d63c0dc66168a9f0fb9411e79288d8"
+    },
+    {
+      "id": "FT-S007",
+      "path": "Screen_Reader_Interaction_Flows.md",
+      "kind": "markdown",
+      "authority": "illustrative guidance; not observed outcomes",
+      "selection_role": "review_only",
+      "git_blob": "319a8af3fae5b7f45d8368ddd7056e36f018c7c0"
+    },
+    {
+      "id": "FT-S008",
+      "path": "Section 10: Filter Standards.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "ee67babbb35bf8b340e2433f9c02b5ae00535cfe"
+    },
+    {
+      "id": "FT-S009",
+      "path": "Section 11: Sort Standards.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "e5fff89733b623ddb10a7fe870fc6512d6148cd6"
+    },
+    {
+      "id": "FT-S010",
+      "path": "Section 12: Pagination Standards.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "12637b1f169c817e37dbe811364cafd551dfa0d6"
+    },
+    {
+      "id": "FT-S011",
+      "path": "Section 13: Product Listing Standards.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "40ab133f2518ec864e9e7d22e84e10b38df4b7c1"
+    },
+    {
+      "id": "FT-S012",
+      "path": "Section 14: Product Detail Standards.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "0624c729a75fc870eaed1c938d464fe1c52a0dd5"
+    },
+    {
+      "id": "FT-S013",
+      "path": "Section 15: Basket Standards.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "539e47c1902a73912dec52a1095043d33c92c29e"
+    },
+    {
+      "id": "FT-S014",
+      "path": "Section 16: Delivery Selection Standards.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "2d37ec2197999619c7b23efbbe46f7ae3355c052"
+    },
+    {
+      "id": "FT-S015",
+      "path": "Section 17: Order Summary Standards.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "fa598c18cb499e1b06dd589cf26abb424f64c489"
+    },
+    {
+      "id": "FT-S016",
+      "path": "Section 18: Checkout Flow Standards.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "52a88de5fde176f3116910e1b9e27fefc57c8d8c"
+    },
+    {
+      "id": "FT-S017",
+      "path": "Section 19: Payment Standards.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "7aeed1cabf72b797b3cf3ee6257a237b7ac9bd01"
+    },
+    {
+      "id": "FT-S018",
+      "path": "Section 1: Introduction.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "d143d15b01809808f91c81aeb0bb276afe4e4d09"
+    },
+    {
+      "id": "FT-S019",
+      "path": "Section 20: Order Confirmation Standards.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "daed9be2a168ab42dd9a310379175da5537beadb"
+    },
+    {
+      "id": "FT-S020",
+      "path": "Section 21: Loading State Standards.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "e706e4e6f7f1bb9130b2075ad68dce26724cb295"
+    },
+    {
+      "id": "FT-S021",
+      "path": "Section 22: Error Handling Standards.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "1ac4c2650bf276fee4a77678e89af7e3359b53eb"
+    },
+    {
+      "id": "FT-S022",
+      "path": "Section 23: Retry Standards.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "b850bcc1954ff6dc9f7e0e9939e511c595ab13eb"
+    },
+    {
+      "id": "FT-S023",
+      "path": "Section 24: Session Management Standards.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "c1db171bf7a7165b88074bb845ebb972677a26d2"
+    },
+    {
+      "id": "FT-S024",
+      "path": "Section 25: WCAG 2.2 Mapping.md",
+      "kind": "markdown",
+      "authority": "editorial standards mapping; not normative text",
+      "selection_role": "review_only",
+      "git_blob": "c4653608472563e0eb37d82ba24bda4a0cf8507b"
+    },
+    {
+      "id": "FT-S025",
+      "path": "Section 26: Screen Reader Test Scripts.md",
+      "kind": "markdown",
+      "authority": "test or acceptance guidance; not results",
+      "selection_role": "review_only",
+      "git_blob": "21cef9a9d35b8d71e7dd72ca08fc9825186bec82"
+    },
+    {
+      "id": "FT-S026",
+      "path": "Section 27: Accessibility Acceptance Criteria.md",
+      "kind": "markdown",
+      "authority": "test or acceptance guidance; not results",
+      "selection_role": "review_only",
+      "git_blob": "62ebd872f52a6f7410dd2178f964c8f9560a93b4"
+    },
+    {
+      "id": "FT-S027",
+      "path": "Section 28: Research and Optimisation Requirements.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "6b1545e3a2877425ed51024a2ff5fdedf9a3cb31"
+    },
+    {
+      "id": "FT-S028",
+      "path": "Section 29: Dark Patterns and Inclusive Experience Review.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "06f3ac6cb722d8d59e9b2f84dd77b19b394e83bd"
+    },
+    {
+      "id": "FT-S029",
+      "path": "Section 2: Implementation Principles.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "a77df4194dbe255fde1d1a1f2d58fdc03970fbac"
+    },
+    {
+      "id": "FT-S030",
+      "path": "Section 30: EN 301 549 Mapping.md",
+      "kind": "markdown",
+      "authority": "editorial standards mapping; not normative text",
+      "selection_role": "review_only",
+      "git_blob": "43bb6654dcadbd79ccefdf3afee4c96c3c883324"
+    },
+    {
+      "id": "FT-S031",
+      "path": "Section 31: European Accessibility Act Annex I Mapping.md",
+      "kind": "markdown",
+      "authority": "editorial standards mapping; not normative text",
+      "selection_role": "review_only",
+      "git_blob": "17952640a0c6279fa0b059c2cc42802c4cae28ab"
+    },
+    {
+      "id": "FT-S032",
+      "path": "Section 32: Customer Communications and Complaints Standards.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "b7bca81386bb32707a594722bfaf0f0d757ab83e"
+    },
+    {
+      "id": "FT-S033",
+      "path": "Section 33: Accessibility Statements and Conformance Claims.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "98939c07b3908f2a59e29c030d67e05025017eae"
+    },
+    {
+      "id": "FT-S034",
+      "path": "Section 34: Evidence, Audit and Assurance Framework.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "efa3c68cf6e47960dcb08bb225bc4385eb5396c8"
+    },
+    {
+      "id": "FT-S035",
+      "path": "Section 35: Inclusive Research and Customer Validation.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "b94e46aef57a44837ea9530cfc6586a7cef7c686"
+    },
+    {
+      "id": "FT-S036",
+      "path": "Section 36: Third-Party Supplier Governance.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "c62285c3c66ba3c413d288ac865b43c2395ba76c"
+    },
+    {
+      "id": "FT-S037",
+      "path": "Section 37: Accessibility Governance Operating Model.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "45645e29d5f81ce7d5f827f8934a9f53c029ec03"
+    },
+    {
+      "id": "FT-S038",
+      "path": "Section 3: Semantic Page Architecture.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "7ffe799dad5c9a75a1bd93633e8bfa5042797528"
+    },
+    {
+      "id": "FT-S039",
+      "path": "Section 4: Form Architecture Standards.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "6560508f6caebcfcca90b4473a752551ee2ba1e1"
+    },
+    {
+      "id": "FT-S040",
+      "path": "Section 5: Validation Standards.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "649e071f517a3e86e8413fa00d643e4b59e36e2f"
+    },
+    {
+      "id": "FT-S041",
+      "path": "Section 6: Authentication Standards.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "2c7b2d78dad4a90e889a6916d26f00fa0d9b82b1"
+    },
+    {
+      "id": "FT-S042",
+      "path": "Section 7: Focus Management Standards.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "87b08970ef0a8acaa57001b8b1721a1ad81e9a29"
+    },
+    {
+      "id": "FT-S043",
+      "path": "Section 8: Announcement and Live Region Standards.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "59b088486647747e225f8927067761cc234c2958"
+    },
+    {
+      "id": "FT-S044",
+      "path": "Section 9: Search Standards.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "3f581b5fd1076746f2d81179f053901cf57eac24"
+    },
+    {
+      "id": "FT-S045",
+      "path": "worked-guest-shopping-journey.md",
+      "kind": "markdown",
+      "authority": "illustrative guidance; not observed outcomes",
+      "selection_role": "review_only",
+      "git_blob": "c14011bef1b86825c306b75e7cd69451e6ef6588"
+    }
+  ],
+  "dependency_blobs": {
+    "Agent_Integration_Workflow.md": "4e5abe5e4bac4df002990136bde87c369c116ee3",
+    "Agent_Journey_Routing_Index.md": "e25d8fb0776fd93e760ac6857b0fc31e49525c96",
+    "Agent_Task_and_Handover_Template.md": "dadabc60dc0229feedd33ece171c0e140515a172"
+  },
+  "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c"
+}
